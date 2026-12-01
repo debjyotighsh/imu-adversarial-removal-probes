@@ -6,6 +6,7 @@ adversarial to the identity part of the encoder gradient (the push per update), 
 factor on the gap over the 2x2x2 cells and rank correlations across runs between the gap and (a) drift, (b) push."""
 import glob
 import pickle
+import sys
 
 import numpy as np
 from scipy.stats import spearmanr
@@ -16,8 +17,11 @@ CELLS = ['lr1_k1_r0', 'lr0.1_k1_r0', 'lr1_k5_r0', 'lr0.1_k5_r0', 'lr1_k1_r5', 'l
          'lr0.1_k1_r0_lam10', 'lr0.1_k5_r0_lam10']
 
 
+PREFIX = sys.argv[1] if len(sys.argv) > 1 else 'gait_experiment_output_v3_factorial_'  # e.g. gait_experiment_output_v3_factorial_mobiact_
+
+
 def load(cell):
-    d = 'gait_experiment_output_v3_factorial_' + cell
+    d = PREFIX + cell
     res = [p for p in glob.glob(d + '/*.pkl') if not p.endswith('_dynamics.pkl')]
     dyn = [p for p in glob.glob(d + '/*_dynamics.pkl')]
     if not res or not dyn:

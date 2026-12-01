@@ -18,6 +18,7 @@ post-hoc linear, MLP and k-NN probes to the frozen representation and scores the
 | `protocol_frozen.txt` | the reporting rule and the four predictions that were fixed before the validation runs |
 | `protocol_frozen_uschad.txt`, `protocol_frozen_swap.txt` | predictions and SHA-256 hashes of code and data, fixed before the USC-HAD runs and before the four-dataset activity-target runs |
 | `kaggle_swap/` | driver and job lists of the activity-target / subject-nuisance runs (Section 5), run on Kaggle GPUs; no data |
+| `kaggle_factorial/`, `protocol_frozen_factorial_mobiact.txt` | driver, job lists and frozen predictions of the factorial test repeated on MobiAct (v1.2); no data |
 | `lit_search/` | the documented literature search (Appendix B): search code, strings, flow counts and every screening decision |
 | `requirements.txt` | the package versions used |
 
@@ -27,6 +28,10 @@ The datasets are **not** included (see Data below).
 subject-disjoint folds, five seeds for every selected reduction, an external dataset (USC-HAD) with predictions frozen
 first, the sensitivity of the 10 % line, the activity-target / subject-nuisance assignment on all four datasets, and a
 documented literature search. `results.zip` now holds the stored results of these runs too.
+
+**v1.2**: the factorial test (encoder speed x discriminator updates x restarts) repeated on MobiAct condition B with five
+seeds and predictions frozen first; the discriminator-matching (IIDM) section was removed from the paper, but its code and
+stored results are kept here.
 
 ## Quick start: regenerate the figures from the stored results
 
@@ -131,6 +136,7 @@ Section and table names follow the paper's labels. Run from this directory. To u
 | Discriminator matching (IIDM, Iwasawa et al. 2020) against gradient reversal | `run_iidm.ps1` | `iidm_report.py` |
 | IIDM where there is room to remove (MotionSense subject, HHAR device, RealWorld), faithful configuration, 100-epoch run | `run_iidm_native.ps1`, then `run_iidm_budget.ps1` (200-epoch runs and gradient reversal at the small lambdas; run `-Part A` and `-Part B`) | `iidm_native_report.py`, `iidm_native_summary.py` |
 | Factorial test of the mechanism (encoder lr x discriminator updates x restarts, plus lambda=10 controls) | `run_factorial.ps1` (`-Part A` and `-Part B`) | `factorial_report.py` |
+| The same factorial test on MobiAct condition B, five seeds, predictions frozen first | `kaggle_factorial/` | `factorial_report.py gait_experiment_output_v3_factorial_mobiact_` |
 | Other encoders (Transformer, BiLSTM) on HHAR and MobiAct B | `run_architectures.ps1` (`-Part T` and `-Part L`) | `arch_report.py` |
 | Probe--discriminator gap: probe capacity, fit-set size, encoder training size, epochs, evaluation split (`--probe_grid`) | `run_probe_gap.ps1` (`-Part A`, `-Part B`, `-Part C`) | `probe_gap_report.py`, `probe_gap_figure.py` |
 | Recoverability profile: discriminator, three probe families, probe grid, attacker epochs/restarts, segment-bootstrap interval for G, unseen cell (`--probe_grid`) | `run_profile.ps1` (`-Part A`, `-Part B`, `-Part C`) | `profile_report.py` (`--latex` for the table) |
@@ -165,7 +171,7 @@ paper's description; treat their output as a re-run, not as a verified copy.
 
 ## Integrity
 
-SHA-256 of `results.zip`: `9dd384a58079dcb246ba03fb8ecbeed78a2266e0e633914851e5587043e23d57`
+SHA-256 of `results.zip`: `91bd21539539dfb81eb9d102f983da55101a55078009bb4df93ef2326ed6aa64`
 
 ## Licence and citation
 

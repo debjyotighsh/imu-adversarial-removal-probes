@@ -1,0 +1,26 @@
+Frozen 2026-12-01 11:33:23 before any run of this set was started.
+Replication of the factorial test (Appendix, Training Dynamics and the Factorial Test) on MobiAct condition B (61 subjects,
+identity as the task, activity as the nuisance: stairs up vs stairs down, walk held out), five seeds (0-4), 25 epochs,
+lambda = 1, same budget in every cell: encoder learning-rate multiplier {1, 0.1} x discriminator updates per encoder update
+K {1, 5} x discriminator restart every 5 epochs {no, yes}, plus two lambda = 10 cells with the slow encoder (K = 1 and 5).
+Two Kaggle bundles (kaggle_factorial/factorial_bundle_A, _B); scored with
+    python factorial_report.py gait_experiment_output_v3_factorial_mobiact_
+
+SHA256
+5897587C367247B6D0C920B078E62ED04536F8B7967B58EF49BE4921F8CBCA47  gait_dual_adversarial_v2.py
+25EE149A72CE49C31F4C18E101B56A71FC4AA41ED60A3DFE9291726EFBC8EE8F  factorial_report.py
+A7B315B124C43B229B5E4C17F14F26895B54001FF70E6D565F617D420EAAE9B8  kaggle_factorial\run_factorial_bundle.py
+5E68CB0D72BBE04FFCF8DD0F43C20EFFB11D21EDF7CB518985894BEED7424840  har_cache\mobiact_hz50_w2.56_ov0.5_gap1_min4_acts-stairsdown-stairsup-walk.npz
+12819DA5A1A8005261BCDC9EF232A2F55150E7018FDE14B8CAC35D7A2CE3E17C  kaggle_factorial\factorial_bundle_A\jobs.json
+A85A88ABB4414080538DD97049FF9EF4588339C7103132C3A996B2B55301351D  kaggle_factorial\factorial_bundle_B\jobs.json
+
+Disclosure: before freezing, one smoke test (seed 99, 1 epoch, cell lr0.1_k5_r5) was run locally to check the flags; its
+output was seen (discriminator 0.92, MLP probe 0.95 after one epoch). The HHAR factorial results were seen before.
+
+Predictions (gap = MLP probe minus held-out discriminator, balanced accuracy, held-back segments, points; seed means):
+ F1 In the baseline cell (lr 1, K 1, no restarts) the gap exceeds 25 points with the 95 % t interval over seeds above zero.
+ F2 Each of the three manipulations narrows the gap on average over the four cells at each level (marginal effect < 0).
+ F3 No cell of the 2x2x2 design closes the gap: every cell's mean gap exceeds 10 points.
+ F4 In every cell the MLP probe reads at least 0.90.
+ F5 Across all runs of the 2x2x2 design, the rank correlation between the gap and realised drift over epochs 10-25 is below
+    0.5 in absolute value.

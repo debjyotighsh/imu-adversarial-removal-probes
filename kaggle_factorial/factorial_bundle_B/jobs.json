@@ -1,0 +1,68 @@
+{
+ "bundle": "factorial_bundle_B",
+ "npz": "mobiact_hz50_w2.56_ov0.5_gap1_min4_acts-stairsdown-stairsup-walk.npz",
+ "common": [
+  "--held_out_activity",
+  "walk",
+  "--disc_lr_mult",
+  "5",
+  "--seeds",
+  "0",
+  "1",
+  "2",
+  "3",
+  "4",
+  "--epochs",
+  "25",
+  "--pooling",
+  "stats",
+  "--mode",
+  "adversarial",
+  "--nonlinear_probe",
+  "--knn_probe",
+  "--test_cell_probe",
+  "--disc_heldout",
+  "--probe_fit_cap",
+  "10000",
+  "--track_dynamics",
+  "--experiment",
+  "sweep"
+ ],
+ "cells": [
+  {
+   "name": "lr1_k1_r5",
+   "lam": 1,
+   "lr": 1,
+   "k": 1,
+   "r": 5
+  },
+  {
+   "name": "lr0.1_k1_r5",
+   "lam": 1,
+   "lr": 0.1,
+   "k": 1,
+   "r": 5
+  },
+  {
+   "name": "lr1_k5_r5",
+   "lam": 1,
+   "lr": 1,
+   "k": 5,
+   "r": 5
+  },
+  {
+   "name": "lr0.1_k5_r5",
+   "lam": 1,
+   "lr": 0.1,
+   "k": 5,
+   "r": 5
+  },
+  {
+   "name": "lr0.1_k5_r0_lam10",
+   "lam": 10,
+   "lr": 0.1,
+   "k": 5,
+   "r": 0
+  }
+ ]
+}
