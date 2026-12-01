@@ -1,0 +1,7 @@
+{
+ "date": "2026-11-27",
+ "database": "OpenAlex",
+ "fields": "title_and_abstract",
+ "filter": "title_and_abstract.search:(adversarial OR \"gradient reversal\" OR discriminator) AND (wearable OR wearables OR accelerometer OR accelerometers OR inertial OR IMU OR gyroscope OR \"activity recognition\" OR smartwatch OR \"smartphone sensor\" OR \"smartphone sensors\" OR physiological OR ECG OR EMG OR EDA OR PPG) AND (invariant OR invariance OR \"subject-independent\" OR \"user-independent\" OR \"cross-subject\" OR \"cross-user\" OR \"cross-person\" OR \"cross-device\" OR \"cross-position\" OR privacy OR identity OR \"re-identification\" OR disentangled OR disentanglement OR \"domain generalization\" OR \"domain generalisation\" OR nuisance OR \"sensitive attribute\"),from_publication_date:2015-01-01,to_publication_date:2026-11-27",
+ "n": 1627
+}

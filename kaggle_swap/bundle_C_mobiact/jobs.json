@@ -1,0 +1,34 @@
+{
+ "bundle": "bundle_C_mobiact",
+ "jobs": [
+  {
+   "tag": "mobiact_sustained",
+   "npz": "mobiact_all.npz",
+   "extra": [
+    "--activities",
+    "walk",
+    "jog",
+    "jump",
+    "stairsup",
+    "stairsdown",
+    "sit",
+    "stand",
+    "--no_extra",
+    "--seeds",
+    "0",
+    "1",
+    "2",
+    "3",
+    "4",
+    "--lambda_sweep",
+    "0",
+    "0.02",
+    "0.05",
+    "0.1",
+    "0.5",
+    "1",
+    "2"
+   ]
+  }
+ ]
+}

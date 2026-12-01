@@ -19,6 +19,7 @@ Part 3  An actionable use case: choosing lambda. Four rules pick one lambda per 
 Usage: python protocol_validation_report.py
 """
 import glob
+import os
 import pickle
 
 import numpy as np
@@ -50,6 +51,7 @@ FAM = (('', 'lin'), ('_mlp', 'mlp'), ('_knn', 'knn'))
 
 
 def load(d):
+    d = d + '_merged5' if os.path.isdir(D + d + '_merged5') else d  # five-seed merge (merge_select_seeds.py) where it exists
     f = glob.glob(D + d + '/*.pkl')
     return pickle.load(open(f[0], 'rb')) if f else None
 

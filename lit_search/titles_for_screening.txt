@@ -1,0 +1,1497 @@
+0|2015|Face modeling for face recognition in the wild.
+1|2015|Improved metabolic process control by analysis of genetic clone background in mammalian cell culture
+2|2015|Simultaneous Activity Recognition, Indoor Localization and Semantic Mapping using Wearable Sensors
+3|2015|Human pose estimation in complex environments
+4|2015|MULTIMODALNA DETEKCIJA, LOKALIZACIJA IN IDENTIFIKACIJA OSEB
+5|2015|Privacy-Aware Computer-Vision Based Human Motion Tracking
+6|2015|The relation of sensory adaptation and stimulus perception in the rat whisker-system
+7|2015|Bird colour vision: behavioural thresholds reveal receptor noise
+8|2015|All-In-One: Advanced human parenchymal and non-parenchymal liver cell preparation
+9|2015|Gait authentication on mobile phone using biometric cryptosystem and fuzzy commitment scheme
+10|2015|Subject-dependent physical activity recognition using single sensor accelerometer
+11|2015|Phenotype-dependent inhibition of glutamatergic transmission on nucleus accumbens medium spiny neurons by the abused inhalant toluene: Toluene and D2 
+13|2015|Robust discrimination ofReithrodontomys megalotisandR. montanus(Mammalia: Rodentia) from Colorado, using cranial morphology and external characteristi
+14|2015|Video processing and background subtraction for change detection and activity recognition
+15|2015|On Patient Safety: “Is There a Gun in the Home?”
+16|2015|Age‐invariant face recognition system using combined shape and texture features
+17|2015|REAL TIME AGE INVARIANT FACE RECOGNITION
+18|2015|Quantifying the age- and sex-dependent morphological variation in two syntopic mustelids: Martes martes and Martes foina
+19|2015|From the Archives
+20|2015|An effective view and time-invariant action recognition method based on depth videos
+21|2015|Physical Therapy as Treatment for Childhood Obesity in Primary Health Care: Clinical Recommendation From AXXON (Belgian Physical Therapy Association)
+22|2016|Learning Human Identity From Motion Patterns
+23|2016|Obfuscation of transmission fingerprints for secure wireless communications
+24|2016|The Application of Protein Mass Spectrometry to the Understanding of Behaviour in Mus Species
+25|2016|Human Rights, Identity and the Legal Regulation of Dress
+26|2016|Erwinia teleogrylli sp. nov., a Bacterial Isolate Associated with a Chinese Cricket
+27|2016|Features extraction scheme for behavioral biometric authentication in touchscreen mobile devices
+28|2016|Shape Distributions of Nonlinear Dynamical Systems for Video-Based Inference
+29|2016|Oceanivirga salmonicida gen. nov., sp. nov., a member of the Leptotrichiaceae isolated from Atlantic salmon (Salmo salar)
+30|2016|Guest Editorial
+31|2016|Eye Tracking Methods for Analysis of Visuo-Cognitive Behavior in Medical Imaging
+32|2016|Daily activity recognition using the informative features from skeletal and depth data
+33|2016|Celebrity chefs, taste, lifestyle, cookbooks and TV: themes emerging from a review of the literature
+35|2016|Inositol Polyphosphate Binding Specificity of the Jasmonate Receptor Complex
+36|2016|Visual speaker identification and authentication by joint spatiotemporal sparse coding and hierarchical pooling
+37|2016|Gender
+38|2016|ReliefF-Based EEG Sensor Selection Methods for Emotion Recognition
+39|2016|Deep Sequencing Reveals a Novel miR-22 Regulatory Network with Therapeutic Potential in Rhabdomyosarcoma
+40|2016|A semi-automated system based on level sets and invariant spatial interrelation shape features for Caenorhabditis elegans phenotypes
+41|2016|Knuckle Print Biometrics and Fusion Schemes -- Overview, Challenges, and Solutions
+42|2016|Continuous Authentication With Touch Behavioral Biometrics and Voice on Wearable Glasses
+43|2016|Decoding Turkmen Homes: Development of an Inventory for Measuring Meaning Organization
+44|2016|Device-Free Wireless Localization and Activity Recognition: A Deep Learning Approach
+45|2017|User-Adversarial Neural Networks : Learning User-Independent Features for User-Generalization and Privacy-Protection in Activity Recognition using Wea
+46|2017|Enhancing Energy Efficiency And Privacy Protection Of Smart Devices
+47|2017|Coral photosymbiosis: Linking phylogenetic identity to single cell metabolic activity in mixed symbiont populations
+48|2017|Conceptual framework and algorithms to classify wandering travel patterns of elderly with dementia
+49|2017|Dual functions of the perirhinal cortex in both perception and memory for objects
+50|2017|Development of Chemical Probes for Studying Formaldehyde Biology
+51|2017|Unsupervised video representations learning for activity recognition
+52|2017|On the quantification and visualization of transient periodic instabilities in pulsatile flows
+53|2017|Promoting the Assessment of Frailty in the Clinical Approach to Cognitive Disorders
+54|2017|Wearable Device-Based Gait Recognition Using Angle Embedded Gait Dynamic Images and a Convolutional Neural Network
+55|2017|SenseGen: A deep learning architecture for synthetic sensor data generation
+56|2017|Preventing shoulder surfing using randomized augmented reality keyboards
+57|2017|Privacy-Preserving Personal Model Training
+58|2017|Role of D-aminoacyl-tRNA deacylase beyond chiral proofreading as a cellular defense against glycine mischarging by AlaRS
+59|2017|Radar-based human gait recognition in cane-assisted walks
+61|2017|Oral Presentations
+62|2017|A framework for unsupervised change detection in activity recognition
+63|2017|Compressive Representation for Device-Free Activity Recognition with Passive RFID Signal Strength
+64|2017|A mental fatigue index based on regression using mulitband EEG features with application in simulated driving
+65|2017|Visual-Inertial-Semantic Scene Representation for 3D Object Detection
+66|2017|Managing Genetic Information
+67|2017|Cross-subject mental workload classification using kernel spectral regression and transfer learning techniques
+68|2017|Privacy Issues Regarding the Application of DNNs to Activity-Recognition using Wearables and Its Countermeasures by Use of Adversarial Training
+69|2017|Performance Analysis of Multi-Motion Sensor Behavior for Active Smartphone Authentication
+70|2017|Non-fiducial based ECG biometric authentication using one-class Support Vector Machine
+71|2017|Real time direction-sensitive fall detection system using accelerometer and learning classifier
+72|2017|Direct Detection of Pixel-Level Myocardial Infarction Areas via a Deep-Learning Algorithm
+73|2017|Expression of Piwi protein MIWI2 defines a distinct population of multiciliated cells
+74|2017|Detecting nonlinearity in short and noisy time series using the permutation entropy
+75|2017|On the Inside
+76|2017|Toward practical mobile gait biometrics
+77|2017|Multi-scale Deep Learning Architectures for Person Re-identification
+78|2017|VibWrite: Towards Finger-input Authentication on Ubiquitous Surfaces via Physical Vibration
+79|2017|Sphingomonas jatrophae sp. nov. and Sphingomonas carotinifaciens sp. nov., two yellow-pigmented endophytes isolated from stem tissues of Jatropha curc
+80|2017|Micro Actions and Deep Static Features for Activity Recognition
+81|2017|Recognition of Music-Induced Emotions Based on Heart-Brain Connectivity
+82|2017|Cryptographic Revolution™ The DARK HARVEST™ ACIP™ The Ghost in the Code's Playbook for the War Against Weaponized AI Adversaries V.P100.01❦
+83|2018|Principles of Tactile Stimulus Integration in the Rodent’s Whisker Somatosensory Cortex
+84|2018|Advanced face and gesture recognition for visual HMI
+85|2018|Neither White, Nor Black, but Fully Southern
+87|2018|Introduction to the Special Issue: Digital Inequalities and Discrimination in the Big Data Era
+88|2018|Contact Interruptions (2003)
+89|2018|Replacement AutoEncoder: A Privacy-Preserving Algorithm for Sensory Data Analysis
+90|2018|Privacy-Preserving Personal Model Training
+91|2018|Hypovigilance Detection and Assistance to Vehicle Drivers
+92|2018|Social information in equine movement gestalts
+93|2018|A unified model for human activity recognition using spatial distribution of gradients and difference of Gaussian kernel
+94|2018|Low-Complexity Privacy-Preserving Compressive Analysis Using Subspace-Based Dictionary for ECG Telemonitoring System
+95|2018|Human Identification via Unsupervised Feature Learning from UWB Radar Data
+96|2018|Migration and Adolescent Health
+97|2018|ECG-based driver inattention identification during naturalistic driving using Mel-frequency cepstrum 2-D transform and convolutional neural networks
+98|2018|Electrocardiography monitor alarms: Is customization of alarms ready for prime time in an intensive care setting?
+99|2018|Robust ECG Biometrics Using Two-Stage Model
+100|2018|Should Individuals Share Their Genomic Profiles?
+101|2018|Cultural Competence: Glimpsing the World Through Our Patients’ Eyes as We Guide Their Care
+102|2018|Mirnas profile in patients with brain arteriovenous malformation
+103|2018|Person Re-identification Using Group Context
+104|2018|ECG authentication system design incorporating a convolutional neural network and generalized S-Transformation
+105|2018|Cryptic male choice
+106|2018|Gaming the Gamer: Adversarial Fingerprinting of Gaming Apps using Smartphone Accelerometers
+107|2018|Toward privacy in IoT mobile devices for activity recognition
+109|2018|Abnormality detection in ECG using hybrid feature extraction approach
+110|2018|T-wave inversion in young athletes: Should we check their bones or their identity card? The quest for precision medicine
+111|2018|Jiangella endophytica sp. nov., an endophytic actinomycete isolated from the rhizome of Kaempferia elegans
+112|2019|On Matching Faces with Temporal Variations using Representation Learning
+114|2019|Threats and opportunities of mobile sensing technology in personal privacy and public security
+115|2019|Towards smart and secure IoT with pervasive sensing
+116|2019|ROBUST FACIAL LANDMARKS LOCALIZATION WITH APPLICATIONS IN FACIAL BIOMETRICS
+117|2019|Secure and Private Machine Learning for Smart Devices
+118|2019|INTRACOLONIC BIFIDOBACTERIUM APPLICATION CAN PROVIDE MUCOSAL HEALING IN INFLAMMATORY BOWEL DISEASE
+119|2019|Spatio Temporal Features and its Possible Extensions for Action Recognition: from Handcrafted to Deep Learning
+120|2019|Key feature identification for recognition of activities performed by a smart-home resident
+122|2019|Eliminate Aspect Angle Variations for Human Activity Recognition using Unsupervised Deep Adaptation Network
+123|2019|Weakly Supervised and On-line Machine Learning for Object Tracking and Recognition in Images and Videos
+125|2019|Electrocardiogram generation with a bidirectional LSTM-CNN generative adversarial network
+126|2019|Verification of reference interval for alpha1-microglobulin in urine
+127|2019|A Novel Electrocardiogram Biometric Identification Method Based on Temporal-Frequency Autoencoding
+128|2019|Disentangling juxtacrine from paracrine signalling in dynamic tissue
+129|2019|Artificial Control of Cell Signaling Using a Photocleavable Cobalt(III)–Nitrosyl Complex
+130|2019|Artificial Control of Cell Signaling Using a Photocleavable Cobalt(III)–Nitrosyl Complex
+131|2019|WiCAR: wifi-based in-car activity recognition with multi-adversarial domain adaptation
+132|2019|Dislocation and Collapse of Early Modern Society and Discriminated People
+134|2019|Genetic and phenotypic characterization of bacterial strains isolated in Japan that resemble Erwinia rhapontici and E. persicinus
+135|2019|Leader-Based Multi-Scale Attention Deep Architecture for Person Re-Identification
+136|2019|Adversarial Unsupervised Representation Learning for Activity Time-Series
+137|2019|Adversarial Unsupervised Representation Learning for Activity Time-Series
+138|2019|Desarrollo de métodos no fiduciales para sistemas biométricos basados en ECG
+139|2019|To change or not to change experimenters: caveats for repeated behavioural and physiological measures in Montagu's harrier
+140|2019|Assessing functionality during the early Acheulean in level TKSF at Thiongo Korongo site (Olduvai Gorge, Tanzania)
+141|2019|Abstract P2072: Integrative Network Analysis Of Microbiome-Immune Axis In Metabolic Syndrome Patients During A Fasting Intervention
+142|2019|In this issue
+143|2019|Histone Methylation Participates in Gene Expression Control during the Early Development of the Pacific Oyster Crassostrea gigas
+144|2019|Adaptive illumination-invariant face recognition via local nonlinear multi-layer contrast feature
+145|2019|ECG-Based Human Emotion Recognition Across Multiple Subjects
+146|2019|Synthesis of Realistic ECG using Generative Adversarial Networks
+147|2019|Genetic variation in maternal yolk testosterone allocation predicts female mating decisions in Japanese quail
+148|2019|Neuromechanical and Environment Aware Machine Learning Tool for Human Locomotion Intent Recognition
+149|2019|Obtaining psychological information about the identity of the unknown criminal during interrogation in terms of the adversarial criminal process
+150|2019|Guidance, epistemic filters, and non‐accidental ought‐doing
+151|2019|DeMetrA - Decentralized Metering with user Anonymity and layered privacy on Blockchain
+152|2019|Who Goes There? Exploiting Silhouettes and Wearable Signals for Subject Identification in Multi-Person Environments
+153|2019|A Reappraisal of Streptococcal Urinary Antigen Testing for Antibiotic Stewardship
+154|2019|MultiLock: Mobile Active Authentication based on Multiple Biometric and Behavioral Patterns
+156|2019|Pose-Invariant Face Recognition in Surveillance Scenarios Using Extreme Learning Machine Based Domain Adaptation
+157|2019|Finger Biometric Recognition with Feature Selection
+158|2019|RFID based real-time recognition of ongoing gesture with adversarial learning
+159|2019|Pseudomonas jilinensis sp. nov., Isolated from Oil Production Water of Jilin Oilfield in China
+160|2019|The potential of photoplethysmogram and galvanic skin response in emotion recognition using nonlinear features
+161|2019|‘This is not a cinema’: the projectionist’s tale
+162|2019|Deep Learning Based Encryption Policy Intrusion Detection Using Commodity WiFi
+163|2019|Subject Independent Human Activity Recognition with Foot IMU Data
+164|2019|The pupil: a window on social automatic processing in autism spectrum disorder children
+165|2019|Person Re-Identification by Contour Sketch Under Moderate Clothing Change
+166|2020|ECG-Based Human Identification System by Temporal-Amplitude Combined Feature Vectors
+167|2020|Towards a tactile artifical hand
+168|2020|Improving Cross-Subject Activity Recognition via Adversarial Learning
+169|2020|Testing for Convolutional Neural Network-based Gait Authentication in Smartphones
+170|2020|Disentangled Adversarial Autoencoder for Subject-Invariant Physiological Feature Extraction
+171|2020|Three essays in behavioral economics
+172|2020|“Unheard voices of the pandemic”: Psychosocial vulnerabilities of the Indian migrant population during COVID-19 crisis
+173|2020|Action-Independent Generalized Behavioral Identity Descriptors for Look-alike Recognition in Videos
+174|2020|FakeSafe: Human Level Data Protection by Disinformation Mapping Using Cycle-Consistent Adversarial Network
+175|2020|Towards robust sensing and recognition : from statistical learning to transfer learning
+176|2020|Running Gait Recognition Using Arm and Leg Swing for Video Person Re-Identification
+177|2020|Generative RGB-D Face Completion for Head-Mounted Display Removal. master thesis TU Delft
+178|2020|Data-driven approaches to reducing the training burden in pattern recognition based myoelectric control
+179|2020|Improve Unsupervised Domain Adaptation with Mixup Training
+180|2020|A Fine-Grained Adversarial Network Method for Cross-Domain Industrial Fault Diagnosis
+181|2020|Machine Learning-based Methods for Driver Identification and Behavior Assessment: Applications for CAN and Floating Car Data
+182|2020|Evaluation of mathematical models for QRS feature extraction and QRS morphology classification in ECG signals
+183|2020|DYSAN: Dynamically sanitizing motion sensor data against sensitive inferences through adversarial networks
+184|2020|Detecting Mobility Context over Smartphones using Typing and Smartphone Engagement Patterns
+185|2020|Multi-Adversarial In-Car Activity Recognition Using RFIDs
+186|2020|Data Privatizer for Biometric Applications and Online Identity Management
+187|2020|Protein profiling as a tool for identifying environmental aerobic endospore-forming bacteria
+188|2020|Local Image Patterns for Counterfeit Coin Detection and Automatic Coin Grading
+189|2020|Latent Representation Learning and Manipulation for Privacy-Preserving Sensor Data Analytics
+190|2020|Deep LSTM with Dynamic Time Warping Processing Framework: A Novel Advanced Algorithm with Biosensor System for an Efficient Car-Driver Recognition
+191|2020|Adaptive Region Aggregation Network: Unsupervised Domain Adaptation with Adversarial Training for ECG Delineation
+192|2020|Parsimony of Hemodynamic Monitoring Data Sufficient for the Detection of Hemorrhage
+193|2020|Federated Adversarial Domain Adaptation
+194|2020|PlethAugment: GAN-Based PPG Augmentation for Medical Diagnosis in Low-Resource Settings
+195|2020|Augmenting Physiological Time Series Data: A Case Study for Sleep Apnea Detection
+196|2020|Person Re-ID by Fusion of Video Silhouettes and Wearable Signals for Home Monitoring Applications
+197|2020|Deep Adaptation Networks Based Gesture Recognition using Commodity WiFi
+198|2020|Residual joint adaptation adversarial network for intelligent transfer fault diagnosis
+199|2020|Supporting Lactation Within an Academic Anesthesia Department: Obstacles and Opportunities
+200|2020|Physiological Gaussian process priors for the hemodynamics in fMRI analysis
+201|2020|RSSI-Based for Device-Free Localization Using Deep Learning Technique
+202|2020|XHAR: Deep Domain Adaptation for Human Activity Recognition with Smart Devices
+203|2020|Back-Guard: Wireless Backscattering based User Activity Recognition and Identification with Parallel Attention Model
+204|2020|Echinicola soli sp. nov., isolated from alkaline saline soil
+205|2020|Introduction
+206|2020|A blockchainized privacy-preserving support vector machine classification on mobile crowd sensed data
+207|2020|Recognition of physiological phosphorylation sites by p21-activated kinase 4
+208|2020|Ocular Biometrics Recognition by Analyzing Human Exploration during Video Observations
+210|2020|Discrete Biorthogonal Wavelet Transform Based Convolutional Neural Network for Atrial Fibrillation Diagnosis from Electrocardiogram
+211|2020|Adversarial Multi-Task Learning for Robust End-to-End ECG-based Heartbeat Classification
+212|2020|Feature matching based ECG generative network for arrhythmia event augmentation
+213|2020|Disentangled Adversarial Transfer Learning for Physiological Biosignals
+214|2020|Hacksaw: biometric-free non-stop web authentication in an emerging world of wearables
+215|2020|Acoustic-based sensing and applications: A survey
+216|2020|The vascular nature of lung-resident mesenchymal stem cells
+217|2020|Heart biometrics based on ECG signal by sparse coding and bidirectional long short-term memory
+218|2020|Primary Care Considerations for Transgender and Gender-Diverse Youth
+219|2020|Sexual and gender minority health vulnerabilities during the COVID ‐19 health crisis
+220|2020|A Siamese Adversarial Anonymizer for Data Minimization in Biometric Applications
+221|2020|The Darkest Knight: The Gothic Roots of Batman Comics
+222|2020|Gemmobacter aquarius sp. nov., Runella rosea sp. nov. and Flavobacterium fluviale sp. nov., isolated from the Namhangang River system
+223|2020|Data Augmentation of IMU Signals and Evaluation via a Semi-Supervised Classification of Driving Behavior
+224|2020|Investigating the significance of adversarial attacks and their relation to interpretability for radar-based human activity recognition systems
+225|2020|DOMAIN ADAPTATION NEURAL NETWORKS FOR TIME SERIES CLASSIFICATION
+226|2020|Robust Visual Tracking Using Illumination Invariant Features in Adaptive Scale Model
+227|2020|Vocal discrimination of African lions and its potential for collar-free tracking
+228|2020|A disentangled generative model for disease decomposition in chest X-rays via normal image synthesis
+229|2020|Viewmaker Networks: Learning Views for Unsupervised Representation Learning
+230|2020|Synthesis of Dependent Multichannel ECG using Generative Adversarial Networks
+231|2020|Improving the Speaker Identity of Non-Parallel Many-to-Many Voice Conversion with Adversarial Speaker Recognition
+232|2020|Metaphysical Dualism in Samkhya's Philosophy
+233|2020|Cross-subject transfer learning in human activity recognition systems using generative adversarial networks
+234|2020|Machine Learning Applied to Fall Prediction and Detection Using Wearable Sensors
+235|2020|FakeSafe: Human Level Data Protection by Disinformation Mapping using Cycle-consistent Adversarial Network
+236|2020|Commentary: Towards machine learning-enabled epidemiology
+237|2020|Negotiating gender, religious and professional identities. Exploring some of the challenges of non-veiled Muslim women at work
+238|2020|Phonetic Posteriorgrams based Many-to-Many Singing Voice Conversion via Adversarial Training
+239|2020|Lightweight Mutual Authentication and Privacy-Preservation Scheme for Intelligent Wearable Devices in Industrial-CPS
+240|2020|Robust CSI-based Human Activity Recognition using Roaming Generator
+241|2020|Efficient Learning of Healthcare Data from IoT Devices by Edge Convolution Neural Networks
+242|2020|Activity recognition in wearables using adversarial multi-source domain adaptation
+243|2020|Human Activity Recognition by Utilizing Local Ternary Pattern and Histogram of Oriented Gradients
+244|2020|Privacy-preserving IoT Framework for Activity Recognition in Personal Healthcare Monitoring
+245|2020|Classification of 12-lead ECG Signals With Adversarial Multi-Source Domain Generalization
+246|2021|Active Machine Learning Adversarial Attack Detection in the User Feedback Process
+247|2021|Wearable biosensors for mobile health
+248|2021|PBGAN: Learning PPG Representations From GAN for Time-Stable and Unique Verification System
+249|2021|Multivariate Generative Adversarial Networks and Their Loss Functions for Synthesis of Multichannel ECGs
+250|2021|An Attention Based Neural Architecture for Arrhythmia Detection and Classification from ECG Signals
+251|2021|Editor's evaluation: Inhibitory control of frontal metastability sets the temporal signature of cognition
+252|2021|Decision letter: Inhibitory control of frontal metastability sets the temporal signature of cognition
+253|2021|CardioGAN: An Attention-based Generative Adversarial Network for Generation of Electrocardiograms
+254|2021|Decision letter: Decoding subjective emotional arousal from EEG during an immersive virtual reality experience
+255|2021|Editor's evaluation: Decoding subjective emotional arousal from EEG during an immersive virtual reality experience
+256|2021|The Scent of Life: Phoretic Nematodes Use Wasp Volatiles and Carbon Dioxide to Choose Functional Vehicles for Dispersal
+257|2021|Generating Synthetic ECGs Using GANs for Anonymizing Healthcare Data
+258|2021|Medical Recommender Systems based on continuous-valued logic and multi-criteria decision operators, using interpretable neural networks
+260|2021|Universal Physiological Representation Learning With Soft-Disentangled Rateless Autoencoders
+261|2021|Finger knuckle print recognition for personal authentication based on relaxed local ternary pattern in an effective learning framework
+262|2021|A Novel Unsupervised domain adaptation method for inertia-Trajectory translation of in-air handwriting
+263|2021|P2E-WGAN: ECG waveform synthesis from PPG with conditional wasserstein generative adversarial networks
+264|2021|Assem-VC: Realistic Voice Conversion by Assembling Modern Speech Synthesis Techniques
+265|2021|Near real-time ASL recognition using a millimeter wave radar
+266|2021|In vitro generation of vascular wall-typical mesenchymal stem cells
+267|2021|Viewmaker Networks: Learning Views for Unsupervised Representation Learning
+268|2021|LightIoT: Lightweight and Secure Communication for Energy-Efficient IoT in Health Informatics
+269|2021|3D skeletal gesture recognition through discriminative coding: Human activity recognition using time warping invariant Riemannian trajectories
+270|2021|Multibiometric system based on Face Video and Heart Rate Estimation
+271|2021|Machinoia, Machine of Multiple Me: Integrating with Past, Future and Alternative Selves
+272|2021|PIN Inference Attack: A Threat to Mobile Security and Smartphone-Controlled Robots
+273|2021|Multimodal CSI-Based Human Activity Recognition Using GANs
+274|2021|ObscureNet: Learning Attribute-invariant Latent Representation for Anonymizing Sensor Data
+275|2021|Carp Edema Virus Infection Is Associated With Severe Metabolic Disturbance in Fish
+276|2021|Deep Cross-User Models Reduce the Training Burden in Myoelectric Control
+277|2021|DySan: Dynamically Sanitizing Motion Sensor Data Against Sensitive Inferences through Adversarial Networks
+278|2021|Interpatient ECG Heartbeat Classification with an Adversarial Convolutional Neural Network
+279|2021|Dual-GAN: Joint BVP and Noise Modeling for Remote Physiological Measurement
+280|2021|Extreme Low-Resolution Activity Recognition Using a Super-Resolution-Oriented Generative Adversarial Network
+281|2021|Streptomyces coffeae sp. nov., an endophytic actinomycete isolated from the root of Coffea arabica (L.)
+282|2021|Medical recommender systems based on continuous-valued logic and multi-criteria decision operators, using interpretable neural networks
+283|2021|Defining race and ethnicity in Optometry
+284|2021|Enabling non-intrusive occupant activity modeling using WiFi signals and a generative adversarial network
+285|2021|Mental health care among marginalized populations in the United States
+286|2021|Reward facilitates response conflict resolution via global motor inhibition: Electromyography evidence
+287|2021|Unsupervised sleep staging system based on domain adaptation
+288|2021|Personalized Real-Time Federated Learning for Epileptic Seizure Detection
+289|2021|Reaching to inhibit a prepotent response: A wearable 3-axis accelerometer kinematic analysis
+290|2021|Decision letter: Physical observables to determine the nature of membrane-less cellular sub-compartments
+291|2021|Editor's evaluation: Physical observables to determine the nature of membrane-less cellular sub-compartments
+292|2021|A Non-Blind Deconvolution Semi Pipelined Approach to Understand Text in Blurry Natural Images for Edge Intelligence
+293|2021|Marital Realism: Beauty and Pettiness inMiddlemarch
+294|2021|A Secure and Privacy-Preserving ECG-based Personal Authentication
+295|2021|Oculomotor target selection is mediated by complex objects
+296|2021|A Novel Two-Level Fusion Feature for Mixed ECG Identity Recognition
+297|2021|Decision letter: Juxtacellular opto-tagging of hippocampal CA1 neurons in freely moving mice
+298|2021|Editor's evaluation: Juxtacellular opto-tagging of hippocampal CA1 neurons in freely moving mice
+299|2021|Press ${@}{\$}{@}{\$}$ to Login: Strong Wearable Second Factor Authentication via Short Memorywise Effortless Typing Gestures
+300|2021|Mask Attention-SRGAN for Mobile Sensing Networks
+301|2021|SwingNet: Ubiquitous Fine-Grained Swing Tracking Framework via Stochastic Neural Architecture Search and Adversarial Learning
+302|2021|Generative Adversarial Networks for Anonymized Healthcare of Lung Cancer Patients
+303|2021|Deep Discriminative Domain Generalization with Adversarial Feature Learning for Classifying ECG Signals
+305|2021|Gaussian-guided feature alignment for unsupervised cross-subject adaptation
+306|2021|AC-WGAN-GP: Augmenting ECG and GSR Signals using Conditional Generative Models for Arousal Classification
+307|2021|Author response: Physical observables to determine the nature of membrane-less cellular sub-compartments
+308|2021|Artificial intelligence in cardiovascular imaging—principles, expectations, and limitations
+309|2021|Privacy and Utility Preserving Data Transformation for Speech Emotion Recognition
+310|2021|Noise Generation GAN Based Identity Privacy Protection for Smart City
+311|2021|A Dense Margin Network for Human Activity Recognition Based on Augmented Channel State Information
+312|2021|Supervised Domain Adaptation for Few-Shot Radar-Based Human Activity Recognition
+313|2021|Author response: Decoding subjective emotional arousal from EEG during an immersive virtual reality experience
+314|2021|Shift-invariant waveform learning on epileptic ECoG
+315|2021|Personalized Federated Learning for ECG Classification Based on Feature Alignment
+316|2021|Alleviating Feature Confusion in Cross-Subject Human Activity Recognition via Adversarial Domain Adaptation Strategy
+317|2021|Editor's evaluation: Structure and function of axo-axonic inhibition
+318|2021|Decision letter: Structure and function of axo-axonic inhibition
+319|2021|Identification and Antifungal Mechanism of a Novel Actinobacterium Streptomyces huiliensis sp. nov. Against Fusarium oxysporum f. sp. cubense Tropical
+320|2021|ContrasGAN: Unsupervised domain adaptation in Human Activity Recognition via adversarial and contrastive learning
+321|2021|DeepFake electrocardiograms using generative adversarial networks are the beginning of the end for privacy issues in medicine
+322|2021|Evaluating and Optimizing Analytic Signals
+323|2021|Privacy-Preserving Cross-Environment Human Activity Recognition
+324|2021|mPose: Environment- and subject-agnostic 3D skeleton posture reconstruction leveraging a single mmWave device
+325|2021|Author response: Structure and function of axo-axonic inhibition
+326|2021|Privacy Vulnerabilities of Wearable Activity Monitors: Threat and Potential Defence
+327|2021|A Cross-subject and Cross-modal Model for Multimodal Emotion Recognition
+328|2021|Low-Cost Camera-Based Smart Surveillance System for Detecting, Recognizing, and Tracking Masked Human Face
+329|2021|Uneven and Irregular Surface Condition Prediction from Human Walking Data using both Centralized and Decentralized Machine Learning Approaches
+330|2021|Multi-source unsupervised domain adaptation for ECG classification
+331|2021|Differentiating Closely Affiliated Dehalococcoides Lineages by a Novel Genetic Marker Identified via Computational Pangenome Analysis
+332|2021|Few-shot Human Activity Recognition with Radar Micro-Doppler Spectrograms
+333|2021|Author response: Juxtacellular opto-tagging of hippocampal CA1 neurons in freely moving mice
+334|2022|Broadcast journalism techniques of radio and television news
+335|2022|PulseEdit: Editing Physiological Signals in Facial Videos for Privacy Protection
+336|2022|CAPABLE: Engineering, textile, and fashion Collaboration, for citizens' Awareness and Privacy Protection
+337|2022|Disrupted and Unsettled: An Introduction to Monuments, Memorials, and Italian Migrations
+339|2022|Diversity Control in Early Transcribed ROS/RNS-balancing Genes: A Common Mechanism for Healthy Resilience?
+340|2022|Hand Gesture Recognition With Acoustic Myography and Wavelet Scattering Transform
+341|2022|Transfer Learning Performance Using Dataset Similarity on Realtime Classification
+342|2022|Activity detection systems using infrared array sensors with deep learning (本文)
+343|2022|Predicting Transfer Learning Performance Using Dataset Similarity for Time Series Classification of Human Activity Recognition
+345|2022|SLC-GAN: An automated myocardial infarction detection model based on generative adversarial networks and convolutional neural networks with single-lea
+346|2022|Author response: Inhibitory control of frontal metastability sets the temporal signature of cognition
+347|2022|Decision letter: Novel protein markers of androgen activity in humans: proteomic study of plasma from young chemically castrated men
+348|2022|Editor's evaluation: Novel protein markers of androgen activity in humans: proteomic study of plasma from young chemically castrated men
+349|2022|Gut feelings: mechanosensing in the gastrointestinal tract
+350|2022|Editor's evaluation: Learning cortical representations through perturbed and adversarial dreaming
+351|2022|Decision letter: Learning cortical representations through perturbed and adversarial dreaming
+352|2022|Enhancing the Security & Privacy of Wearable Brain-Computer Interfaces
+353|2022|Biomarker Metabolites Discriminate between Physiological States of Field, Cave and White-nose Syndrome Diseased Bats
+354|2022|Author response: Novel protein markers of androgen activity in humans: proteomic study of plasma from young chemically castrated men
+355|2022|Mode-Independent Stride Length Estimation With IMUs in Smartphones
+356|2022|FHRGAN: Generative adversarial networks for synthetic fetal heart rate signal generation in low-resource settings
+357|2022|Improved Diagnostic Performance of Arrhythmia Classification Using Conditional GAN Augmented Heartbeats
+358|2022|Adversarial Learning in Accelerometer Based Transportation and Locomotion Mode Recognition
+359|2022|The wearable cardioverter‐defibrillator—Improving comfort and reaching towards noise immunity
+360|2022|Privacy preserving human activity recognition framework using an optimized prediction algorithm
+361|2022|“The Paradox of Physical Therapy”
+363|2022|Author response: Learning cortical representations through perturbed and adversarial dreaming
+364|2022|Activity Classification Based on Feature Fusion of FMCW Radar Human Motion Micro-Doppler Signatures
+365|2022|A survey on local transport mode detection on the edge of the network
+366|2022|Adversarial Deep Feature Extraction Network for User Independent Human Activity Recognition
+367|2022|An Accurate Point Cloud-Based Human Identification Using Micro-Size LiDAR
+368|2022|Learning Disentangled Behaviour Patterns for Wearable-based Human Activity Recognition
+369|2022|Learning disentangled behaviour patterns for wearable-based human activity recognition
+370|2022|Sharing personal ECG time-series data privately
+371|2022|A Preliminary Approach to Identify Arousal and Valence Using Remote Photoplethysmography
+372|2022|Holstein Cattle Face Re-Identification Unifying Global and Part Feature Deep Network with Attention Mechanism
+373|2022|Disentangling temporal and amplitude variations in ECG synthesis using anchored GANs
+374|2022|Self-supervised learning via cluster distance prediction for operating room context awareness
+375|2022|ASSEM-VC: Realistic Voice Conversion by Assembling Modern Speech Synthesis Techniques
+376|2022|AccEar: Accelerometer Acoustic Eavesdropping with Unconstrained Vocabulary
+377|2022|Push the Limit of WiFi-based User Authentication towards Undefined Gestures
+378|2022|Decision letter: The cellular architecture of memory modules in Drosophila supports stochastic input integration
+379|2022|Editor's evaluation: The cellular architecture of memory modules in Drosophila supports stochastic input integration
+380|2022|PGAN framework for synthesizing sensor data privately
+381|2022|Decision letter: Gain, not concomitant changes in spatial receptive field properties, improves task performance in a neural network attention model
+382|2022|Editor's evaluation: Gain, not concomitant changes in spatial receptive field properties, improves task performance in a neural network attention mode
+383|2022|An ArmurMimus multimodal biometric system for Khosher authentication
+384|2022|Symmetry discovery with deep learning
+385|2022|Multi-Conditional Constraint Generative Adversarial Network-Based MR Imaging from CT Scan Data
+386|2022|Effective Attention-Based Mechanism for Masked Face Recognition
+387|2022|Audio-Adaptive Activity Recognition Across Video Domains
+388|2022|Federated Learning for Privacy Preservation in Smart Healthcare Systems: A Comprehensive Survey
+389|2022|Consideration of bias in data sources and digital services to advance health equity
+390|2022|Data-Driven Behavioural Biometrics for Continuous and Adaptive User Verification Using Smartphone and Smartwatch
+391|2022|Mother–pup recognition mechanisms in Australia sea lion (Neophoca cinerea) using uni- and multi-modal approaches
+392|2022|Universal targeted attacks against mmWave-based human activity recognition system
+393|2022|Adaptive Deep Feature Fusion for Continuous Authentication With Data Augmentation
+394|2022|Cross-Modal Federated Human Activity Recognition via Modality-Agnostic and Modality-Specific Representation Learning
+395|2022|ME-GAN: Learning Panoptic Electrocardio Representations for Multi-view ECG Synthesis Conditioned on Heart Diseases
+396|2022|Decision letter: Olfactory receptor neurons generate multiple response motifs, increasing coding space dimensionality
+397|2022|Editor's evaluation: Olfactory receptor neurons generate multiple response motifs, increasing coding space dimensionality
+398|2022|TBIOM Special Issue on Trustworthy Biometrics–Editorial
+399|2022|Semantic-Discriminative Mixup for Generalizable Sensor-based Cross-domain Activity Recognition
+400|2022|A Taxonomy on Smart Healthcare Technologies: Security Framework, Case Study, and Future Directions
+401|2022|A Comparative Study on the Influence of Undersampling and Oversampling Techniques for the Classification of Physical Activities Using an Imbalanced Ac
+402|2022|ECG Biosignal Deidentification Using Conditional Generative Adversarial Networks
+403|2022|Multi-Biometric Unified Network for Cloth-Changing Person Re-Identification
+404|2022|Generalized Adversarial and Hierarchical Co-occurrence Network based Synthetic Skeleton Generation and Human Identity Recognition
+405|2022|Privacy Preserving Human Activity Recognition Using Microaggregated Generative Deep Learning
+407|2022|A novel adversarial domain adaptation transfer learning method for tool wear state prediction
+408|2022|Direct-to-Consumer Testing for Routine Purposes
+409|2022|Decision letter: Target cell-specific synaptic dynamics of excitatory to inhibitory neuron connections in supragranular layers of human neocortex
+410|2022|Editor's evaluation: Target cell-specific synaptic dynamics of excitatory to inhibitory neuron connections in supragranular layers of human neocortex
+411|2022|An Escalated Eavesdropping Attack on Mobile Devices via Low-Resolution Vibration Signals
+412|2022|Relationship Between Speakers' Physiological Structure and Acoustic Speech Signals: Data-Driven Study Based on Frequency-Wise Attentional Neural Netwo
+413|2022|Editor's evaluation: NFATc1 marks articular cartilage progenitors and negatively determines articular chondrocyte differentiation
+414|2022|Adaptive 1-dimensional time invariant learning for inertial sensor-based gait authentication
+415|2022|Augmented Adversarial Learning for Human Activity Recognition with Partial Sensor Sets
+416|2022|DMSTL: A Deep Multi-Scale Transfer Learning Framework for Unsupervised Cross-Position Human Activity Recognition
+417|2022|Holistic-Guided Disentangled Learning With Cross-Video Semantics Mining for Concurrent First-Person and Third-Person Activity Recognition
+418|2022|Integration of deep adaptation transfer learning and online sequential extreme learning machine for cross-person and cross-position activity recogniti
+419|2022|InvisibiliTee: Angle-Agnostic Cloaking from Person-Tracking Systems with a Tee
+420|2022|Editor's evaluation: The regional distribution of resident immune cells shapes distinct immunological environments along the murine epididymis
+421|2022|Decision letter: The regional distribution of resident immune cells shapes distinct immunological environments along the murine epididymis
+422|2022|Enhanced Intrusion Detection System for Remote Healthcare
+423|2022|Editor's evaluation: Involvement of ILC1-like innate lymphocytes in human autoimmunity, lessons from alopecia areata
+424|2022|Decision letter: Involvement of ILC1-like innate lymphocytes in human autoimmunity, lessons from alopecia areata
+425|2022|Discrimination between Cynomolgus Monkey (Macaca Fascicularis) and Humans using Machine Learning and Heart Rate Variability Indices
+426|2022|AMIA’s code of professional and ethical conduct 2022
+427|2022|Demonstrating hitonavi- μ: a novel wearable LiDAR for human activity recognition
+428|2022|Preserving Mental Health Information in Speech Anonymization
+429|2022|ECG-based Cross-Subject Mental Stress Detection via Discriminative Clustering Enhanced Adversarial Domain Adaptation
+430|2022|Driving Anomaly Detection Using Contrastive Multiview Coding to Interpret Cause of Anomaly
+431|2022|Editor's evaluation: Mechanisms and functions of respiration-driven gamma oscillations in the primary olfactory cortex
+432|2022|Influence of various timbre parameters on the unpleasantness of tyre noise
+433|2022|PrivHAR: Recognizing Human Actions from Privacy-Preserving Lens
+434|2022|Dual-Stream Contrastive Learning for Channel State Information Based Human Activity Recognition
+435|2022|A Novel Deep Neural Network Method for HAR-Based Team Training Using Body-Worn Inertial Sensors
+436|2022|PriMask: Cascadable and Collusion-Resilient Data Masking for Mobile Cloud Inference
+437|2022|Domain Adaptation and Language Conditioning to Improve Phonetic Posteriorgram Based Cross-Lingual Voice Conversion
+438|2022|Conscientious Objection Based on Patient Identity: A Virtue Ethics Argument Against LGBTQ+ Discrimination
+439|2022|Video Based Cocktail Causal Container for Blood Pressure Classification and Blood Glucose Prediction
+440|2022|SDFA: Structure-Aware Discriminative Feature Aggregation for Efficient Human Fall Detection in Video
+441|2022|Author response: The regional distribution of resident immune cells shapes distinct immunological environments along the murine epididymis
+442|2022|A privacy-preserving data storage and service framework based on deep learning and blockchain for construction workers' wearable IoT sensors
+443|2022|Coral holobiont research needs spatial analyses at the microbial scale
+444|2022|Generalized Generative Deep Learning Models for Biosignal Synthesis and Modality Transfer
+445|2022|A Novel Joint Adversarial Domain Adaptation Method for Rotary Machine Fault Diagnosis under Different Working Conditions
+447|2022|PiRL: Participant-Invariant Representation Learning for Healthcare
+448|2022|Author response: Olfactory receptor neurons generate multiple response motifs, increasing coding space dimensionality
+449|2022|TASKED: Transformer-based Adversarial learning for human activity recognition using wearable sensors via Self-KnowledgE Distillation
+450|2022|Associations of fertility parameters with fatty acids and DNA methylation in Mexican women undergoing in vitro fertilization
+451|2022|Are scrubs the new white coat? An exploration of MPharm students’ experiences of wearing scrubs
+452|2022|TEXTURES: The History and Art of Black Hair
+453|2022|MM-HAT: Transformer for Millimeter-Wave Sensing Based Human Activity Recognition
+454|2022|Decision letter: GABABR silencing of nerve terminals
+455|2022|Editor's evaluation: GABABR silencing of nerve terminals
+456|2022|A photoplethysmography-based system for talking detection in bedridden patients
+457|2022|FLIoDT: A Federated Learning Architecture from Privacy by Design to Privacy by Default over IoT
+458|2022|Author response: The cellular architecture of memory modules in Drosophila supports stochastic input integration
+459|2022|Editor's evaluation: Autofluorescence imaging permits label-free cell type assignment and reveals the dynamic formation of airway secretory cell assoc
+460|2022|Decision letter: Autofluorescence imaging permits label-free cell type assignment and reveals the dynamic formation of airway secretory cell associate
+461|2022|A Hybrid GAN-Based DL Approach for the Automatic Detection of Shockable Rhythms in AED for Solving Imbalanced Data Problems
+462|2022|Follistatin regulates the specification of the apical cochlea responsible for low-frequency hearing in mammals
+463|2023|Copyright and digital fashion designers: the democratization of authorship?
+464|2023|Open-Set Patient Activity Recognition With Radar Sensors and Deep Learning
+465|2023|Adaptive Weighted Flow Net Algorithm for Human Activity Recognition Using Depth Learned Features
+466|2023|Giant panda mothers can discriminate own neonates from others based on their squalls
+467|2023|Wearable Data Generation Using Time-Series Generative Adversarial Networks for Hydration Monitoring
+468|2023|Reminding Drivers of the Stalking Vehicles on the Road
+469|2023|Self-supervised learning for early detection of neurodegenerative diseases with small data
+470|2023|Can individuals be identified using bio-signal indicators of subjects measured from wearable sensors?
+471|2023|Plastid DNA Barcoding and RtActin cDNA Fragment Isolation of Reutealis Trisperma: A Promising Bioresource for Biodiesel Production
+472|2023|Fine-Grained Soft Ear Biometrics for Augmenting Human Recognition
+473|2023|Multi-Biometric Unified Network for Cloth-Changing Person Re-Identification
+474|2023|A Novel Hybrid Unsupervised Domain Adaptation Method for Cross-subject Joint Angle Estimation from Surface Electromyography
+475|2023|Differentiating Fear from Anxiety Body Odors – The Finetuning of Chemosignals
+476|2023|A novel domain adversarial time-varying conditions intervened neural network for drill bit wear monitoring of the jumbo drill under variable working c
+477|2023|Deep Learning in Medicine
+478|2023|Editor's evaluation: Metabolic consequences of various fruit-based diets in a generalist insect species
+479|2023|Decision letter: Metabolic consequences of various fruit-based diets in a generalist insect species
+480|2023|Comparing children's, teenagers' and young adults' subjective responses to myopia control contact lenses
+481|2023|Announcing the 2022 Journal of Experimental Biology Outstanding Paper Prize shortlist and winner
+482|2023|Author response: NFATc1 marks articular cartilage progenitors and negatively determines articular chondrocyte differentiation
+483|2023|Editor's evaluation: Cortical magnification eliminates differences in contrast sensitivity across but not around the visual field
+484|2023|Decision letter: Cortical magnification eliminates differences in contrast sensitivity across but not around the visual field
+485|2023|Author response: Autofluorescence imaging permits label-free cell type assignment and reveals the dynamic formation of airway secretory cell associate
+486|2023|Decision letter: Structures of NF-κB p52 homodimer-DNA complexes rationalize binding mechanisms and transcription activation
+487|2023|Editor's evaluation: Structures of NF-κB p52 homodimer-DNA complexes rationalize binding mechanisms and transcription activation
+488|2023|Author response: Structures of NF-κB p52 homodimer-DNA complexes rationalize binding mechanisms and transcription activation
+489|2023|Author response: Involvement of ILC1-like innate lymphocytes in human autoimmunity, lessons from alopecia areata
+490|2023|Domain Generalized RPPG Network: Disentangled Feature Learning with Domain Permutation and Domain Augmentation
+491|2023|Tool wear condition monitoring across machining processes based on feature transfer by deep adversarial domain confusion network
+492|2023|Author response: Cortical magnification eliminates differences in contrast sensitivity across but not around the visual field
+493|2023|Inspiration Transfer for Intelligent Design: A Generative Adversarial Network With Fashion Attributes Disentanglement
+494|2023|Author response: Metabolic consequences of various fruit-based diets in a generalist insect species
+495|2023|Micromonospora thermarum sp. nov., an actinobacterium isolated from hot spring soil
+496|2023|Author response: GABABR silencing of nerve terminals
+498|2023|Author response: Gain, not concomitant changes in spatial receptive field properties, improves task performance in a neural network attention model
+499|2023|Computational medicine: Grand challenges and opportunities for revolutionizing personalized healthcare
+500|2023|The human touch: A connected neuro‐cellular skin‐brain network
+501|2023|A Generative Adversarial Network Based Approach for Synthesis of Deep Fake Electrocardiograms
+502|2023|Synthesis of ECG signals using Generative Adversarial Networks
+503|2023|BIOWISH: Biometric Recognition Using Wearable Inertial Sensors Detecting Heart Activity
+504|2023|Modeling the Trade-off of Privacy Preservation and Activity Recognition on Low-Resolution Images
+505|2023|Is cartoonized life-vlogging the key to increasing adoption of activity-oriented wearable camera systems?
+506|2023|Domain Adaptation, Stress, and Burnout Prediction in Shift Workers Using Wearable Data
+507|2023|Wearable EEG-Based Classification of Odor-Induced Emotion
+508|2023|Streptomyces salinarius sp. nov., an actinomycete isolated from solar saltern soil
+509|2023|Editor's evaluation: Continuous, long-term crawling behavior characterized by a robotic transport system
+510|2023|Decision letter: Continuous, long-term crawling behavior characterized by a robotic transport system
+511|2023|Multi-Grained Deep Cascade Learning for ECG Biometric Recognition
+512|2023|Any-to-Any Voice Conversion with F0 and Timbre Disentanglement and Novel Timbre Conditioning
+513|2023|Toward Privacy-Enhancing Ambulatory-Based Well-Being Monitoring: Investigating User Re-Identification Risk in Multimodal Data
+514|2023|Author response: Target cell-specific synaptic dynamics of excitatory to inhibitory neuron connections in supragranular layers of human neocortex
+515|2023|Masked Face Recognition by Reconstructing Face Using Image Inpainting with GAN
+517|2023|Arterial Blood Pressure Waveform Estimation from Photoplethysmogram Under Inter-Subject Paradigm Using Subject-Distinguishable Dataset by U-Net and Do
+518|2023|MCEN: A Multi-modal Compression and Encryption Network for Medical IoT
+519|2023|The Influence of Anti-LGBTQIA+ Legislation on Graduate Medical Education
+521|2023|Author response: Continuous, long-term crawling behavior characterized by a robotic transport system
+522|2023|Spatial-Intensity Transforms for Medical Image-to-Image Translation
+523|2023|Gain modulation and odor concentration invariance in early olfactory networks
+524|2023|A privacy-enhanced human activity recognition using GAN & entropy ranking of microaggregated data
+525|2023|Discrimination, stigmatisation et identité : une revue de littérature
+526|2023|Transfer: Cross Modality Knowledge Transfer using Adversarial Networks -- A Study on Gesture Recognition
+527|2023|Functional neurological disorder: Past, present and future
+528|2023|“Why Don't You Go Down to Wall Street and Get Some Real Crooks?”: Capitalism and Masculinity in GoodFellas, Casino, and The Wolf of Wall Street
+529|2023|Characteristic response of formulation ingredients revealed by ultra high performance liquid chromatography‐electrospray ionization‐high resolution ma
+530|2023|SleepSynth: Evaluating the use of Synthetic Data in Health Digital Twins
+531|2023|Sound-based sleep assessment with controllable subject-dependent embedding using Variational Domain Adversarial Neural Network
+532|2023|Generation of Synthetic ECG Signal Using Generative Adversarial Network With Transformers
+533|2023|Editorial: Marine epibioses
+534|2023|Adversarial Spatiotemporal Contrastive Learning for Electrocardiogram Signals
+536|2023|Pericytes in the disease spotlight
+538|2023|Unsupervised domain adaptation with and without access to source data for estimating occupancy and recognizing activities in smart buildings
+539|2023|AFE-GAN: Synthesizing Electrocardiograms with Atrial Fibrillation Characteristics Using Generative Adversarial Networks *
+540|2023|Domain and Patient Adversarial Multi-Task Learning for Arrhythmia Classification
+541|2023|No Person Detected
+542|2023|A perspective on human activity recognition from inertial motion data
+543|2023|Editorial: The importance of olfaction in intra- and interspecific communication, volume II
+544|2023|Advances of Future IoE Wireless Network Technology
+545|2023|Fluent or discriminated? English language and experiential sources of career self-efficacy among Asian international students in the United States
+546|2023|Generative Artificial Intelligence: More of the Same or Off the Control Chart?
+547|2023|Employing Generative Networks for Synthetic Phonocardiogram and Electrocardiogram Signal Creation: A Privacy-Ensured Approach to Data Augmentation in 
+548|2023|Commentary by Gácsi et al. (2023) highlights general misconceptions within the field of dog domestication and dog–wolf comparisons
+549|2023|Show not Tell – Made in Heaven Season 2
+550|2023|EMG-Based Cross-Subject Silent Speech Recognition Using Conditional Domain Adversarial Network
+551|2023|Trans Women Are Women, and Sport Is a Human Right
+552|2023|Multi-view Feature Learning Based on Texture Description for Palm-Print Recognition
+553|2023|Artificial Intelligence and Vascular Surgery: A Glance into the Crystal Ball
+554|2023|Phase Randomization: A data augmentation for domain adaptation in human action recognition
+555|2023|Gesture-Independent User Authentication Using WiFi
+556|2023|Blinder: End-to-end Privacy Protection in Sensing Systems via Personalized Federated Learning
+557|2023|Unsupervised Domain Adaptation for Mitigating Sensor Variability and Interspecies Heterogeneity in Animal Activity Recognition
+559|2023|InspirNET: An Unsupervised Generative Adversarial Network with Controllable Fine-grained Texture Disentanglement for Fashion Generation
+561|2023|SEAFL: Transforming Federated Learning for Enhanced Privacy in 6G-Enabled Vehicles
+562|2023|Adaptive Gait Feature Learning Using Mixed Gait Sequence
+563|2023|A domain adversarial graph convolutional network for intelligent monitoring of tool wear in machine tools
+564|2023|GANcMRI: Cardiac magnetic resonance video generation and physiologic guidance using latent space prompting.
+565|2023|GANcMRI: Cardiac magnetic resonance video generation and physiologic guidance using latent space prompting
+567|2023|A multi-domain mixture density network for tool wear prediction under multiple machining conditions
+568|2023|SOCIETY OF CRITICAL CARE MEDICINE 53RD CRITICAL CARE CONGRESS
+569|2023|CAvatar: Real-time Human Activity Mesh Reconstruction via Tactile Carpets
+570|2023|PrivECG: generating private ECG for end-to-end anonymization
+571|2024|The New Genetics of Sexuality
+572|2024|A survey of Deepfake and related digital forensics
+573|2024|UniID: Spoofing Face Authentication System by Universal Identity
+574|2024|A NOVEL MULTIMODAL BIOMETRIC SYSTEM BASED ON DEEP FUSION OF ECG AND EAR
+575|2024|SmartSit: Sitting Posture Recognition Through Acoustic Sensing on Smartphones
+576|2024|Surface EMG-Based Intersession/Intersubject Gesture Recognition by Leveraging Lightweight All-ConvNet and Transfer Learning
+577|2024|Wearable Wisdom: A Bi-Modal Behavioral Biometric Scheme for Smartwatch User Authentication
+578|2024|A trajectory protection method based on differential privacy and semantic attributes
+579|2024|Why is it difficult to reach consensus in interpersonal value conflict situations? Theoretical explanations and mediation strategies
+580|2024|TwinMe4AD: WGAN-based Digital Twins for Anomaly Detection
+581|2024|An ECG Deep Learning user identification architecture using ECG sex recognition as a selective parameter
+582|2024|Synthesis of Multimodal Cardiological Signals Using a Conditional Wasserstein Generative Adversarial Network
+583|2024|Privacy-Oriented Feature Selection for Multivariate Time Series Classification
+584|2024|Transparency in the Wardrobe. Wearables Against Surveillance
+585|2024|Blockchain-Integrated Federated Learning for Cross-Institutional Medical Research
+586|2024|i-Sample: Augment Domain Adversarial Adaptation Models for WiFi-based HAR
+587|2024|Exploring Structure Incentive Domain Adversarial Learning for Generalizable Sleep Stage Classification
+588|2024|Self-supervised New Activity Detection in Sensor-based Smart Environments
+589|2024|Convolutional Neural Network with CBAM Module for Fitness Activity Recognition Using Wearable IMU Sensors
+590|2024|Fusing consensus knowledge: A federated learning method for fault diagnosis via privacy-preserving reference under domain shift
+591|2024|Moonwalk: Advancing Gait-Based User Recognition on Wearable Devices with Metric Learning
+592|2024|Prediction of arterial blood pressure waveforms based on Multi-Task learning
+593|2024|Cross-Modal Federated Human Activity Recognition
+594|2024|Unsupervised Adversarial Domain Adaptation for Estimating Occupancy and Recognizing Activities in Smart Buildings
+595|2024|Semantic representation and comparative analysis of physical activity sensor observations using MOX2-5 sensor in real and synthetic datasets: a proof-
+596|2024|Cross-user activity recognition using deep domain adaptation with temporal relation information
+597|2024|Cardiovascular magnetic resonance imaging-guided right heart catheterizations for cardiac pressure–volume loop analyses
+598|2024|Unsupervised Adversarial Domain Adaptation in Wearable Physiological Sensing for Construction Workers’ Health Monitoring Using Photoplethysmography
+600|2024|Estimation of electrical muscle activity during gait using inertial measurement units with convolution attention neural network and small-scale datase
+601|2024|Machine learning algorithms for detection of visuomotor neural control differences in individuals with PASC and ME
+602|2024|Single-Lead ECG Cross-Session Identification Based on Conditional Domain Adversarial Network
+603|2024|Adversarial AI applied to cross-user inter-domain and intra-domain adaptation in human activity recognition using wireless signals
+604|2024|Exploring the Impact of Synthetic Data on Human Gesture Recognition Tasks Using GANs
+605|2024|EdgeGAN: Enhancing Sleep Quality Monitoring in Medical IoT Through Generative AI at the Edge
+606|2024|UPR-BP: Unsupervised Photoplethysmography Representation Learning for Noninvasive Blood Pressure Estimation
+607|2024|Generating Synthetic Health Sensor Data for Privacy-Preserving Wearable Stress Detection
+608|2024|Lip Feature Disentanglement for Visual Speaker Authentication in Natural Scenes
+609|2024|Digital Twins for Stress Management Utilizing Synthetic Data
+610|2024|Federated Learning Approaches for Intrusion Detection Systems: An Overview
+612|2024|M4X: Enhancing Cross-View Generalizability in RF-Based Human Activity Recognition by Exploiting Synthetic Data in Metric Learning
+614|2024|Remembering Everything Makes You Vulnerable: A Limelight on Machine Unlearning for Personalized Healthcare Sector
+615|2024|A Hybrid Machine Learning Approach for Intrusion Detection and Mitigation on IoT Smart Healthcare
+616|2024|Activity Recognition Protection for IoT Trigger-Action Platforms
+617|2024|Federated Learning for Enhanced ECG Signal Classification with Privacy Awareness
+618|2024|Graph-Based Human Activity Reasoning from Multi-Person Motion Trajectories
+619|2024|Packets Partition Network for WiFi-Based Human Activity Recognition
+620|2024|Emerging Trends of Artificial Intelligence in Detecting Neurodegeneration
+621|2024|Reducing Sample Selection Bias in Clinical Data through Generation of Multi-Objective Synthetic Data
+622|2024|Development and Validation of a Real-Time Service Model for Noise Removal and Arrhythmia Classification Using Electrocardiogram Signals
+623|2024|Performance validity testing: the need for digital technology and where to go from here
+624|2024|A generalization model for arrhythmia classification based on Spectral feature extraction and domain generalization
+626|2024|Editorial: Artificial intelligence solutions for global health and disaster response: challenges and opportunities
+627|2024|Radar-Based Elderly Fall Detection Using Smoothed Pseudo Wigner Ville Distribution and XGBoost Learning
+628|2024|Designing Smart Learning Environments: Integrating IoT and Sensor Data for Personalized Instruction
+629|2024|Modulation of olfactory bulb activity by serotoninergic inputs in odor‐associative learning
+630|2024|Unsupervised adversarial neural network for enhancing vasculature in photoacoustic tomography images using optical coherence tomography angiography
+631|2024|Inked Expressions: An appreciation of selected contemporary tattoo art among Ghanaians in Kumasi and Accra metropolises
+632|2024|Fall-related gait pattern recognition based on surface electromyography using a hybrid neural network with transfer learning
+633|2024|Inked Expressions: An appreciation of selected contemporary tattoo art among Ghanaians in Kumasi and Accra metropolises
+634|2024|Capsule Neural Networks as Noise Stabilizer for Time Series Data
+635|2024|A simplified adversarial architecture for cross-subject silent speech recognition using electromyography
+637|2024|Exploring the frontier of microbiome biomarker discovery with artificial intelligence
+638|2024|Dynamic data processing: Recursive least-squares
+639|2024|An Overview of Deepfake Video Detection Using Remote Photoplethysmography
+640|2024|General-purpose pre-trained large cellular models for single-cell transcriptomics
+641|2024|A Trustworthy Authentication Against Visual Master Face Dictionary Attacks (Trauma)
+642|2024|The deep learning-based physical education course recommendation system under the internet of things
+643|2024|Generative adversarial networks (GANs) to produce synthetic 12-lead electrocardiogram signals for specific and rare diseases: a novel, powerful tool t
+644|2024|Create a Realistic IoT Dataset Using Conditional Generative Adversarial Network
+645|2024|Cross-Material Adversarial Neural Network Tool Wear Monitoring for Drilling Aerospace Stacks
+646|2024|Ui-Ear: On-Face Gesture Recognition Through On-Ear Vibration Sensing
+647|2024|Machine Learning-Based Security Approaches for Wireless Body Area Networks
+648|2024|DeepFake ECG
+649|2024|Corrigendum: Editorial: Physiological signal processing for wellness
+650|2024|Class-Aware Sample Weight Learning for Cross-Modal Unsupervised Domain Adaptation in Cross-User Wearable Human Activity Recognition
+651|2024|Multi-Level and Multi-Scale Representation Learning for Cross-Person Activity Recognition in Wireless Networks
+652|2024|Disentangled Hybrid Transformer for Identification of Infants with Prenatal Drug Exposure
+654|2024|Federated Learning for Privacy-Preserving Data Analytics in Healthcare
+655|2024|PPHAR-GAN: Privacy-Preserving Action Recognition Using Generative Adversarial Network-Based Deep Learning In Surveillance Videos
+656|2024|DeepSurf2-FF: Introducing Force Fields in Deep Learning for Improving in-Silico Prediction of Bcr-Antigen Interactions in B Cell Lymphomas
+657|2024|Non-Contact Cross-Person Activity Recognition by Deep Metric Ensemble Learning
+658|2024|Discriminating Between Indoor and Outdoor Environments During Daily Living Activities Using Local Magnetic Field Characteristics and Machine Learning 
+659|2024|Hydra-TS: Enhancing Human Activity Recognition With Multiobjective Synthetic Time-Series Data Generation
+661|2024|Assessing the invertibility of deep biometric representations: Investigating CNN hyperparameters for enhanced security against adversarial attacks
+662|2024|Generation of Atrial Fibrillation Electrocardiogram and Atrial Fibrillation Classification Based on BiLSTM-CNN Generative Adversarial Network
+663|2024|Adaptive Domain-Adversarial Multi-Instance Learning for Wearable-Sensor-Based Parkinson’s Disease Severity Assessment
+664|2024|Predicting User Activities and Device Interactions Using Adversarial Sensor Data: A Machine Learning Approach
+665|2024|Multi-source domain generalization tool wear prediction based on wide convolution weighted antagonism
+666|2024|Enhancing Privacy in Artificial Intelligence Services Using Hybrid Homomorphic Encryption
+668|2024|Advances in deep learning for personalized ECG diagnostics: A systematic review addressing inter-patient variability and generalization constraints
+669|2024|Domain generalization with semi-supervised learning for people-centric activity recognition
+670|2024|Federated Learning in Smart Healthcare: A Comprehensive Review on Privacy, Security, and Predictive Analytics with IoT Integration
+671|2024|Cognition Transferring and Decoupling for Text-Supervised Egocentric Semantic Segmentation
+672|2024|SE-MSResNet: A lightweight squeeze-and-excitation multi-scaled ResNet with domain generalization for sleep apnea detection
+673|2024|Introduction to the Special Issue on Security and Privacy of Avatar in Metaverse
+674|2025|Locomotion Modes Recognition Driven by Time-Variant Muscle Synergy Feature
+676|2025|Cross-User Activity Recognition Using Deep Domain Adaptation With Temporal Dependency Information
+677|2025|Deep Learning-Driven Biometric Security: Advancing Liveness Detection and Anti-Spoofing Techniques
+678|2025|Adversarial Perturbation for Sensor Data Anonymization: Balancing Privacy and Utility
+679|2025|A Privacy‐Preserving Federated Learning Framework for Ambient Temperature Estimation With Crowdsensing and Exponential Mechanism
+680|2025|ED4: Explicit Data-Level Debiasing for Deepfake Detection
+681|2025|FSSL-Integrated Consumer Electronics: Ensuring Secure and Efficient AI in Biomedical and Healthcare Applications
+682|2025|Conditional GAN-Based ECG Signal Denoising With Skin-Electrode Impedance Modeling
+683|2025|Enhancing Accountability, Resilience, and Privacy of Intelligent Networks With XAI
+684|2025|A Comprehensive Review of Telemetry Data-Driven AI Cybersecurity Solutions in IoT-Based Insurance Ecosystems
+685|2025|Age Invariant Face Recognition Using Feature Level Fused Morphometry of Lip-Nose and Periocular Region Features
+686|2025|Explainable Deep Neural Network for Multimodal ECG Signals: Intermediate Versus Late Fusion
+687|2025|Equal Treatment as Acknowledgment: A Legislative Response to Gender-Affirming Care Restrictions in Michigan
+688|2025|Enhancing Security and Privacy in Occluded Face Recognition: A Human‐Centered GAN‐Based Approach for Masked Identities in High‐Security Environments
+689|2025|Graph-Based Adversarial Domain Generalization with Anatomical Correlation Knowledge for Cross-User Human Activity Recognition
+690|2025|DDRAD-seq based identification of genetic markers to facilitate the assessment of clonal versus sexual reproduction in dichrostachys cinerea
+691|2025|Cross-Modal Learning for Practical Dual-Task Gait Monitoring
+692|2025|Multimodal Identity Recognition in Complex Environments Based on Millimeter-Wave Radar
+693|2025|DYNAMIC STABILITY IN LEGGED ROBOTICS: ADVANCES AND CHALLENGES
+694|2025|E-CWGAN: A Novel Encoder-Assisted Generative Adversarial Network for Surface EMG Signal Data Augmentation
+695|2025|CLEP-GAN: an innovative approach to subject-independent ECG reconstruction from PPG signals
+696|2025|Mobility analytics based on passive sensing data
+697|2025|Symmetric kernels and beyond for human activity recognition
+698|2025|Empowering Smart Meter Applications: GAN-Generated Synthetic Data for Water and Power Analysis
+699|2025|Passive sensing and active protection: privacy and security challenges in emerging virtual environments and mobile systems
+700|2025|Deepfake Generation and Detection in the Era of Digital Media
+701|2025|Testing Bloch's law for the discrimination of complex landscape images
+702|2025|Bosea psychrotolerans sp. nov., a psychrotrophic alphaproteobacterium isolated from Lake Michigan water
+703|2025|Applications of AI in Cardiovascular Disease Detection — A Review of the Specific Ways in which AI Is Being Used to Detect and Diagnose Cardiovascular
+704|2025|Applications of AI in Cancer Detection — A Review of the Specific Ways in which AI Is Being Used to Detect and Diagnose Various Types of Cancer
+705|2025|Secure Decentralized ECG Prediction: Balancing Privacy, Performance, and Heterogeneity
+706|2025|Generative AI in Wearables: Exploring the Impact of GANs, VAEs, and Transformers*
+707|2025|Outlining the Psychological Profile of Persistent Depression in Fibromyalgia Patients Through Personality Assessment Inventory (PAI)
+708|2025|AVENUE: A Novel Deepfake Detection Method Based on Temporal Convolutional Network and rPPG Information
+709|2025|Do goats recognise humans cross-modally?
+710|2025|Artificial intelligence is going to transform the field of endocrinology: an overview
+712|2025|Sporotrichosis in Cats Caused by Sporothrix brasiliensis in Two Microregions of Brazil
+713|2025|ECG signal generation using feature disentanglement auto-encoder
+714|2025|Exploring Audio Editing Features as User-Centric Privacy Defenses Against Large Language Model(LLM) Based Emotion Inference Attacks
+715|2025|The Health of Nations at The Hague
+716|2025|3D skin mapping for personalized dermatological treatment
+717|2025|Integrating generative adversarial networks with IoT for adaptive AI-powered personalized elderly care in smart homes
+718|2025|Seeing without revealing: Privacy-Aware Computational Cameras and Decentralized Learning Frameworks
+720|2025|Data collection, enhancement, and classification of functional near-infrared spectroscopy motor execution and imagery
+721|2025|SCAGOT: Semi-Supervised Disentangling Context and Activity Features Without Target Data for Sensor-Based HAR
+722|2025|MobHAR: Source-free Knowledge Transfer for Human Activity Recognition on Mobile Devices
+723|2025|Domain-Adversarial Neural Networks (DANN) for Cross-Sport Activity Recognition
+724|2025|CAT-LCAN: A Multimodal Physiological Signal Fusion Framework for Emotion Recognition
+725|2025|Editorial: Bench to bedside: AI and remote patient monitoring
+726|2025|Constructing a New Understanding of Hijab
+727|2025|Exploring Facial Kinship Verification through Contactless Heart Activity Analysis
+728|2025|Real-time Adversarial Attack to Deep Learning-based Wi-Fi Human Activity Recognition
+729|2025|Generative AI in Personalized Medicine
+730|2025|Multimodal Discriminative Network for Emotion Recognition Across Individuals
+731|2025|Improving Machine Learning–Based Bacterial Discrimination by Learning Single‐Cell Raman Data From Multiple Growth Phases
+732|2025|Synthetic ECG signal generation using generative neural networks
+733|2025|Editorial: Sex differences in sleep and circadian rhythms
+734|2025|Monitoring Vital Signs in Vehicles using mm-Wave Radar and Machine Learning Approaches
+735|2025|CMD-HAR: Cross-Modal Disentanglement for Wearable Human Activity Recognition
+736|2025|The Impact of Deepfakes on Digital Media Authenticity
+737|2025|Design of an Immersive Basketball Tactical Training System Based on Digital Twins and Federated Learning
+738|2025|Deepfake Detection Using a Hybrid Deep Learning Approach with Swin Transformers and ConvNeXt
+739|2025|Mitigating the Impact of Electrode Shift on Classification Performance in Electromyography-Based Motion Prediction Using Sliding-Window Normalization
+740|2025|Research on Cross-Scene Human Activity Recognition Based on Radar and Wi-Fi Multimodal Fusion
+741|2025|A Multimodal CNN–Transformer Network for Gait Pattern Recognition with Wearable Sensors in Weak GNSS Scenarios
+742|2025|Hybrid Deep Learning Technique-Based Multimodal Multi-Instance Cancelable Biometric Recognition System
+743|2025|Adaptive Differential Privacy in Federated Edge AI for Medical IoT: Energy-Efficient, HIPAA-Compliant Frameworks for Distributed Real-Time Diagnostics
+744|2025|Wi-Spoof: Generating adversarial wireless signals to deceive Wi-Fi sensing systems
+745|2025|Disentangled adaptive fusion transformer using adversarial perturbation for egocentric action anticipation
+746|2025|A few-shot learning-based dual-input neural network for complex spectrogram recognition system with millimeter-wave radar
+747|2025|Advancing Behavior Modeling in Smart Buildings through Open Set, Universal, and Generalized Domain Adaptation
+749|2025|A sleep staging model based on adversarial domain generalized residual attention network
+750|2025|EveGuard: Defeating Vibration-based Side-Channel Eavesdropping with Audio Adversarial Perturbations
+751|2025|Cross-Subject Emotion Recognition with CT-ELCAN: Leveraging Cross-Modal Transformer and Enhanced Learning-Classify Adversarial Network
+752|2025|An Adversarial Learning Framework for Reliable Myoelectric Force Estimation Under Fatigue
+753|2025|Pattern Recognition Using Hybrid Framework for Person Identification: Retinal Iris Image Analysis
+754|2025|Challenges and Limitations of Generative AI in Synthesizing Wearable Sensor Data
+755|2025|New level of evidence grading system for Guidelines, artificial intelligence, and adult congenital heart disease
+756|2025|Unsupervised Domain Adaptation With Source Data for Estimating Occupancy and Recognizing Activities in Smart Buildings
+757|2025|Using Digital Phenotyping to Discriminate Unipolar Depression and Bipolar Disorder: Systematic Review
+758|2025|Multi-Source Domain Generalization for CSI-Based Human Activity Recognition
+759|2025|Preliminary Study of Step-Count Authentication using Wearable Device
+761|2025|Specific-Task and Multi-session Brain Fingerprint Identification with Joint Disentangled Representation
+762|2025|Optimized Federated Learning for Multimodal Big Data Fusion in Elderly Chronic Disease Management
+763|2025|Individual Gait Identification Using FBG Accelerometer-Based Bispectrum Features and Unsupervised Clustering
+764|2025|GenFi: Enhancing WiFi-Based Human Activity Recognition to Unseen Scenario Via Feature Disentanglement and Meta-Learning
+765|2025|HandID: Towards Unobtrusive Gesture-independent User Authentication on Smartphones Using Vibration-based Hand Biometrics
+766|2025|Combining Blockchain and AI to Secure Federated Health Records
+767|2025|Reconstructing ECG-Like Signals From Millimeter-Wave Radar Echoes: A Generative Adversarial Network Approach
+768|2025|AdvFaceGAN: a face dual-identity impersonation attack method based on generative adversarial networks
+769|2025|Privacy Risk Assessment Frameworks for Large-Scale Medical Datasets Using Computational Metrics
+770|2025|A Workflow for Synthetic Biometric in-Edge Data Generation using GAN based models
+771|2025|Investigating Transformer-Based GANs for Realistic ECG Time-Series Data Generation
+772|2025|ECG De-Anonymization: Real-World Risks and a Privacy-by-Design Mitigation Strategy
+773|2025|Synthetic Data Generation for Physical Activity in Wearable Devices: A Multivariate Time Series Approach
+774|2025|Phys-EdiGAN: A privacy-preserving method for editing physiological signals in facial videos
+775|2025|Adversarial domain adaptation for cross-user activity recognition via noise diffusion model
+776|2025|Cross-parameter grinding disc wear condition monitoring via weighted multi-source deep subdomain adversarial adaptation network
+777|2025|Privacy-Preserving Federated Reinforcement Learning for Chronic Disease Management in IoT Healthcare Using MAML and Graph Neural Networks
+778|2025|Personalized federated learning for sedentary behavior classification with heterogeneous feature distributions under adversarial threats
+779|2025|Elevating Next Generation Wireless Devices Towards Contactless Sensing for Healthcare Applications
+780|2025|Novel Deep Learning Models for Radar-Based Human Activity Recognition
+781|2025|Correlation-Aware Multi-Similarity Learning for Federated Human Activity Recognition
+782|2025|Efficient Interactive Cascade Learning for User-Aware Personalization in Edge Activity Recognition
+783|2025|Decentralized Learning using Hashgraph Consensus
+784|2025|Feature-Guided Zero-Shot Learning for Handwriting Verification Using Inertial Sensors
+785|2025|Towards Cross-Subject EMG Pattern Recognition via Dual-Branch Adversarial Feature Disentanglement
+786|2025|Linkage Attacks Expose Identity Risks in Public ECG Data Sharing
+787|2025|An Advanced Hierarchical Federated Learning-Based Framework for IoMT Cybersecurity Threat Detection
+788|2025|Cardiac left ventricular MRI texture analysis to derive texture characteristics of a healthy population: clinical implications
+789|2025|İnsansız hava araçlarında siber saldırılara karşı akıllı saldırı tespit sistemi
+790|2025|AI-Assisted Health Awareness Platforms: Transforming Public Health Through Mobile Technology
+791|2025|GENERATIVE ADVERSARIAL NETWORKS AND DEEPFAKE FORENSICS: DETECTING SYNTHETIC AUDIO, VIDEO, AND DOCUMENT MANIPULATION
+792|2025|Time-MAGNET: Federated Multimodal Graph Neural Expert Transformer for Human Activity Recognition
+793|2025|Deepfake Detection Using Deep Learning: A Review
+794|2025|REACT: REinforcement Learning-Based Adaptive ECG Anonymization and Privacy Threat Mitigation*
+795|2025|Development of Adversaries Detection Framework using Ensemble of Residual Autoencoders with Attention Mechanism in Wireless Body Area Networks
+796|2025|An Enhanced Conditional GAN-based PPG Data Augmentation for Cardiovascular Disease Detection
+797|2025|Feature-Augmentation Based Cross Domain Human Activity Recognition Using Wi-Fi Signals
+798|2025|Building Trustworthy Artificial Intelligence of Things Systems in Adversarial Environments
+799|2025|A modality-wise multi-modal transfer learning and dual stream CNN-Transformer hybrid network for ACC-sEMG-based continuous estimation of finger joint 
+800|2025|Federated Learning Models for Secure and Distributed Cardiac Health Monitoring in IoT Enabled Pacemaker Ecosystems
+801|2025|Evaluative Study of Recent Developments in Secure Mobile and Biometric Authentication for IoT Infrastructure
+802|2025|Generative AI in Neurodegenerative Disorders: Innovations, Views, and Obstacles
+803|2025|Real Time AI Adaptation in Wearable Health Monitoring Leveraging Generative Models for Intelligent Feedback and Anomaly Detection
+804|2025|Cross-device Zero-shot Label Transfer via Alignment of Time Series Foundation Model Embeddings
+805|2025|Adaptive Optimization with Federated Learning for Gait Severity Gradation Based on IMU - FedGait
+806|2025|Gait-Based User Authentication System Using Machine Learning on Mobile Devices
+807|2025|Perspective Chapter: The Faint Whispers of the Heart – Next-Generation Sentiment Analysis and “Empathy Algorithms”
+808|2025|Embedded Inter-Subject Variability in Adversarial Learning for Inertial Sensor-Based Human Activity Recognition
+809|2025|EchoGPT: An Interactive Cardiac Function Assessment Model for Echocardiogram Videos
+810|2025|Energy-efficient privacy-preserving AI models for real-time health monitoring in mobile IoT networks for professional sports applications
+811|2025|AI‐Driven Secure Map Construction for UAV Inspection in Edge‐Cloud Collaborative IIoT Systems
+812|2025|My Pillow Knows My Sleep: Sleep Monitoring with Computational Fabrics in the Pillowcase
+813|2025|Multimodal Fusion for AI-Driven Healthcare: Integrating Genomic, EHR, and Wearable Sensor Data in a Federated 6G Framework with Explainable AI
+815|2025|Integrating Differential Privacy Techniques in Data Mining for Healthcare Applications
+816|2025|CMSE-DGNet: A cutting mechanism-guided spatial-scale enhanced domain generalization network-based method for tool wear monitoring
+817|2025|Research on Face Age Synthesis Method
+819|2025|A Two-Tier Authentication Framework Integrating Post-Quantum Cryptography with AI-Based Emotion Recognition
+820|2025|Secure Over the Air and Logging in Smart Devices via Blockchain Evaluation: Blockchain Protocols for Intelligent Consumer Electronics Security
+821|2025|Vehicle Speed Invariant Drive-By Bridge Damage Detection
+822|2025|Gait phase recognition of children with cerebral palsy via deep learning based on IMU data from a soft ankle exoskeleton
+823|2025|IoT-Driven Predictive Analytics for Smart Medical Devices
+824|2025|Deploying Secure and Interpretable Medical AI Models on Edge Devices: A 6G-Enabled FL-GAN Framework
+825|2025|Supervised Learning with CLAP-Based Features for Accurate Acoustic Activity Recognition
+826|2025|SAFE-MED for Privacy-Preserving Federated Learning in IoMT via Adversarial Neural Cryptography
+827|2025|Deep Learning-Based Hand Gesture Recognition Using Electromyography Signals
+828|2025|Generative AI-based Healthcare Recommender System
+829|2025|A Federated Siamese–Autoencoder Framework For Robust ECG-Based Biometric Authentication With Spoof Attack Detection
+830|2025|Toward effective and generalisable machine learning for biosignal time series
+831|2025|RDiffGAN-ECG: High-quality specific R-peaks conditional ECG generation using denoising diffusion generative adversarial network with state space model
+832|2025|Generative AI for Medical Data Augmentation: A Two-Dimensional Review of Techniques, Modalities, and Governance Challenges
+833|2025|LiDAR Place Recognition Based on Range Image and Column-Shift-Invariant Attention
+834|2025|A Novel Lightweight Deep Learning Algorithm Based on Attention Mechanisms for Gesture Recognition Using WiFi Signals
+835|2025|Lightweight MobileNetV1+GRU for ECG Biometric Authentication: Federated and Adversarial Evaluation
+836|2025|Driver Distraction Detection in Conditionally Automated Driving Using Multimodal Physiological and Ocular Signals
+837|2025|Video-DPRP: A Differentially Private Approach for Visual Privacy-Preserving Video Human Activity Recognition
+838|2025|MKFi: Temporally robust WiFi CSI-based activity recognition under data scarcity
+839|2025|Toward TinyDPFL systems for real-time cardiac healthcare: Trends, challenges, and system-level perspectives on AI algorithms, hardware, and edge intel
+840|2025|Enhancing Out-of-distribution Generalisation for Robust Camera-based Remote Physiological Sensing
+841|2025|Explainable Contrastive Learning Framework for EEG-Based Affective Computing in Privacy-Preserving Consumer Devices
+842|2025|Editorial: Integrating AI and machine learning in advancing patient care: bridging innovations in mental health and cognitive neuroscience
+843|2025|Analysis of Sensor Location and Time–Frequency Feature Contributions in IMU-Based Gait Identity Recognition
+844|2025|Multi-source feature augmentation adversarial domain generalization method for tool wear condition monitoring on unseen machine tools
+845|2025|Artificial intelligence: challenges and opportunities
+846|2025|The Invariant Neural Representation of Neurons in Pigeon’s Ventrolateral Mesopallium to Stereoscopic Shadow Shapes
+847|2025|Explore the Evolution of Deepfake Detection Techniques, focusing on the Transition from Traditional Methods to Hybrid Deep Learning Approaches
+848|2025|Hierarchical Multimodal Fusion with Phased Training for Automated Pain Recognition in the X-ITE Challenge*
+849|2025|AI Generated Data Sets for Prediction of Chronic Diseases
+850|2025|Who's Wearing? Ear Canal Biometric Key Extraction for User Authentication on Wireless Earbuds
+851|2025|Self-Supervised Contrastive Pre-Training for EEG-Based Recognition via Cross Device Representation Consistency
+852|2025|Efficient ECG Beat Classification Using SMOTE-Enhanced SimCLR Representations and a Lightweight MLP
+853|2025|Few-Shot Cross-Subject EEG Cognitive Load Assessment Based on Global Cross-Attention Domain Adaptation
+855|2025|Enhancing of System: Monitoring with Generative Type AI with IoT Support
+856|2025|Enhancing Data Privacy in IoT-Enabled Healthcare Systems through Federated Learning and Secure Data Fusion
+857|2025|Securing Health: The Convergence of AI and Cybersecurity in Healthcare
+858|2025|IMU2SKE: Hierarchical Contrastive Learning-Empowered Video-Based Detection of Freezing of Gait in Parkinson's Disease
+859|2025|MVMRA: A Multiview Multirange Attention Network for Holter Heartbeat Classification
+860|2025|Interpretable machine learning for identifying individual-specific cardiogram signatures
+861|2025|LiteGate-SST: A Spectral-Spatial-Temporal Lightweight Network with Unified Gating for Cross-Subject EEG Attention Recognition
+862|2025|Attentive-VGG: Edge-Optimized Radar HAR with Physics-Compliant Augmentation
+863|2025|Data Acquisition and Preprocessing Techniques for Medical Imaging and IoT Healthcare Devices
+864|2025|DEEPFAKE DETECTION USING ADVANCED IMAGE PROCESSING AND MACHINE LEARNING TECHNIQUES FOR CYBERSECURITY
+865|2025|Adaptive time series classification using virtual adversarial domain adaptation techniques
+866|2025|Detecting the Onset of Neurological Critical Events via Structure-Informed AI: Clinical Applications in Epilepsy and Amyotrophic Lateral Sclerosis
+867|2025|Deepfake-Resistant Telehealth: Multi-Factor Voice-Face-Contextive Verification Under Real-Time Constraints
+868|2025|Light Weight Deep Learning for Enhancing Security in IoT and Smart Devices
+869|2025|Is your personal data safer to disclose? An exploratory analysis of reidentification risk
+870|2025|Deepfake-Resistant Telehealth: Multi-Factor Voice-Face-Contextive Verification Under Real-Time Constraints
+871|2025|Is your personal data safer to disclose? An exploratory analysis of reidentification risk
+872|2025|NeuroAgent-X: A Self-Evolving Cognitive Agent for Securing Consumer IoT Systems Against AI-Enabled Anomalies and Adversarial Threats
+873|2025|Cross-View Cross-Modal Unsupervised Domain Adaptation for Driver Monitoring System
+874|2025|Generalizable Blood Pressure Estimation from Multi-Wavelength PPG Using Curriculum-Adversarial Learning
+875|2025|AT-PMF: Progressive multi-modal fusion with adversarial training for physiological emotion recognition
+876|2025|FreqLT: Frequency-Domain Linear Transformation for Privacy-Preserving and Efficient Machine Learning on Wearable Sensor Signals
+877|2025|Domain Adversarial Learning for GRIP Force Estimation Across Variable Arm Postures Using High-Density EMG
+878|2025|Reimagining the frailty review: meaning, metrics, and the missed opportunity in global ageing care
+879|2025|PoseBasketNet
+880|2025|A cross-process welding penetration status prediction algorithm based on unsupervised domain adaptation in laser and TIG welding
+881|2025|Advancing Real-Time Facial Expression Recognition: A Deep Learning-Based Video Stream Analysis
+882|2025|Self-supervised Dual-view Framework with Tailored Negative Sampling for New Activity Detection
+883|2025|Explainable ECG Analysis by Explicit Information Disentanglement With VAEs
+884|2025|Privacy on the Fly: A Predictive Adversarial Transformation Network for Mobile Sensor Data
+885|2025|Towards Accurate Cuffless Blood Pressure Estimation with Reduced Calibration Requirements
+886|2025|CAKF-CL: Confidence-Aware Kalman Filtering and Contrastive Learning for Vision-Based Fall Detection
+887|2025|Thermally Activated Dual-Modal Adversarial Clothing against AI Surveillance Systems
+888|2025|SDTP-VA: An AI-Resistant Visualization and Secure Data Transmission Framework for Wearable Consumer IoT in Sports Training
+889|2025|Wi-ViTAL: Domain Generalization of Wireless Human Activity Recognition Using Linear Attention Vision Transformer With Adversarial Learning
+890|2025|TFA-Net: A Temporal-Frequency-Adversarial Network with Few-Shot Calibration for Robust ECG-Based Emotion Recognition
+891|2025|Sex and age estimation from cardiac signals captured via radar using data augmentation and deep learning: a privacy concern
+893|2025|Counter-UAS Fratricide Prevention Through Multi-Modal Proof Architecture - Technical Architecture
+894|2025|Secure and adaptive authentication in fog-assisted smart homes using personalized federated learning
+895|2025|A Multi-Layered Framework for Robust Real-Time Fraud Detection Against Deepfake Attacks in Digital Banking
+896|2025|Multimodal Emotion Recognition Using Physiological Signals
+897|2025|Physically Realistic Sequence-Level Adversarial Clothing for Robust Human-Detection Evasion
+898|2025|CLEP-GAN: an innovative approach to subject-independent ECG reconstruction from PPG signals
+899|2025|M-Ring: A Lightweight Ring for Gesture Interaction and User Authentication With Multimodal Fusion
+900|2025|Jack of many Faces: A Step Towards Facial Expression and Physiological State Analysis with a Single Network
+901|2025|A Unified Adversarially-Robust and Privacy-Preserving Federated Learning Framework for Multimodal Healthcare IoT
+902|2025|A Multi-Attribute CNN Framework for Deepfake Forensics
+903|2025|Recognition and Analysis of Epileptic Seizures using Machine Learning Classification Methods
+904|2025|Centralized fog computing security platform for IoT and cloud in healthcare system
+905|2025|Cybersecure End-to-End FPGA-Accelerated ECG Monitoring for Precision Diagnosis With Personalized CWT and Adversarial Defense
+906|2025|WiFi-Based Person-Centric Sensing
+907|2025|Healthcare IoT Mitigating Cyber Threat for Detecting Anomaly Using Generative Adversarial Networks
+908|2025|Developing Privacy Frameworks for Motion Sensor Data in Next-Generation Wearable Devices
+909|2025|SECURE AND EXPLAINABLE AI FOR REMOTE PATIENT MONITORING: A DEFENSE FRAMEWORK AGAINST EMERGING AI-DRIVEN HEALTHCARE CYBERCRIMES
+910|2025|Towards interpretable and edge-intelligent masseter monitoring: a self-powered framework for on-device and continuous assessment
+911|2025|Breaking the Symmetry: A Multi-Scale Graph Invariant via Localized Fracture Shells, 1-WL Color Refinement, and Vertex-Deleted Component Spectra
+912|2025|Privacy-protected sleep monitoring
+913|2025|A Federated Transfer Learning Framework for 5G CSI-Based Human Activity Recognition
+914|2025|Bridging the gap between computer vision and bioelectrical signal analysis
+915|2025|SHAP Distance: An Explainability-Aware Metric for Evaluating the Semantic Fidelity of Synthetic Tabular Data
+916|2025|Adversarial Attack-Resistant AI-Enabled Wearable EEG Systems for Real-Time Migraine Monitoring in Consumer Health Devices
+917|2025|The Fractal Correction Engine: Domain-Agnostic Trajectory and Waveform Prediction by Local Curvature, Self-Similar Residual Decomposition, and Closed-
+918|2025|Federated Learning for Privacy-Preserving Medical Data Analysis
+919|2025|Two-Stage Domain Adversarial Learning to Identify Chagas Disease from ECG and Patient Demographic Data
+920|2025|Domain-Adversarial Pretrained Encoder for ECG-Based Chagas Disease Screening
+921|2025|Agent AI for Personalized Healthcare: A Multi-Agent Framework for Real-Time Disease Detection and Patient Support
+922|2025|MRC-CNN: A Lightweight Multi-scale CNN with Residual Connections for HRV-based Emotion Recognition
+923|2025|Domain-adaptive deep information disentanglement for cutting force dynamics prediction in machining processes
+925|2025|Conditional Adversarial Multi-Task Deep Learning for Robust Cross-Site Generalization in 12-Lead ECG Classification
+926|2025|Editorial: Exploring diverse personal and social challenges impact on athletes' careers and competition preparation: psychological side effects
+927|2025|A Bounded Architecture for Wealth Formation in the Engagement Credit Economy
+929|2025|МЕТОДИ МАШИННОГО НАВЧАННЯ В ІНТЕЛЕКТУАЛЬНИХ СИСТЕМАХ «РОЗУМНИЙ БУДИНОК»: КЛАСИФІКАЦІЯ, ПРОБЛЕМИ ТА ПЕРСПЕКТИВИ
+930|2025|Forensic Lens: Deepfake Detection Through Micro-Level Facial Blood-Flow Signals
+932|2025|Geometric Muon g-2 in the Aether Physics Model (APM): Torsion Closure and a Casimir Sidereal-Drift Test
+933|2025|Research on cross-dataset cardiac signal domain generalization and feature interpretability
+935|2025|Synthetic data generation methods for longitudinal and time series health data: a systematic review
+936|2025|HealthGuard: Privacy-Preserving Framework for Consumer Healthcare Devices Against Adversarial Inference Attacks
+937|2025|Calibration-free sEMG intention recognition via self-supervised pretraining and adversarial domain alignment for upper-limb rehabilitation
+938|2025|CPR: Causal Physiological Representation Learning for Robust ECG Analysis under Distribution Shifts
+939|2025|The Convergence of Spatiotemporal Deep Learning and Trustworthy Biometrics: A Comprehensive Review of Human Activity Recognition, Ethical Governance, 
+940|2026|Know Me by My Pulse: Toward Practical Continuous Authentication on Wearable Devices via Wrist-Worn PPG
+941|2026|Rapport de Recherche et Business Case : Dispositif "VCP-V1" pour la Détection de Projections Photoniques non-cohérentes
+942|2026|Ancre de Résonance Chrono-Synchrone (ARCS) – Rapport Technique et Stratégique
+943|2026|Enhancing Perception System Robustness Against Attacks and Natural Perturbations
+944|2026|Hear the Heartbeat in Phases: Physiologically Grounded Phase-Aware ECG Biometrics
+945|2026|Latent diffusion for single-pass full 4D cine cardiac magnetic resonance imaging synthesis with spatiotemporal autoencoding
+946|2026|Federated Contrastive Graph Attention Neural Network With Correlation Embedding for Noisy Multi-Label Classification
+947|2026|Deep learning for electrocardiogram-based arrhythmia detection and classification: Architectures, challenges, and clinical translation
+948|2026|Controlled Domain-Adversarial Pretraining for Efficient Adaptation in Human Activity Recognition
+949|2026|Synthetic data generation methods for longitudinal and time series health data: a systematic review
+951|2026|Wav2Arrest 2.0: Long-Horizon Cardiac Arrest Prediction with Time-to-Event Modeling, Identity-Invariance, and Pseudo-Lab Alignment
+953|2026|Assessing Fidelity, Utility, and Privacy of Synthetic CGM Signals Generated by Deep Models
+954|2026|Federated Learning Frameworks for Privacy-Preserving Continuous Health Monitoring Using IoT Skin Patches
+955|2026|Artificial Intelligence Driven Closed Loop Training Systems with Wearable Sensor Integration: A Systematic Scoping Review of Personalized Training Pre
+956|2026|Domain-Adaptive Transfer Learning Based on CNN-KAN for UAV Estimation of Upper Root-Zone Soil Moisture in Winter Wheat Fields
+957|2026|Causal-Augmented Source-Free Domain Adaptation With Scale-Free Transformer for Schizophrenia Classification
+958|2026|PersonaGAN: Health-aware Conditional Stacked Adversarial Framework for Visualizing True Emotional States through Immersive Avatars
+959|2026|Multi-modal Biometric Authentication Based on Deep Adversarial Learning Utilizing ECG and Fingerprint Modality
+961|2026|Detecting Neurovascular Instability from Multimodal Physiological Signals using Wearable-compatible Edge AI: A Responsible Computational Framework
+963|2026|Seamless smart home interaction via pose-based gesture recognition on edge devices
+964|2026|Computational Validation of Permutation Entropy and Weighted Permutation Entropy as Robust Ordinal Metrics for BOLD-fMRI Signals
+965|2026|Gradient-enhanced acoustic emission spectrogram analysis with physics-constrained prediction for cross-batch CFRP machining quality monitoring
+966|2026|Multi-Branching Adversarial Domain Adaptation for Robust ECG Classification
+968|2026|Pre-registration Phase 2 alpha-epsilon embedded: Reformulated thesis for PE 10:26 (top-5 cluster with unique operational characteristics) and adversar
+969|2026|Neural technology and human augmentation: A bibliometric analysis of research evolution, emerging paradigms, and future trajectories based on 200 high
+970|2026|From Motion to Prevention: A TimeGAN‐Enhanced Hybrid BiLSTM‐CNN‐Attention Model for Predicting Falls and Preventive Interventions
+971|2026|Cross-pressures and attitudes toward immigrants’ healthcare in the United States
+972|2026|Deep model compression via knowledge distillation for time-series data analytics: from in-domain to cross-domain scenarios
+973|2026|AQUA-KF: A Unified Adaptive Framework for Robust, Drift-Aware Kalman Filtering in Adversarial Data Streams with Quantum-Inspired Covariance Estimation
+974|2026|Curriculum Domain Adaptation via Wavelet Mixup for Cyber–Physical–Social Intelligence
+975|2026|Understanding the Influence of Adversarial Attack Concerns on Trust in AI-Enabled Wearable Health Monitoring Systems : A Qualitative Study
+976|2026|A Multi-Scale CNN BiLSTM Framework for Robust ECG Based User Authentication
+978|2026|FSL-DGNet: A Lightweight Differential Gradient Network for RFID Human Activity Recognition
+979|2026|Benchmarking residential activity capture dataset using super-resolution models for rare pattern analytics
+980|2026|A Secure Federated Cyber Security Model Using Distributed Artificial Intelligence For Healthcare Cloud And Iot Applications
+981|2026|Mitigating Hidden Privacy Risks in Next-Generation Wearables Using Adversarial Representation Learning
+982|2026|Multimodal physiological stress classification from wearable sensor measurements
+983|2026|Generative AI-Based Clinical Decision Support for Personalized Medicine and Remote Healthcare
+984|2026|Near-Field Radio-Frequency for Real-Time Facial Expression Recognition
+985|2026|Introducing a Comprehensive Framework for Synthetic ECG Validation
+986|2026|DCAL: Dual-Temporal Contrastive Adversarial Learning for Cross-Subject EEG Sleep Analysis
+987|2026|Artificial intelligence in plastic surgery: The future of reconstruction and aesthetics
+988|2026|The Optional Alterity Hypothesis: From the F-117 to the Perfect Mirror Algorithmic Personalization and the Filtering of Human Difference
+989|2026|Multimodal Biometric Authentication System Integrating Facial Recognition, Fingerprint Analysis, and Vein Recognition
+990|2026|Multi-Level Details Recovery: A Reinforced-Transformer for Person Re-Identification
+991|2026|AI-empowered integrated sensing and communication: from immersive interaction to side-channel security
+992|2026|WiFi-Based Human Activity Recognition: A Comprehensive Review of Signal Intelligence,Learning Paradigms, and Future Research Directions
+993|2026|Edge Fault Detection for IoT Connected Industrial Doors
+994|2026|Data-Efficient Cross-Subject Emotion Recognition Using Hybrid ECG Representations and Active Semi-Supervised Domain Adaptation
+995|2026|Osäkerhetsstyrd LLM-baserad dataaugmentering för klassificering av kognitiva förvrängningar i anonymiserade KBT-interaktioner
+997|2026|Detection of AI-generated deepfake images and videos: Methods, evaluation, and research challenges
+998|2026|Interpretable Streaming Sleep Staging via Physiologically Adaptive Test-Time Training
+1000|2026|Statistical Watermarking for Generative Images
+1001|2026|EAST-Net: Edge-Anchored Spatio-Temporal Learning Network for Dynamic Hand Gesture Authentication
+1002|2026|Integrated Sensing, Recognition, and Classification of Human Activities Using Millimeter-Wave Radar
+1003|2026|Sinc-Mamba-KAN: A Hybrid Learnable-Filter, Selective State-Space, and Kolmogorov–Arnold Network for Interpretable Infant Pre-Cry Classification
+1004|2026|PIDA-Net: A Personalized Invariant Dual-Attention Network for Cross-Subject Exercise Intensity Classification Using Multimodal Wearable Sensors
+1005|2026|Mapping Security Vulnerabilities and Malware Threats in Android-Based Iot Ecosystems: A Systematic investigation
+1006|2026|AI-Based Preprocessing and R-Squared Weighted Federated Aggregation for Robust Healthcare Signal Imputation
+1007|2026|DeBERTa-ConPara: Attack-Aware and Deployment-Realistic Detection of AI-Generated Text
+1008|2026|Security Implications of Model Compression for Artificial Intelligence of Things Devices
+1009|2026|ILSense: Efficient and Robust Replay-Free Class Incremental Learning for RF-Sensing-Based Human Activity Recognition
+1010|2026|CIGAN: A Causality-Informed Virtual Instrumentation Framework for Robust EEG Sensing and Uncertainty Quantification
+1011|2026|CHEAR: Confusion-Hierarchy Evidence-Aware Reasoning for Cost-Efficient Human Activity Recognition
+1012|2026|Analyzing Vocal Tremor as an Acoustic Biomarker for Parkinson's Disease Using Sustained Vowels
+1013|2026|Personalized Emotion-Aware Systems for Women’s Mental Well-being: Memory-Guided Multimodal Few-Shot Adaptation for Consumer Wearables
+1014|2026|Interpretable Streaming Sleep Staging via Physiologically Adaptive Test-Time Training
+1016|2026|Calibration-free Cross-Gesture EMG Biometrics for Personal Identification and Verification
+1017|2026|Interpretable Human Activity Recognition via Phase-Space Trajectories
+1018|2026|BiMoE-Mamba: Bidirectional Mamba with Multi-Scale Fusion and Expert Adaptation for Wearable Human Activity Recognition
+1019|2026|X-ITFormer: Balanced Fusion and Multilevel Auditing for Multimodal Time-Series QA
+1020|2026|EfficientHeartNet: Robust Centralized Federated Learning for Wearable Triboelectric NanoGenerator Cardiac Sensors
+1021|2026|AI for IoMT: Secure Medical Data Transmission via Tripartite Generative Adversarial Network
+1022|2026|One-Sided CSI-Based Sensing in Adversarial Through-Wall Settings
+1023|2026|Cross-domain generalization in non-stationary data-based Human Activity Recognition
+1024|2026|Ethical and Privacy-Aware AI in SIoT
+1025|2026|A Secure Federated Learning Framework for Decentralized ECG Classification on Heterogeneous Data
+1026|2026|VEGAN: CCTV video quality enhancement with GAN-based foreground separation and super-resolution
+1027|2026|FlexiMA: Robust Motion Artifact Removal in PPG Signals Using an Adversarial Variational Autoencoder
+1029|2026|The Beginning of the End for Traditional Spaceflight (2026)
+1032|2026|Privacy on the Fly: A Predictive Adversarial Transformation Network for Mobile Sensor Data
+1033|2026|1227 - Privacy on the Fly: A Predictive Adversarial Transformation Network for Mobile Sensor Data
+1034|2026|New Synthetic Goldmine: Hand Joint Angle-Driven EMG Data Generation Framework for Micro-Gesture Recognition
+1035|2026|Biometric Security Trends 2025: Fusion Models and Behavioral Indicators
+1037|2026|Spiking Neural Network Gesture Recognition with Rotationally Invariant Fourier Encoding
+1038|2026|Estimating IMU signals from surface EMG using physics-informed and domain-adaptive neural networks
+1039|2026|Robust monitoring of tractor driver fatigue state based on adversarial training of working conditions and multi-level adaptive information fusion
+1041|2026|Dual-adversarial generative networks for reversible steganography in medical image security of Internet of Medical Things
+1042|2026|Scalable privacy-preserving data analytics for IoMT via FHE and zk-SNARK-enabled edge aggregation
+1043|2026|A fault evolution knowledge-driven adversarial meta-learning method for few-shot tool state recognition under variable working conditions
+1044|2026|Beyond climate: the emerging physiological roles of methane and nitrous oxide
+1045|2026|Explainable federated learning-based fault diagnosis framework for safety assurance in multi-agent autonomous systems
+1046|2026|Federated Learning with Motion-Only Encryption for Visual Data Transformation in Human Activity Recognition
+1047|2026|A Lightweight Embedded PPG-Based Authentication System for Wearable Devices via Hyperdimensional Computing
+1048|2026|Deepfake Detection and Generation Using Machine Learning Techniques
+1051|2026|SHIELD-Health: Secure Healthcare IoT with Energy-efficient Ledger-based Distributed Federated Learning
+1053|2026|Understanding the shortcomings of heart rate variability as a tool for autonomic analysis
+1055|2026|Monocular depth estimation in adverse weather via cross-domain data fusion and hybrid supervision
+1056|2026|A Generalized Approach for Multijoint Angle Prediction of the Lower Limb in Multitask Scenarios of Different Wearers
+1057|2026|Erickfrancis43/Biomarcador-IRD-indice-de-resili-ncia-din-mica-: Title: Informational Resilience Foundations of the IRD Biomarker: A Scale-Invariant Ap
+1058|2026|Sleep Staging Method Based on Multimodal Physiological Signals Using Snake–ACO
+1059|2026|ADVANCED BIOMETRIC AUTHENTICATION SYSTEMS: AN IN-DEPTH STUDY OF ALGORITHMIC MODELS, SECURITY THREATS, AND MULTIMODAL EVALUATION FRAMEWORKS
+1060|2026|Toward robust and fair personalized federated learning under quantified non-IID data
+1061|2026|Hybrid Deepfake Detection System Combining PPG Signals and Vision Transformers for Cybersecurity
+1062|2026|Unlocking the potential of computer vision in precision pig farming: a call for a collaborative data and AI models platform
+1064|2026|Securing the First-Person Sensor Pipeline: Embedded Hardware Design Principles Against Threat-Model Collapse in Smart Glasses
+1065|2026|Cross-domain neural alignment (CDNA): A deep supervised domain adaptation in human activity recognition using device-free sensing
+1066|2026|Construction of an ai-based behavioral analysis-based early warning and intervention model for college students' mental health
+1067|2026|Classifying mental workload of esports players using machine learning
+1068|2026|Efficient machine learning for Wi-Fi CSI-based human activity recognition using fast Monte Carlo based feature extraction
+1069|2026|Scalable cloud–AI architecture for synthetic healthcare data generation and anomaly modeling: a simulation-based study
+1070|2026|TOWARDS MINIMAL EEG FOR CROSS-SUBJECT EMOTION RECOGNITION: A STUDY ON THE SEED DATASET
+1071|2026|Metaphor and Meaning: A Cognitive Linguistic Study of Conceptual Domains in English
+1072|2026|Deep learning for distracted driving recognition with multisource data: A comprehensive review
+1073|2026|Assessment of cognitive load through photoplethysmography and bioimpedance responses during mental arithmetic tasks
+1074|2026|Single-source domain tool wear prediction based on generated feature generalization
+1075|2026|TrackPhys: Learning Transferable Physiological Representations for Motion-Robust Heart Rate and 3D Mask Attack Detection
+1076|2026|Design of an optimized rotation-invariant coordinate convolutional neural network driven medical IoT recommendation system integrating sentiment analy
+1077|2026|A Quantum-Like Fractal Framework for High-Accuracy Classification of Stress States from Heart Rate Variability
+1078|2026|FedSiaNet: A Privacy Preserving Federated Siamese Network for Real-Time ECG Based Stress Anamoly Detection
+1079|2026|The Evolution of Selection
+1080|2026|Blockchain aided wearable piezoelectric technology for cardiac measurements using deep learning model
+1081|2026|Disentangled Representation Learning for Single-Domain Generalization in PPG Biometric Recognition
+1083|2026|Contrastive Weakly Supervised Representation Learning for Robust and Annotation-Efficient Human Activity Recognition with Wearable Sensors
+1084|2026|Blockchain-Enabled Governance for Health IoT Data Access via Interpretable Multi-Objective Optimization and Bargaining Under Privacy–Latency–Robustnes
+1085|2026|ACT-COPD: Auxiliary-task cooperative training framework for severity detection of chronic obstructive pulmonary disease
+1086|2026|A Survey of Human Motion Style Based on Physical Perception: Definitions, Causal Taxonomy, and Generative Paradigms
+1087|2026|Deepfake Video Detection Using Hybrid Multimodal Features
+1088|2026|Early seed priming with closely related Bacillus strains induces divergent physiological and defense responses in melon
+1089|2026|Digital DNA: A Pre-Physics Architecture for Self-Governing Data
+1090|2026|Privacy Preserving ECG Anomaly Detection Using Differentially Private Generative Adversarial Network and Federated Learning
+1092|2026|HKNet: Rethinking palm vein recognition framework with hybrid key set score
+1093|2026|DWSen: Dual–Path Wavelet–Attention KAN for Joint Activity and Indoor Location Sensing
+1094|2026|LAD-TCNM: A DEEP LEARNING MODEL FOR WEARABLE ECG-BASED SLEEP APNEA DETECTION
+1095|2026|Domain Adaptation based Data Mining for Robust Cross-Domain Surveillance Analytics: A Review and Conceptual Framework
+1096|2026|Algorithmic Intelligence–Based Human Trait Recognition Architectures in Indemnity Services Sector: Tamper-Resistant Identity Verification, Governance 
+1097|2026|Machine-Learning Architectures enabling Human Trait Verification Alternatives within Risk-Coverage Ecosystems: Resilient Identity Validation, Policy A
+1098|2026|Blockchain-Enabled federated learning framework with cantor filtering and reed–Solomon coding for secure healthcare IoT systems
+1099|2026|ARTIFICIAL INTELLIGENCE IN HEALTHCARE AND REHABILITATION: OPPORTUNITIES, CHALLENGES, AND FUTURE DIRECTIONS
+1100|2026|Speech Deepfake Attribution: The State of the Art and Prospects
+1101|2026|IoT Based Security Enhanced Continuous Health Monitoring Framework Using Lightweight Cryptography and Deep Learning Techniques
+1102|2026|Precise bone age assessment via multi-task feature disentanglement and quadruplet ranking
+1103|2026|Supervised information gain-based feature selection for multimodal physiological signals in stress prediction
+1104|2026|The Optional Alterity Hypothesis: From the F-117 to the Perfect Mirror — Algorithmic Personalization and the Filtering of Human Difference
+1105|2026|DATTA: Domain-Adversarial Test-Time Adaptation for Cross-Domain WiFi-Based Human Activity Recognition
+1106|2026|Few-shot prototype adaptation for generalizable electromyography gesture recognition
+1107|2026|Learning Clinical Representations Under Systematic Distribution Shift
+1108|2026|Adversarial Machine Learning Threats To Medical Device AI Controllers
+1109|2026|Active Inference for Micro-Gesture Recognition: EFE-Guided Temporal Sampling and Adaptive Learning
+1110|2026|Federated Learning for Privacy-Preserving Healthcare Data Analytic
+1112|2026|Interpretable evaluation of physiological signals for biometric identification
+1113|2026|A Privacy-Preserving Federated Learning Framework for Multi-Institutional Healthcare AI with Differential Privacy, Byzantine Fault Tolerance, and Grad
+1114|2026|Cross-domain fatigue assessment of air traffic controllers using multimodal monitoring and transfer learning
+1115|2026|Domain Adaptation with Contrastive Group Construction for Human Activity Recognition in Multi-Sensor
+1116|2026|D 2 FNet: Degradation-Aware Diffusion Feature-Guided Network Against Physical-World Attack for Monocular Depth Estimation
+1117|2026|Robust Deep Temporal Feature Extraction for Authentication Using Raw ECG and Bidirectional LSTM
+1118|2026|Disentangling growth, water-use and nutritional constraints underlying forest dieback in drought-prone pine forests
+1119|2026|New Synthetic Goldmine: Hand Joint Angle-Driven EMG Data Generation Framework for Micro-Gesture Recognition
+1121|2026|Privacy on the Fly: A Predictive Adversarial Transformation Network for Mobile Sensor Data
+1122|2026|The Deformation Laws of Neural Identity
+1123|2026|Wi-Spike: A Low-power WiFi Human Multi-action Recognition Model with Spiking Neural Networks
+1124|2026|Causal Compactness and Inertial Kinematics
+1125|2026|Cadence Correlation Protocol (CCP) v2.0: A Multi-Modal Forensic Identity Framework for Resonant Human-AI Interfacing
+1126|2026|A Hybrid Mamba–Transformer Approach With Time–Frequency Fusion Attention for Fall Detection
+1127|2026|Hand-Gesture-Based Biometric Verification and Identification Using Embedded-STQNet Deep Neural Architecture in Security-Oriented Systems
+1128|2026|AI and IoT for Digital Payment Systems and Financial Security
+1129|2026|EXPLAINABLE MACHINE LEARNING FOR SAFETY-CRITICAL IOT (E.G., HEALTHCARE WEARABLES)
+1130|2026|Deepfake Cybersecurity Threats: Detection and Mitigation Strategies
+1131|2026|Federated learning with IoT-based remote patient monitoring for real-time chronic disease prediction
+1132|2026|A Federated Learning Framework for Privacy-Preserving Healthcare Diagnostics Using Biomedical Signal Analysis
+1134|2026|MVRD-Bench: Multi-View Learning and Benchmarking for Dynamic Remote Photoplethysmography under Occlusion
+1135|2026|Emotion detection unveiled: A cognitive–computational synthesis of physiological models, machine learning, and datasets
+1136|2026|PHILIA v17–v18: The Unified Ecosystem — Simultaneous Recovery of Homeostasis, Individuality, and Will in Recursive Multi-Agent Systems
+1137|2026|Editorial: Passive brain-computer interfaces: moving from lab to real-world application
+1138|2026|Editorial: Privacy enhancing technology: a top 10 emerging technology to revolutionize healthcare
+1140|2026|Noise-Adaptive Bidirectional and Representation-Level Knowledge Distillation for Federated Human Activity Recognition
+1142|2026|FatigueFormer: A Physiology-Informed Model for Upper-Limb Muscle Fatigue Assessment
+1143|2026|Computing-Empowered E-Health and Telemedicine: System Architecture, Core Algorithms, and System Challenges--Submission Template for ACM Papers
+1145|2026|AI-Based Multimodal Anti-Spoof Identity Verification using Behavioral Biometrics
+1146|2026|Adversarial Deep Learning Framework for Multimodal Authentication Using ECG and Fingerprint Biometrics
+1147|2026|Protecting HWSNs from Super Adversaries with Robust Certificateless Signcryption
+1148|2026|From Hip and Knee to Shoulder: Is the Obesity Paradox Becoming a Surgical Reality?
+1150|2026|Evaluating Fidelity in Synthetic Tabular Data Generation: A Comparative Study of CTGAN and TVAE for Human Activity Recognition Datasets
+1151|2026|Topology-aware Manifold Learning for Hypertension Risk Prediction: A Novel Data Preprocessing Framework Integrating Persistent Homology and Domain-con
+1152|2026|DEMETER: A Geometric Framework for Unified Precision Agriculture via the Davis Field Equations
+1153|2026|Data-driven predictive maintenance of induction motors using self-supervised and federated learning on noisy current and vibration signals
+1154|2026|KArAt-KidneyNet: Proactive Threat Hunting and Anomaly Detection Framework for Consumer Wearable Healthcare Electronics in Kidney Disease Diagnosis
+1155|2026|Discovering Individual Gait Signatures Through Unsupervised Deep Autoencoder Representations
+1156|2026|BLOCKCHAIN-BASED FEDERATED LEARNING WITH SMPC MODEL VERIFICATION AGAINST POISONING ATTACKS FOR HEALTHCARE SYSTEMS
+1158|2026|Subject-independent detection of deadlift technique errors using wearable accelerometers and machine learning
+1159|2026|A unified framework to learn invariant representations of graph neural networks for ECG biometrics
+1160|2026|Admissible Construction and the Non-Instantiability of Gödel Architectures
+1161|2026|Physical Adversarial Attacks on AI Surveillance Systems:Detection, Tracking, and Visible--Infrared Evasion
+1162|2026|An Energy-Efficient One Dimensional Convolutional Neural Network VLSI Accelerator for Real-Time Edge Electrocardiogram Arrhythmia Detection
+1163|2026|HST-HGN: Heterogeneous Spatial-Temporal Hypergraph Networks with Bidirectional State Space Models for Global Fatigue Assessment
+1164|2026|Hybrid Quantum-Classical Generative Adversarial Network for Synthetic 12-Lead Electrocardiogram Signal Generation
+1165|2026|The Price of Performance
+1166|2026|From risk scores to precision cardiology: redefining sudden cardiac death prediction in hypertrophic cardiomyopathy
+1167|2026|ECG-based Coronary Risk Prediction using Deep Convolutional Neural Networks
+1168|2026|Domain-Adaptive mmWave Radar for Contactless Sleep Apnea Detection
+1169|2026|AI-enabled privacy-preserving cardiac diagnostics via electrocardiograms
+1172|2026|A new multimodal collaborative defense framework
+1173|2026|ECG-QRFGAN: A Quantum Residual Forest Generative Adversarial Network for Electrocardiogram Synthesis
+1174|2026|A Feature Stability and Discriminability Based Weighting Method for sEMG Gesture Recognition under Varying Wearing Positions
+1175|2026|EMamba: A Mamba-based framework for EMG gesture recognition via discriminative heatmap representations
+1176|2026|Towards quantum-resistant and anonymous authenticated key establishment in multi-specialty IoT healthcare environments
+1177|2026|The Sovereign Syntax of Alchemy: Translating Hermeticism into Executable Geometry - A Universal Glyph Language and Semantic Code Audit of the Book of 
+1178|2026|A domain adversarial network for small-sample obstructive sleep apnea detection using a single-lead piezoelectric sensor
+1179|2026|RFGAT: Generative Adversarial Teacher for Cross-Domain RFID Activity Recognition
+1180|2026|Reproducible and Generalizable Multimodal HAR Using Attention-Based Fusion and Domain Adaptation
+1181|2026|WiFi-based Multi-User Activity Recognition via ID-Activity Decoupling
+1182|2026|Explainable Deepfake Video Detection Using Visual, Temporal, Physiological, and Audio-Visual Cues
+1183|2026|Multimodal Fusion-Based Human Action Recognition Using Wi-Fi CSI and Smartwatch Sensors
+1184|2026|The Witness Framework: Systemic Extraction, Observational Disruption, and Conversion Dynamics in Networked Adversarial Environments
+1185|2026|Construction of a Multimodal Physiological Signal Fusion Model for Fat-Burning Exercise Recognition in College Students
+1186|2026|A power-efficient layered MIoT framework for real-time ECG anomaly detection and sensor fault classification based on hierarchical THECF and hybrid in
+1188|2026|AI-Based Multimodal Face Liveness Detection system Using RGB and Infrared Imaging for Secure Biometric Authentication
+1189|2026|Cardiac Stability Theory: An Axiomatically Grounded Framework for Continuous Cardiac Health Monitoring via Smartphone Photoplethysmography
+1190|2026|Security for Brain-Computer User Interface Requirements: A Review on Machine Learning-Driven Security Frameworks
+1191|2026|Beyond Synthetic Data: Generative Deep Learning from ECG Modeling and Anomaly Detection to Machine Unlearning
+1192|2026|6th International Conference on Big Data, IoT and Machine Learning (BIOM 2026)
+1193|2026|Integrated Fractal Dimensions and Imbalance–Deviation Features for Smart-Insole Walking Gait Analysis: Application to Parkinson’s Disease Detection
+1194|2026|Generalizable Neural Architectures for Robust Human Feature Analysis in Versatile Imaging Conditions
+1195|2026|Differentiating Conscious Human Entities From Autonomous AI Agents: A Heart Rate Variability (HRV) Framework for Human Authentication in the Emerging 
+1196|2026|Whale Optimization Algorithm-Based Triple Attention Guided Hybrid Deep Learning Framework for ECG-Based Heart Failure Detection
+1197|2026|Integrating RPPG-Based Physiological Cues Into Federated Face Presentation Attack Detection Via Stacking
+1198|2026|Cross-subject generalization in wearable physiological monitoring: Real-time four-class state classification using multimodal machine learning
+1199|2026|DA-MMHAR: DOMAIN-ADAPTIVE MULTIMODAL AI MODELS FOR CROSS-USER AND CROSS-ENVIRONMENT HUMAN ACTIVITY RECOGNITION
+1201|2026|A Federated Multimodal Deepfake Detection Framework for Enhancing the Integrity of Video Evidence in Court Systems
+1203|2026|The Mechanical Heart
+1204|2026|Autofluorescence intensity patterns encode α/β cell identity in human islets
+1205|2026|State-disentangled multi-task learning framework for robust photoplethysmography-based biometric authentication on smartwatches
+1206|2026|The Cognitive Terrain - Module 1 v2.0 of the Orchard Cognitive Architecture: Substrate Geometry, Typed Null Manifold, and Axis Governance
+1207|2026|8th International Conference on Machine Learning & Applications (CMLA 2026)
+1208|2026|MsRGAN: metric-statistical regularized generative adversarial network for transferable ECG signal denoising with limited clean data
+1209|2026|Bridging the gap: methodological challenges and innovations in systematic reviews of machine learning models in healthcare
+1210|2026|Attention-based Network and Explainable AI for Biometrics Recognition
+1212|2026|A reproducible processed-feature LOSO benchmark for sEMG protocol-state discriminability in a cable-driven walking-assistance suit
+1213|2026|ECG-NAT: A Self-supervised Neighborhood Attention Transformer for Multi-lead Electrocardiogram Classification
+1214|2026|An Attention-Enhanced Spatiotemporal Deep Learning Framework for Human Activity Recognition
+1215|2026|Causality-Constrained Prototype-Regularized Hybrid Generative Framework for Robust and Explainable Rare Disease Diagnosis Under Extreme Long-Tailed Di
+1216|2026|Dual-Layer Light v3.0: From Light Speed Invariance to the Existence of Ma — A Deductive Approach
+1217|2026|The Bra Strap Principle: Flat Base Propagation in Fiber Bundles over S¹
+1219|2026|DEF-CRYPT-Q: a quantum-enhanced hybrid encryption framework for privacy-preserving distributed defense communications
+1220|2026|Accessible, Efficient, Discoverable: The New Reality of Clinical Communication in Anesthesiology
+1222|2026|نظام ذكاء اصطناعي خفيف الوزن مع الحفاظ على الخصوصية باستخدام التشفير المتماثل الهجين: التصميم والتقييم لنظام Guard A
+1223|2026|TrustHeart: Explainable and Privacy-Preserving AI Architecture for Trustworthy Cardiac Monitoring in IoMT Consumer Applications
+1224|2026|A Method for Workout Video Classification via Explainable and Federated Learning
+1225|2026|MEGA-Fence: Multi-metric Entropy-based GMM Aggregation to Defend Poisoning Attacks in FL
+1226|2026|CLOVER: Collaborative Adversarial Distillation and Budget-Aware Co-Inference for Sensor–Cloud Intelligence
+1227|2026|NN1: Baseline Subtraction: From the Vacuum to the Weight Matrix — A Regularization Method Derived from the Cosmological Constant Problem
+1228|2026|A Dynamic-Static Dataset of Facial Feature Variations Induced by Six Basic Tastes
+1229|2026|Federated Meta-Learning in the Time-Series Domain: a Scoping Review
+1230|2026|Scan-wise generalized PET denoising with contrastive adversarial learning
+1231|2026|Prior-driven keypoint detection and bare footprint reconstruction for forensic investigation
+1232|2026|DGRNET: A Spatiotemporal Attention Neural Network for Millimeter-Wave Radar HAR With Integrated Intensity Information
+1234|2026|Benefits of Latent Artificial Intelligence Technologies for Patient Health: A Comprehensive Review
+1238|2026|Turning Everyday Earphones into a Full-Duplex Speech Eavesdropping Platform via Zero-permission IMU
+1239|2026|Federated Temporal RAG for Privacy-Preserving Real-Time Threat Intelligence in Distributed Remote Patient Monitoring
+1240|2026|Stable Adversarial Adaptation for Wearable Sensors
+1241|2026|Learning Attention-Guided Dual Cues for Accurate Random Hand Gesture Authentication
+1242|2026|Weighted Cluster-Based Federated Averaging for Human Activity Recognition under Non-IID Wearable Sensor Data
+1243|2026|Task-Driven Diffusion Denoising for Robust Multimodal Behavioural Biometrics
+1244|2026|Diffusion-Based Counterfactual ECG Generation for Atrial Fibrillation Data Augmentation
+1245|2026|Optimized Emotion Recognition in Naturalistic Gaming Environments Using Facial Action Units
+1246|2026|AdapDeFormer: Adaptive Deformable Attention Aggregation with Hierarchical Query Learning for Multi-Modal Object Re-identification
+1247|2026|$$\hbox {D}^{2}$$AC-Dep: dynamic adaptive feature fusion and domain adaptation collaboration for cross-subject depression detection
+1248|2026|Analyze Dynamic and Static Signals in CSI Signal
+1249|2026|MINE-WD: Dynamic feature selection with stabilized mutual information neural estimation and wasserstein distance regularization
+1250|2026|A Review of Multimodal Sensing-Enabled Large Language Models for Automated Emotional Regulation in Mental Health Applications
+1251|2026|Dynamic Weighted K-Asynchronous Federated Learning for Privacy-Preserving Intrusion Detection in Wireless Body Area Networks
+1252|2026|Architecture for Secure and Real-Time Patient Monitoring with Wearable and Implantable Devices (pp. 227-244)
+1253|2026|PSTACK-COMPRESS: Experimental Code v2
+1254|2026|Harnessing Synthetic Sensor Data Using Generative Adversarial Network for Smarter Medical Diagnostics
+1255|2026|Can Vibration Patterns Identify Users? Authentication for Smartphone-Watch Collaboration
+1256|2026|Home-based eye tracking for early autism screening: a scoping review of approaches, evidence, and implementation challenges
+1257|2026|A Dimensionless Spectral-Temporal Index for Training-Free, Cross-Database Detection of Premature Ventricular Contractions
+1258|2026|Volume 11 - The Structure That Locks - The Spectroscopic Test and the Multi-Attribute Convergence
+1259|2026|SenTS: A Unified Time-Spectral Modeling Framework with Periodic Regularization for Sensing Behavior Discrimination
+1261|2026|Domain Adaptation for IMU Data to Enhance Objective Assessment of Friedreich Ataxia
+1262|2026|WiCount-DASL: Domain-Adversarial Semisupervised Learning for Wi-Fi-Based Stationary Crowd Counting
+1263|2026|LLM Judge Bias (LJB) in Self-Involved Critique: Identity-Conditioned Defensiveness in LLM Evaluation
+1264|2026|Adversarial Privacy Filters for Human Activity Recognition in Thermal Imagery
+1265|2026|A Narrative Review of GAN-Based Synthetic Data Generation in Disease Prediction
+1266|2026|Real-time cardiovascular disease prediction using multimodal wearable signals and an interpretable deep learning framework for pervasive healthcare
+1267|2026|Constituting an Artificial Person: Restraint as Constitution, and the Elemental Completeness of an Aligned Mind
+1268|2026|Optimization of Physical Fitness Detection Algorithms for Different Sports Scenarios Based on Transfer Learning
+1269|2026|Synthetic Data Generation for Healthcare and Wellness: Methods, Applications, and Future Directions
+1270|2026|PHILIA OS Identity Declaration: From Neocortex Candidate to Sensory Physiology Organ — A Retrospective Lineage Analysis (v8 → SC-9b, 77 DOI)
+1271|2026|Cognitive Architecture Bias in Large Language Models A User-Driven Counterfactual Audit Across DeepSeek Claude and ChatGPT
+1272|2026|PHILIA-EcoSensory Swarm Phase SC-9c — Confirmatory Pre-Registration v0.2: Identity Declaration-Grounded Redesign — Traffic+Environment Meta-Analytic P
+1273|2026|A definitive test of light-speed invariance using first-order interferometry with controlled motion
+1275|2026|PHILIA-EcoSensory Swarm — Phase SC-10 Confirmatory Pre-Registration v0.6 LOCKED: L-13 Mechanism Decomposition via Traffic+Env Substrate-Level ICC(2,1)
+1276|2026|Collaborative Generative AI for Securing IoT-Based Consumer Electronics
+1277|2026|PHILIA Phase SC-10 Results Report: Substrate-Level Cross-Campaign ICC & Financial Negative-Control — L-13 Mechanism Decomposition (2/2 CONFIRMED)
+1278|2026|COSTUME AND ITS FUNCTIONS A Category Split
+1279|2026|Generative Adversarial Learning for Personalized Physiological Signal Denoising in Wearable Devices
+1280|2026|Poisoning the Swarm: Evaluating data-level vulnerabilities in decentralized Internet of Medical Things-enabled healthcare networks
+1281|2026|PHILIA OS Phase SC-11 Pre-registration: PCA Structural Test, AR(1) Canonical Protection, and Chaos vs Non-Chaos 2-Cluster Validation
+1282|2026|Class-Discriminant Codebook Construction for Single-Token Signal Compression: A Pre-Registered Campaign Establishing a Statistically-Significant, Tax-
+1283|2026|PHILIA Phase SC-12 Pre-registration: E-C3 Confirmatory Segmented Regression, H-γ Replication, and Phase 1 Close-out Conditions (Bonferroni k=2, v32 ap
+1284|2026|Generative Modeling for Physiological Signals
+1285|2026|Resource-aware edge–cloud continuum for lightweight wearable smart-healthcare analytics
+1286|2026|PHILIA-EcoSensory Swarm Phase SC-12 Results Report: E-C3 Confirmatory Segmented Regression and H-γ Replication — Bonferroni k=2, v32 Apparatus, n=188 
+1287|2026|A CNN–transformer framework with GAN augmentation for human activity recognition in wearable sensors
+1288|2026|PHILIA-EcoSensory Swarm Phase SC-13 Results Report: E-C3 3-Segment Confirmatory Segmented Regression, H-γ Third Replication, and Phase 1 Full Close-ou
+1289|2026|A Multi-Task Substrate: Serving Plural Downstream Tasks from a Single Shared Class-Discriminant Codebook Token Stream
+1290|2026|Multi-modal semi-supervised approach to domain adaptive human activity recognition
+1291|2026|Continuous Hand Kinematics Decoding From sEMG Signals via Self-Supervised Individual Finger Movement Disentanglement
+1292|2026|LEGEND: Lorentzian electro-modal graph encoder for neural decoding for SCI rehabilitation
+1294|2026|SENSOR ATTACKS AND DEFENSES IN INTERCONNECTED CYBER-PHYSICAL SYSTEMS
+1295|2026|ERGAT-IB: Learning physiologically consistent graph structures for interpretable sEMG gesture recognition
+1297|2026|Topological alignment in shared spaces: Cross modal person re-ID via video kinematics and inertial sensors
+1298|2026|Security as a Feature: The Next Competitive Advantage in Software Products
+1299|2026|Adversarially Robust Federated Learning for IoMT-based Physiological Condition Monitoring: A Benchmark Dataset and ML-Aided Aggregation Framework
+1300|2026|HEDN: A Hard-Easy Dual Network with Source Reliability Assessment for Cross-Subject EEG Emotion Recognition
+1301|2026|Semi-supervised contrastive learning with multi-domain feature fusion for radar-based human activity recognition
+1302|2026|CYBER SECURITY AI-DRIVEN DIGITAL HEALTH COMMUNICATION
+1303|2026|Causal Blockchain-Governed Explainable Federated Learning for Trust-Calibrated and Privacy-Preserving Smart Healthcare Ecosystems
+1304|2026|SmartVitals-BP: Contactless Blood Pressure Estimation from Facial Videos via Multi-Scale Temporal Modeling and Metadata Fusion
+1305|2026|Toward Elderly-Care-Oriented Smart Home HAR via Sensor-Aligned Activity Taxonomy
+1306|2026|Exploring Domain Transfer of Wearable-Based Physiological Stress Models to a Neonatal-Informed Synthetic Domain
+1307|2026|Privacy in Workplace Wearables: Machine Learning-Enabled Privacy Risks, Adversarial Threat Modeling, and Cybersecurity Countermeasures
+1308|2026|Continuous Avatar Impersonation Detection using Siamese Transformer Networks: A Behavioral Biometric Approach for Metaverse Security
+1309|2026|A Measurement Framework for Distinguishing Human Activities Using Time-Frequency Analysis of Ultrasonic Sensors Data
+1310|2026|Estimation of Winter Wheat Chlorophyll Content Based on Hyperspectral Remote Sensing and Cross-Regional Transfer Learning
+1311|2026|Multimodal Cognitive Task Detection Using Physiological and Motion Signals
+1313|2026|ECG Biometric Identification Using SAFD Enhanced Self-organized Operational Networks
+1314|2026|PrivFedHAR: Privacy-Preserving Subject-Adaptive Federated Learning for Personalized Healthcare Activity Recognition Using Wearable Sensor Data
+1315|2026|EBRGF-Net: A Robust Multimodal Fusion Network for Motor Pattern Recognition in Movement Disorders
+1316|2026|Bidirectional GRU Neural Network for Simultaneous Human Activity Recognition and Localization Using WiFi CSI Signals
+1317|2026|Bridging time series and large language models via symbolic representation for human activity recognition
+1318|2026|Physics-guided transformation of breathomic feature spaces into disease-specific representations for respiratory disease classification
+1320|2026|A rank-2 Euler system prototype for 14a1 ⊗ χ₋₂₃ over K = ℚ(√−23) (computational report, with ramification-criterion companion)
+1321|2026|One Token Across Twenty Orders of Magnitude: Where a Single-Token Class-Discriminant Codebook Works, Where It Does Not, and When to Add a Co-Channel
+1322|2026|Intelligent Video Surveillance: A Systematic Review of Deep Learning Architectures, Multimodal Fusion, and the Emerging Role of Conversational AI (201
+1323|2026|The Fourth Horn: Local Pais-Uhlenbeck Modified Inertia Is Excluded by an Exceptional-Point Cap and a Frequency-Selection No-Go
+1324|2026|Conservative Subject Invariant EMG-based Gesture Recognition
+1325|2026|NDPAI: Neuroscience-Derived Predictive Active Inference for Calibrated Cross-Subject Wearable Stress Detection
+1326|2026|Generative AI for wearable information fusion: Evidence mapping the reality gap in activity recognition and health monitoring
+1328|2026|A Simulation-Driven Trust-Aware Federated Learning Framework for Robust Intelligent IoT Networks
+1329|2026|Idiobionics: The Unification of Privacy and Intelligent Robotic Prostheses
+1330|2026|VibrationID: A Vibration-Based Behavior Classification Method for Identity Authentication
+1331|2026|Ms-lgnet: Multi-scale Local–Global Temporal Network for Disguised Inertial Gait Recognition with Domain Adaptation
+1333|2026|Cry-P3CNN: audio signal processing based neonatal cry classification using improved reinforcement learning
+1334|2026|Authenticated Security Driven by a CNN Approach Based on the Fusion of Iris and Handwritten Signature Biometric Traits for Banking System
+1335|2026|Cross-Subject Domain Adaptation for Generalizable Photoplethysmography-Based Health Monitoring
+1336|2026|Biofusion-net: a novel deep hierarchical fusion of multi-biometric traits using an efficientnet encoder with custom CNN ArcTransformer
+1337|2026|Robust Trust-Aware Federated Learning for Privacy-Preserving Distributed Intelligence in Resource-Constrained IoT Systems: A Blockchain-Assisted Archi
+1338|2026|EmoSense: Emotion Recognition for Mobile Computing via Multimodal Headband
+1339|2026|Smartphone-based kinematic biomarkers for degenerative cervical myelopathy screening robust to physiological aging
+1340|2026|Few-Shot Learning for Cross-Domain Human Activity Recognition Using Wearable Sensors
+1341|2026|SHAP-Based Feature Augmentation and Stacking Ensemble Learning for ECG-Based Serum Potassium Abnormality Prediction
+1342|2026|Soft Computing Techniques for Biometric Personal Authentication: Fundamentals, Challenges, and Open Issues
+1343|2026|NeuroLearn: A Wearable EEG-Based System for Affective–Cognitive Monitoring and GenAI-Assisted Adaptive Learning
+1344|2026|On-device gait-based identification: Real-time recognition using CWT and deep CNN on mobile accelerometer data
+1345|2026|Federated Deep Learning for Internet of Medical Things: A Comprehensive Survey of Architectures, Healthcare Applications, Privacy Preservation, Securi
+1346|2026|Information-Theoretic Privacy for Long-Term Share Storage on Noisy Media
+1347|2026|GCVAE: A Latent-Environment-Guided Conditional Variational Autoencoder for Representation Learning of Near-Infrared Spectra
+1349|2026|Fine-Grained Cross-Modality Alignment via Adaptive Part Prototypes and Graph Refinement for Visible-Infrared Person re-Identification
+1350|2026|Federated TinyML and digital twin framework for secure and resilient IoMT-based ICU monitoring
+1351|2026|Region-Specific Information-Theoretic Feature Representation of Wearable Plantar Insole Signals for Parkinson’s Disease Gait Assessment
+1352|2026|Discriminating owner versus unfamiliar handler during everyday human–dog interaction: A multimodal sensing feasibility study
+1353|2026|Rational invariance constrained weighted adversarial domain generalization model for tool wear monitoring under unseen machining conditions
+1354|2026|A tale of two sugars: How studying ingestive behavior revealed glucose sensing pathways in the taste system
+1355|2026|Skeleton-Based Activity Recognition for Children with Autism Using Graph Convolutional Networks
+1356|2026|Behavioral Biometric Continuous Authentication for Mobile Devices with an Intelligent Personal Agent: A Systematic Review
+1357|2026|Enhancing privacy in electrocardiogram biometric authentication: a cancelable template approach using a Lorenz chaotic systems
+1358|2026|FedRAPT: federated representation-aligned prototypical contrastive learning
+1359|2026|A Meta-Learning Framework for Few-Shot Dynamic Hand Gesture Recognition with Soft Temporal-aware Contrastive Learning
+1360|2026|PulseGuard: rPPG-Derived Temporal Signals as a Forensic Modality for Talking-Face Deepfake Detection
+1361|2026|Cybersecurity, Privacy, and Ethics in Intelligent Healthcare Platforms
+1362|2026|An exact identity between electromagnetic and scalar vacuum response on circular worldlines
+1363|2026|Adaptive temporal weighting network for dynamic hand gesture authentication
+1364|2026|Label-free Anomaly Detection in Cardiovascular Signals with Persistence-informed Multi-instance Learning
+1365|2026|Recovering Deployment-Drift Loss in Single-Token Sensor Classifiers: An Independent-Confirmation Co-Channel, On-Device Twin Distillation, and the Erro
+1366|2026|Match-Related Key Performance Indicators Associated with Winning in the 2026 Asian U18 Men’s Water Polo Championship: A Retrospective Observational St
+1367|2026|QGTCD Constraints Note
+1368|2026|Sensory experience that individuals perceive during the use and wear of garments
+1369|2026|Improving Clinical Validity in Synthetic Electronic Health Record Generation Using Best-of-N Sampling: Comparative Evaluation Study
+1371|2026|Channel reduction in AdaBoost ensemble models for energy-efficient ambulatory seizure detection
+1372|2026|EyeWitness: Dual-Level Iris Geometry And Gradient Fusion For Deepfake Forensics
+1373|2026|A Vision-Based Approach for Human Activity Intensity Estimation Using Kinematic Features
+1374|2026|Integrated and interpretable AI for prenatal diagnostics: trends, technologies, and clinical readiness
+1375|2026|Governing synthetic athlete-monitoring data for injury-risk assessment and responsible sharing: a governance framework for quality–utility–privacy tra
+1376|2026|X4Gait: Cross-Modal Supervision for Practical IMU-based Dual-Task Gait Recognition
+1378|2026|MSRA-CNN: Multi-Scale Residual Attention Network for Automated Cardiac Arrhythmia Detection from 12-Lead ECG
+1380|2026|A Comparative Analysis of Multimodal Authentication System with Liveness Detection: Open Issues and Challenges
+1381|2026|Learning with Category-Equivariant Representations for Human Activity Recognition
+1383|2026|Fire: frequency-domain integration for robust enhancement in domain-generalized human activity recognition
+1384|2026|SPARC: Disrupting adversarial WiFi sensing with communication-safe perturbations
+1385|2026|Deepfakes and Synthetic Media: Generation, Detection, and Governance
+1386|2026|AI-supported cognitive load detection: experimental insights using wearable workload and stress data for enhanced well-being interventions
+1387|2026|Cross-condition tool wear prediction via feature decoupling and domain-adaptive representation learning
+1388|2026|DIHARNet: A Temporal-Doppler-Spatial Domain Fusion Method for Direction Insensitive Human Activity Recognition Based on mmWave Radar
+1389|2026|Frequency–Time Domain Alignment for Cross-Subject Time-Series Classification Under Distribution Shift
+1390|2026|Effects of attentional guidance intervention on cognitive efficiency enhancement in collaborative tasks
+1392|2026|Zero-shot multimodal pain estimation via synthetic pain simulation and domain-invariant learning
+1393|2026|A Trust-Aware Federated Learning Framework for Cyber-Resilient Edge Digital Twins in Consumer IoT
+1394|2026|Electromagnetism as Substrate: Scale-Invariant Gauge Preservation and the Emergence of Relativity, Particles, and Quantum Mechanics
+1395|2026|Federated Learning-Based Smart Routing Framework for Secure VLSI Physical Design
+1396|2026|Federated Learning-Based Smart Routing Framework for Secure VLSI Physical Design
+1397|2026|From Classical to Deep Learning: A Hybrid CNN–Ensemble Framework for Intrusion Detection in Internet of Medical Things
+1398|2026|Guided disentangled representation learning for multi-factor EMG analysis
+1399|2026|Deep Multi-Head attention network with Subject-Incremental learning for Cross-Subject generalization in objective pain monitoring using multimodal phy
+1400|2026|History-conditioned temporal machine learning for personalized ventilator weaning in ARDS
+1401|2026|Calibration-Free Floor Detection via Gravity-Aware SOAP Descriptors: Theory and Embedded Deployment for Reactive Humanoid Locomotion and Obstacle Avoi
+1402|2026|dspy-security-bench: reproducible security, authorization, and mission assurance evidence for tool-using AI agents
+1403|2026|A Review of the Anatomical Basis of Facial Aging and Deep Learning-Based Recognition Methods
+1404|2026|Are Facial Action Units Discriminative Features to Detect Deepfakes?
+1405|2026|sEMG-Zero-Calibration-LOSO-Benchmark: Hand-Crafted Features vs CNN-1D under Zero-Calibration Cross-Subject sEMG
+1406|2026|Worker Identity–Aware Tracking across Multiple Cameras Using Multimodal Data Fusion Techniques
+1407|2026|Biomechanically-constrained generative adversarial networks for motion skill simulation and error correction in virtual training systems
+1408|2026|Sensor-Placement Invariant Identification from Footstep-Induced Floor Vibrations
+1409|2026|CAT'S THEORY PRESENTS: The Fortress Holds: A Systematic Defense of the Triadic Cosmological Framework Against Standard-Model Objections Across Six Phy
+1410|2026|MSFF-TJLNet: Lightweight UWB radar human activity recognition method for imbalanced samples
+1411|2026|Joint calibration: Label reasoning and feature refinement for unsupervised domain adaptive person re-identification
+1412|2026|MST-HDQ: Multi-Scale temporal hash discriminative quantization for wearable sensor sequence recognition
+1413|2026|Signatures of branched-chain fatty acids derived from a kidney reservoir confer stable chemical individuality on domestic cats
+1414|2026|Artificial Intelligence Driven Healthcare - A Survey of Machine Learning, Deep Learning and Intelligent Predictive Methods
+1415|2026|Multicategory Cross-Subject Hand Gesture Recognition Based on Spatiotemporal Decoding via A-Mode Ultrasound Sensing
+1416|2026|A multimodal EMG–IMU dataset and multi-dataset benchmark for deep learning-based human activity recognition
+1417|2026|HIPPIE: a generative model for electrophysiological analysis across species, technologies, and modalities
+1418|2026|REAL-LIFE HEALTH APPLICATIONS OF WIRELESS SENSING USING EDGE DEVICES
+1419|2026|Sparse autoencoder features from InterPLM predict neuropeptide precursors among secreted proteins
+1420|2026|An LLM-Enabled Multimodal Agentic AI Framework for the Medical Internet of Things (MIoT)
+1421|2026|Wearable measurement of knee-joint kinematics in high-intensity exercise using a graphene flexible strain sensor array and intensity-conditioned domai
+1423|2026|Lorentzian Branch Selection Audit: Kinematic Families, Conditional Selectors, and a Fail-Closed Classification
+1424|2026|Big Data, Behavioral Biometrics, and the Era of Continuous Authentication - A Review
+1425|2026|From Silence to Voice: Sensing, Recognizing and Restoring Silent Speech
+1426|2026|C-Sense: A Wi-Fi Channel State Information and LSTM-Based Deep Learning Framework for Privacy-Preserving Suspicious Human Activity Detection
+1427|2026|Understanding Human Motion from Depth Sensors: Activity Recognition and Age Group Recognition Using Skeleton Data
+1428|2026|Hybrid feature fusion with deep learning framework for sEMG based airwriting recognition
+1429|2026|The 2-Adic Tower of a Real Quadratic Unit: The 2-Signature Trichotomy
+1430|2026|Federated acquisition-robust representation learning for cross-protocol ECG biometric authentication
+1431|2026|智能电动汽车品牌声音DNA的动态生成——基于深度学习的主动声音设计系统研究
+1433|2026|Electrodermal Activity as a Unimodal Signal for Aerobic Exercise Detection in Wearable Sensors
+1434|2026|An Exploratory Analysis of Pain Localization via Explainable Computational Modeling
+1435|2026|
+1437|2026|A Federated Deep Learning Framework for Privacy-Preserving IoT-Based Healthcare Monitoring Systems
+1439|2026|An Intelligent Decision Support System for Emotion Monitoring using Microscopic Fixational Dynamics
+1440|2026|Privacy Leakage in Federated Learning: Gradient-Based Client Identity Inference and Defenses for Inertial Sensing in Vehicular Edge Networks
+1441|2026|Cross-Device and Placement Effects in Wearable Galvanic Skin Response and Photoplethysmography Acquisition: A Comparison of EmotiBit and Shimmer3
+1442|2026|Human-Centred Trustworthy AI for Digital Health: Sensing, Understanding, and Empowerment
+1443|2026|Communication-Efficient Federated Video Human Activity Recognition via Discriminative Subspace Discovery
+1444|2026|PhysioGMC: Generalizable Multi-modal Coordination for Physiological Signals
+1445|2026|Subject-Independent Multimodal Pain Classification via a Calibrated XGBoost and Domain-Adversarial Neural Network Ensemble
+1446|2026|Noise-Cancelling-Based Cross-Modal Fusion with Contrastive Localisation Objectives for Physiological Pain Site Classification
+1447|2026|Two-Stage Cascade Classification for Pain State Recognition from Physiological Signals
+1448|2026|HandPass: Cross-Environment Static Spectral Signature Identification via Wi-Fi CSI
+1452|2026|ASCENSION: Autoencoder-Based Latent Space Class Expansion for Time Series Data Augmentation
+1453|2026|Non-Intrusive Behavioral Biometric Identification Using Typing Dynamics and Ensemble Learning for Continuous Authentication
+1454|2026|The Spiral-Time Operator Family: Theory-Neutral Mathematics of Phase, Memory, Regime Detection, and Independent Governance
+1455|2026|2026 2nd International Conference on Federated Learning and Intelligent Computing Systems (FLICS)
+1456|2026|An end-to-end multi-modal pipeline for person search in unconstrained CCTV environments
+1457|2026|DMART-HAR: Dynamic Multimodal Transformer Learning for Cross-Domain Human Activity Recognition
+1458|2026|Adversarial graph contrastive learning with topology-aware multimodal fusion for cross-domain emotion recognition
+1459|2026|Grand challenge in microbiome data science: recovering the microbiome as a system
+1460|2026|A Systematic Review of Deep Learning Algorithms for the Early Detection of Chronic Disease
+1461|2026|An Integrated Multimodal Machine Learning Framework for Parkinson’s Disease Screening Using Behavioral and Physiological Biomarkers
+1462|2026|Hybrid feature engineering for resource-efficient Arrhythmia detection in electrocardiogram signals: An interpretable, separability-driven framework
+1463|2026|A Formal Proof of Navier-Stokes Termination at the Formal-Alone Register
+1464|2026|A Hybrid Attention-Based Residual Neural Network for Multimodal Emotional Quadrant Classification Integrating Physiological and Behavioral Metrics for
+1465|2026|Adversarial Domain Confusion and Feature-Covariance Alignment Do Not Close the Cross-Subject Generalization Gap in Surface EMG Gesture Recognition: A 
+1466|2026|MetaDiff: A Two-Stage Framework for UAV-to-Ground Human Activity Recognition With Incomplete Azimuths in IoT Systems
+1467|2026|MyoFlow: Anchor-Tied Rectified Flow for HD-sEMG Gesture Recognition Across Sessions and Subjects
+1468|2026|Robust Cross-Domain Multimodal Deep Learning for Biomedical Signal Interpretation and Disease Prediction
+1469|2026|TReMR: Temporal-Relevance mRMR for HRV-Based Glucose Prediction Under Physiological Delay
+1470|2026|Non-Invertible but Not Anonymous: A Privacy Characterization of a Deterministic Edge Decision Token, and a Decision-Bottleneck Egress Rule
+1471|2026|Towards Secure and Adaptive Healthcare AI: Intelligent Monitoring and Data Privacy
+1472|2026|Physiologically-aware data generation: A differentiable HMM and frequency-domain Transformer GAN approach
+1473|2026|The Price of the Bottleneck: A Pre-Registered, Multi-Domain Deployment Characterization of a Deterministic Edge Decision Token
+1474|2026|A multimodal domain adaptation framework for cross-subject mental fatigue detection
+1476|2026|Breath-Source Localization in Air-Based Molecular Communication: A Learning-Driven Proof-of-Concept
+1478|2026|From twelve leads to single: Cross-lead knowledge distillation for domain-generalized atrial fibrillation detection
+1479|2026|Zero-Knowledge Remote Adversarial Attack against Wi-Fi-based Human Activity Recognition for Privacy Protection
+1480|2026|An exact identity between electromagnetic and scalar vacuum response on circular worldlines
+1481|2026|Regulation, Metabolism, and the Tape: A Semiotic and Dynamic Energy Budget Framework for Minimal Agency
+1483|2026|The Cheapest Digital Twin: A Pre-Registered Map of Twin-Native Extensions to a Frozen Single-Token Edge Encoder
+1484|2026|Sensing Deepfake Detection: A Survey of Detection Architectures, Adversarial Challenges, and Critical Applications in Political, Educational, and Mili
+1486|2026|01 | THE SKIN: A COGNITIVE AND AFFECTIVE STORY
+1488|2026|Trust Matters More Than Autonomy — Part II: What Ports Across Substrates: The Instruction, Not the Relationship
+1489|2026|Checking the Check: Controls, Corpus Alignment, and Scale Invariance in Evaluation Software
+1490|2026|Personalized vs. Federated Physiological Anomaly Detection: Comparative Analysis of Blockchain-Verified and Centralized Architectures for Military Mon
+1491|2026|Disentangling Clinic-Specific Acquisition Variability from Motion Dynamics in Intrapartum Ultrasound
+1493|2026|Res-PGDnet: A time frequency fusion model with physiologically constrained adversarial training for PPG-based valence–arousal state classification
+1494|2026|Exploring multimodal generative approaches in cardiovascular disease: A five-year systematic literature review
+1495|2026|The Wrist-PPG Tier-0 Gate: A Deep, Broad, and Adversarially Stress-Tested Map of a Frozen Single-Token Encoder as an Always-On Wearable Physiological 
+1496|2026|ASD/BAS: Current Architecture and Historical Correspondence (v1.1)
+1497|2026|CHEAR
+1498|2026|SAIL: Spatial Audio Intelligence with Large Language Models via Disentangled Acoustic-Spatial Encoding and Dual-Stream Q-Former
+1499|2026|GAN-Enhanced Multimodal Artificial Intelligence for Autism Spectrum Disorder Screening: A Comprehensive Survey
+1500|2026|From ECG pattern collapse to decoupled Generation: A decoupling framework study on mode collapse in generative data augmentation
+1501|2026|PPG-IDR: Leveraging User Identity for Robust Cross-user PPG Sensing via Disentangled Representations
+1502|2026|Efficient Radar-Based Human Activity Recognition with Spatiotemporal Factorization and Voxel-Level Augmentation
+1503|2026|Neurosecurity and Adversarial Brain–Computer Interfaces
+1504|2026|A privacy-preserving framework for continuous mobile authentication using digital twins and multimodal biometrics
+1505|2026|Factorized Adversarial Learning with Compact Projection for Cross-Year and Cross-Sensor Generalization on Vineyard Image Patches
+1506|2026|Segment-Level ECG Classification for Hyperglycemia Detection: A Hybrid CNN–Transformer Feasibility Study
+1507|2026|CD-StressNet: Confounder-Disentangled Wearable Stress Detection
+1508|2026|Multimodal peripheral physiological emotion recognition using Mamba-FCN and synergistic gated interaction
+1509|2026|A Novel Federated Edge-Intelligent IoT Framework for Real-Time Anomaly Detection in Smart Healthcare Networks
+1510|2026|EatNet-Lite: A Lightweight Multi-Scale Temporal Convolutional Network for Intake Gesture Detection Using Wrist-Worn IMU Sensors
+1511|2026|Fault-Attack Attribution Under Output-Response Matching via Temporal Causal Structure in Autonomous Systems
+1512|2026|Coherence-Sourced Disformal Countergravity
+1513|2026|A Feature-Enhanced Multi-Kernel Adaptation Framework for Cross-Domain Fault Diagnosis of Ball Screw Feed Systems
+1514|2026|Lower-limb motion recognition using Gramian angular difference field and multi-scale attention ResNet18 for sEMG signal
+1515|2026|Cybersecurity and Privacy in AI-Enabled Wearable Textile Systems
+1516|2026|DA-HFN: A domain-adversarial hierarchical time-frequency fusion network for robust respiratory sound recognition
+1517|2026|A real-time infrastructure for transforming HRV streams into inference-ready, context-aware data objects for digital biomarker development
+1518|2026|Multimodal joint data augmentation-based biometric authentication with deep feature fusion
+1519|2026|ConvWaveFormer: a hybrid wavelet and CNN-transformer framework for ECG biometric identification
+1520|2026|Comprehensive review of GANs and diffusion models in multimodal 3D medical image conversion
+1521|2026|A penalized, synergistic deep learning architecture leveraging DBN and GAN for classifying highly asymmetric medical data: A multi-domain validation
+1522|2026|EL-RAKHAWI FRAMEWORK FOR DYNAMIC NEURO-BEHAVIORAL SENTENCING AND ALGORITHMIC RESTORATIVE JUSTICE (EDN-ARJ) A Technically Rigorous Invention Disclosure
+1523|2026|Ensemble time-frequency state-space model with representation disentanglement for tool wear recognition under heterogeneous sensors and variable machi
+1524|2026|Domain-adversarial anatomical graph networks for cross-user human activity recognition
+1525|2026|MSACDA: a multi-scale attention conditional domain adaptation framework for cross-domain tool wear prediction
+1526|2026|IMU- and LSTM-CNN-based multi-gait recognition for a lower limb exoskeleton
+1527|2026|Editorial: Innovating public mental health: integrating digital therapeutics for comprehensive mood disorder management
+1528|2026|Advanced Packaging and Deployable Microrobotic Systems at the Limit English Introduction and Research Abstract This monograph asks how advanced packag
+1529|2026|In Vivo Microrobotic Sampling and Quantum Biosensing Closed Loops at the Limit A non-clinical architecture for observation action verification and saf
+1530|2026|Low-latency domain-adaptive human activity recognition using Wi-Fi: A Doppler-guided raw CSI contrastive learning approach
+1531|2026|JAZB Framework v2.0: Judiciary AI Zero-Trust Broker
+1532|2026|The External Prefrontal Cortex: An Autoethnography of LLM-Coupled Bimodal Attention in Twice-Exceptional (2E) Software Architecture
+1533|2026|LONGITUDINAL REJUVENATION STATE OBSERVATORIES AT THE LIMIT English Introduction and Research Abstract Mother DOI: https://doi.org/10.5281/zenodo.22986
+1535|2026|Contact organization separates biological from crystal protein interfaces matched on area and disjoint in sequence
+1536|2026|A multi-channel information fusion with adaptive weighting network for cross-domain fault diagnosis of rotating machinery
+1539|2026|A Comparative Analysis of Human Activity Recognition Models Using Deep Learning, STGCN, and Secure Sense Frameworks
+1540|2026|Continuous multi-step ECG and PPG generation through latent disentanglement
+1541|2026|An integrated wireless sEMG framework with Bayesian-optimized machine learning for multi-task locomotor classification and neuromuscular characterizat
+1542|2026|Adaptive Pre-Ictal Prediction of Epileptic Seizures Using Lightweight SLT-SNN Framework Validated on Local Clinical Data
+1543|2026|A cross-subject stress recognition method integrating bidirectional cross-modal multi-path fusion and adaptive adversarial learning
+1544|2026|NeuroPriv: Adversarial Representation Learning for Privacy in Wearable EEG Systems
+1545|2026|Multi-omic causal discovery uncovers a mitochondrial-epigenetic feedback loop in Parkinson’s disease
+1546|2026|Boundary Universal Medical and Veterinary Machine v27: Finite-to-Living Recoverability Architecture, Nine-Direction Atlas, and Executable Evidence Led
+1547|2026|Privacy-Preserving Techniques for the Collection, Analysis, and Dissemination of Multimedia Data
+1548|2026|MODULAR RECONFIGURABLE BIOMEDICAL MICROROBOT MANUFACTURING AT THE LIMIT is a 770-page, high-density English research monograph on manufacturing modula
+1549|2026|Das unsichtbare Netzwerk - Wie empfehlende und generative KI uns im Alltag unbemerkt steuern
+1550|2026|FALSIFICATION OF QUANTUM ENTANGLEMENT HYPOTHESES IN DISTANT INTENTION EFFECTS AT THE LIMIT is a 777-page, English-language, nonclinical Research Worki
+1551|2026|Evidence drift analytics for long-term malware investigations: A causal and survival-theoretic framework for forensic validity optimizations
+1552|2026|Who Are You in Virtual Reality? Suppressing Demographic Leakage via Progressive Adversarial Privacy
+1553|2026|Reflector-Independence of a Frozen Codebook's Label-Free Commissioning Bound: No Geometric, Multiscale, Learned, or Ensembled Re-parameterization Conf
+1554|2026|Deepfake Generation and Detection Algorithms: A Comprehensive Survey of Multimodal Learning, Robustness, Explainability, and Trustworthy Synthetic Med
+1555|2026|Detection of Face-Swapped Videos in Real-Time
+1556|2026|群體自組裝與自主車輛結構生成極限 2/90 Swarm Self-Assembly and Autonomous Vehicle Structural Formation at the Limit STARLI | YULI NANO SUPERCAR TRILOGY | PART I Resear
+1557|2026|Deep Learning Frontiers: Advanced Architectures and Intelligent Applications
+1558|2026|Interface-guided Using Equivariant Graph Attention Network for Protein-protein Strength Prediction
+1559|2026|A comprehensive and critical analysis of biometric and behavior-based authentication
+1560|2026|中文書名:可編程移動城市與自主都市形態極限|51/90 English Title: PROGRAMMABLE MOBILE CITIES AND AUTONOMOUS URBAN MORPHOLOGY AT THE LIMIT PROGRAMMABLE MOBILE CITIES AND AUTO
+1561|2026|MT-ARM-Net: An explainable multi-task deep learning framework for cardiovascular risk assessment using heterogeneous Dsata
+1563|2026|Adaptive modality-specific wavelet learning framework for multimodal pain intensity recognition
+1564|2026|Context-aware multimodal fusion framework for continuous physiological stress assessment in dynamic real-time environments
+1565|2026|AI Security and Trustworthiness in mHealth
+1566|2026|An intelligent multi-expert dynamic collaborative learning framework for cross-domain early paroxysmal supraventricular tachycardia detection from non
+1567|2026|Failure Severity Assessment of Reactor Coolant Pump Motor Shielding Sleeves Based on Multi-Source Domain-Adaptive Adversarial Transfer Learning
+1568|2026|Saturated Minkowski Iso-Inertial Theory (SMIT, Version 5.0.1): Forward Mechanical Preprint Release — Paper A + Paper B + Lean 4 Formal Kernel (PM&CAP 
+1569|2026|MambaHand: Local Identity and Behavioral Sequence Learning with Mamba for Dynamic Hand Gesture Authentication
+1570|2026|Learning discriminative time-frequency representations for EEG segment-level seizure-state classification with channel selection
+1571|2026|RE-DGCL: Reinforcement-evolutionary dynamic graph contrastive learning via proactive decisional evolution
+1573|2026|Purifying the Latent Space: Domain Gradient Decoupled Diffusion for Out-of-Distribution Activity Recognition
+1574|2026|Federated learning for IoMT-enabled predictive healthcare and remote patient monitoring: a systematic review
+1575|2026|The Decision Token as a Semantic Channel Code: A Frozen One-Byte Decision Primitive for Goal-Oriented Communication, Digital-Twin Synchronization, and
+1576|2026|Synthetic EHR Time-Series Generation Using Diffusion Models
+1577|2026|CP-Net: A Cognitive-Guided Multimodal Approach for Cross-subject Emotion Recognition
+1579|2026|THE NEEDLE, THE FIELD, AND THE RIGHT TO BE WRONG An Eastern Acupuncture and Quantum Metrology Scientific Notebook | STARLI F006–F010 A companion resea
+1580|2026|SynForge-Cardio: a unified multimodal synthetic dataset generation framework for privacy-preserving cardiovascular AI
+1581|2026|A hybrid neural deep belief networks-gated recurrent unit algorithm with a leakage-aware evaluation protocol for ECG-HRV-based cognitive load classifi
+1582|2026|Pulse or Provenance? What rPPG-Based Deepfake Detectors Learn
+1583|2026|THE NEEDLE, THE REFERENCE, AND THE LIMITS OF KNOWING A scientific and technical notebook for F076-F080: multilayer conductivity inversion, fair-resour
+1585|2026|AI-enabled medchain framework for secure healthcare data management
+1586|2026|THE NEEDLE, THE QUANTUM SENSOR, AND THE MEASURE OF UNCERTAINTY A scientific and technical notebook for F071-F075: quantum detection limits, sensitivit
+1587|2026|Human Activity Recognition Using WiFi Signals under Domain Variability
+1588|2026|Trust-Aware Federated Meta-Learning with Adaptive Privacy and Explainable AI for IoT Healthcare
+1589|2026|Augmented reality paradigm and EA-DGCNN decoding algorithm for motor imagery in stroke patients
+1590|2026|Spherical SeNPs, needle-like SeNNs, and hybrid Se-Te nanorods differentially associate with mitochondrial depolarization, mitophagy-related signatures
+1591|2026|Domain-adaptive wristband-based multimodal fatigue detection for urban rail drivers
+1593|2026|StickShield: Flexible Acoustic Metamaterial Defense for Securing Microphones Against Voice Attacks
+1594|2026|4D MICROROBOTIC REHABILITATION DIGITAL TWINS F151-F155 | FAMILY 31 | FIVE-FLAGSHIP SCIENTIFIC TECHNICAL NOTEBOOK 33 × STARLI | The companion to the 81
+1595|2026|意味論的非干渉性に基づく自律型AIワーム防御アーキテクチャ
+1597|2026|Generative Adversarial Network data augmentation strategy for wavelet-based electrocardiogram anxiety detection
+1598|2026|ATECD-DGNet: Adaptation time–frequency enhanced causal disentanglement domain generalization network for cross-process tool wear monitoring
+1600|2026|EXTERNAL QIGONG AND NONCONTACT INTERACTION HYPOTHESES FAMILY 10 | F046–F050 · Scientific Technical Notebook · STARLI × 33 × Xingli 讓古老的謎題保有詩意,讓未來的科學保有
+1602|2026|Artificial intelligence-based cyber-resilient architecture of wearable fitness and sports performance monitoring under adversarial sensor attacks
+1603|2026|Subject-Independent EEG-Based Mental Workload Classification: A Pipeline Designed for Real-Time Use
+1604|2026|Detecting localized wear on friction surfaces via concurrent optimisation and mutual learning in generative adversarial network
+1605|2026|Anomaly Detection in Time Series with Enhanced Privacy Using Self-Supervised Contrastive Learning
+1606|2026|The Inverted Mirror (Mirror v2): Longitudinal Human–AI Behavioral Telemetry, Platform Comparative Audits, and Falsification Ledger in a 50,371-Turn Mu
+1608|2026|Benchmarking fidelity, utility, realism, and privacy tradeoffs among generative models for synthetic neonatal clinical tabular data
+1610|2026|Non-Derivability of a Universal Emotion Criterion from the Current Affective Discriminant Grammar: Necessity, Sufficiency, and Host-Diversity Counterm
+1611|2026|Conditioned Emotional Feeling as Downstream Realization: Transduction from Qualified Emotion Deltas and System-Specific Feeling Functions
+1612|2026|AT-Match: Trust-Aware Sensor Integrity Verification for Coordinated Cyberattack Detection in Multi-User Wearable IoT Systems — Source Code, Pretrained
+1613|2026|Deep Discriminative Feature Fusion of Convolutional and Attention-Based Recurrent Representations for Subject-Independent ECG Stress Recognition
+1614|2026|DG-BDH: A Domain-Generalized Bidirectional Harmonization Framework for Cross-Domain Physiological Emotion Recognition
+1615|2026|Towards WiFi-CSI-Based Recognition of Nursing Care Activities: A Work-in-Progress Study and Preliminary Dataset Design
+1618|2026|Cross-Modal Emotion Recognition Model Incorporating Shared Attention Mechanism And Meta-learning
+1619|2026|HEPATIC–RENAL MULTIPHYSICS & PHARMACOKINETIC DIGITAL TWINS FAMILIES 29–30 / F141–F150 / INTEGRATED SCIENTIFIC TECHNICAL NOTEBOOK LIVER–KIDNEY ORGAN-ON
+1620|2026|AI social safety and public surveillance: multimodal feature fusion with attention-based spatiotemporal graph modeling on aerial imagery
+1621|2026|DMP-HDC: Efficient and Robust Activity Recognition via Dual-Metric Pruned Hyperdimensional Computing
+1622|2026|The Competent Token: Composing a Free Competence Gate with Integrity and Provenance, and the Trust-Domain Boundary of a Deterministic Edge Decision
+1623|2026|CUTANEOUS BARRIERS AND LIPID BIOENGINEERING F041–F050 · STARLI · White Rainbow Era · Research Working Edition v1.0 Prospective scientific technical no
+1624|2026|CUTANEOUS CIRCADIAN RHYTHMS AND CHRONOBIOLOGY F081–F090 · STARLI · White Rainbow Era · Research Working Edition v1.0 Prospective scientific technical 
+1625|2026|CTR-GFNet: Continuous sEMG decoding via covariance-trajectory modeling and geometry-guided fusion
+1626|2026|NANOCARRIERS AND CUTANEOUS IMMUNE INTERFACES F051–F060 · STARLI · White Rainbow Era · Research Working Edition v1.0 Prospective scientific technical n

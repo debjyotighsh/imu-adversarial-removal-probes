@@ -1,0 +1,42 @@
+Frozen 2026-11-30 23:55:43 before any activity-target / subject-nuisance run of this set was started.
+Reversed role assignment (activity is the task, subject identity the adversarial nuisance), as in the audited
+generalisation papers, on four datasets. Script: subject_nuisance_multi.py (same split, model and training as the
+MotionSense role swap of the paper: about 5/24 of the subjects held out entirely, 15 % of the remaining segments held back
+as the probe cell). Runs on Kaggle in three bundles (kaggle_swap/bundle_*), 25 epochs, seeds 0-4,
+lambda 0, 0.02, 0.05, 0.1, 0.5, 1, 2; held-out and matched (fresh, warm) discriminator; linear, MLP and k-NN probes
+(the three further families are skipped: gradient-boosted trees over up to 48 subject classes are too slow).
+
+Conditions:
+ S1 HHAR, all six activities (9 subjects; device s3mini_2 excluded as in the paper's HHAR cache)
+ S2 RealWorld, all eight activities, all seven positions pooled, encoder training capped at 40,000 random windows
+ S3 MobiAct, seven sustained activities (walk, jog, jump, stairs up, stairs down, sit, stand), 61 subjects
+ S4 MotionSense, all six activities (rerun of the paper's role swap with five seeds and the matched discriminator)
+
+SHA256
+B2438B8EBE0AF11D4A204C302756A3F86CA368B7CA9A8662FC1A6231C6670EE7  subject_nuisance_multi.py
+8F1BAD93FB0178C4B8FC9BF989DD564F8E41E95176D45824F2D1623C9A0FC8FE  subject_nuisance_experiment.py
+5897587C367247B6D0C920B078E62ED04536F8B7967B58EF49BE4921F8CBCA47  gait_dual_adversarial_v2.py
+AF4697C261207A74A47910A48D05EEC476060741EB744864344A4958A11BF92B  kaggle_swap\run_bundle.py
+870B5375300ABAF3F27A5792BDBB8F735F40F014084671BB49055B9583D1A479  kaggle_swap\bundle_A_realworld\jobs.json
+2FB8713045A359015B63B3D86FE73248463970336E60FA98CC799FA7AEBC3154  kaggle_swap\bundle_A_realworld\realworld_all.npz
+BB465E9D9BC19DDBC35559B11A6BE1983A8B1422C22DDC107128B5E6E4E95F7A  kaggle_swap\bundle_B_hhar_motionsense\hhar_all.npz
+495C411E4CCD29187633E82CDD33E4DAE22E81CB96FDBD498B523C87D998BABE  kaggle_swap\bundle_B_hhar_motionsense\jobs.json
+4D9BD6659012DC7B2AAC1695A53BF8A108F406CB8066989E3DEC768C63AE2740  kaggle_swap\bundle_B_hhar_motionsense\motionsense_all.npz
+1007BC101158B5C9A01CE75FF7CE68CD8D34E560DCF84392B04BE08BC96A24D9  kaggle_swap\bundle_C_mobiact\jobs.json
+A213AC0AEC84DD5D7DFD988D22471DC476D4681D2CC5ED6929054C9C0B2534BE  kaggle_swap\bundle_C_mobiact\mobiact_all.npz
+
+Disclosure: before freezing, two smoke tests on S3 data (seed 99, lambda 1, 1 epoch; the first with the further probe
+families, stopped after 20 min, the second without them, 1.5 min) were run to check the script; the second was seen
+(subject probe 0.44, held-out discriminator 0.06 after one epoch). No other run of S1-S4 in this configuration exists.
+The MotionSense role swap of the paper (seeds 0-2, no matched discriminator) was seen before.
+
+Predictions (subject factor, balanced accuracy on held-back segments of the training subjects, seed means, lambda = 1):
+ Q1 In every condition the gap G = best-of-three subject probe minus held-out discriminator exceeds 0.25, with the 95 % t
+    interval over the five seeds above zero.
+ Q2 In every condition the best-of-three subject probe is reduced by less than 10 % of its headroom over chance
+    relative to lambda = 0 (rho_best < 10 %).
+ Q3 In every condition the matched discriminator (fresh) reads within 0.05 of the best-of-three probe.
+ Q4 In every condition activity accuracy on the held-out subjects (segment level) is not more than 0.02 above its value
+    at lambda = 0.
+ Q5 In at least three of the four conditions the discriminator's raw training accuracy is within 0.05 of the
+    majority-subject rate of the training pool.

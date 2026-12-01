@@ -1,0 +1,22 @@
+{
+ "identified": 1627,
+ "auto_excluded_eeg": 130,
+ "titles_screened": 1497,
+ "excluded_title": 1309,
+ "abstracts_screened": 188,
+ "excluded_abstract": 119,
+ "reports_sought": 69,
+ "not_retrieved": 41,
+ "assessed": 28,
+ "excluded_fulltext": 4,
+ "merged": 1,
+ "studies_included": 23,
+ "probe_yes": 3,
+ "probe_no": 19,
+ "unclassifiable": 1,
+ "privacy": 4,
+ "privacy_probe": 3,
+ "generalisation": 19,
+ "generalisation_probe": 0,
+ "audit_recall": "8 of the 9 papers included in the original audit were retrieved (Iwasawa et al. 2020 was not)"
+}

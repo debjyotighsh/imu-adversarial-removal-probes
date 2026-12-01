@@ -14,6 +14,7 @@ for the linear probe and the strongest of the three families (lin / MLP / k-NN).
 rho = (p0 - p) / (p0 - c), p0 the lambda=0 reading on the same data, c chance; the val->test and frozen estimators can be
 negative, naive ones cannot (the minimum includes lambda=0)."""
 import glob
+import os
 import pickle
 
 import numpy as np
@@ -31,6 +32,7 @@ CONDS = [
 
 
 def load(d):
+    d = d + '_merged5' if os.path.isdir(d + '_merged5') else d  # five-seed merge (merge_select_seeds.py) where it exists
     f = glob.glob(d + '/*.pkl')
     return pickle.load(open(f[0], 'rb')) if f else None
 
@@ -125,3 +127,25 @@ for (label, fname), d in by.items():
     f = lambda x: f"${np.nanmean(100 * x):.1f}\\pm{np.nanstd(100 * x, ddof=1) if len(x) > 1 else 0:.1f}$"
     print(f"{label}, {fname} & {f(d['linear']['naive_full'])} & {f(d['linear']['val->test'])} & "
           f"{f(d['strongest']['naive_full'])} & {f(d['strongest']['val->test'])} \\\\")
+
+
+print("\n\nSeed-level effects of the selected (val->test) reduction, in points: mean, 95% t-interval over seeds, SD, d = mean/SD")
+from scipy import stats as _st
+
+
+def _tci(x):
+    x = 100 * np.asarray(x, float)
+    x = x[~np.isnan(x)]
+    n = len(x)
+    m, s = x.mean(), x.std(ddof=1)
+    h = _st.t.ppf(0.975, n - 1) * s / np.sqrt(n)
+    return m, m - h, m + h, s, (m / s if s > 0 else np.nan), n
+
+
+for (label, fname), d in by.items():
+    out = []
+    for nm, x in (('linear', d['linear']['val->test']), ('best3', d['strongest']['val->test']),
+                  ('lin-best3', d['linear']['val->test'] - d['strongest']['val->test'])):
+        m, lo, hi, s, dd, n = _tci(x)
+        out.append(f"{nm} {m:5.1f} [{lo:5.1f}, {hi:5.1f}] SD {s:4.1f} d {dd:5.1f}")
+    print(f"  {label}, {fname} (n={n}): " + " | ".join(out))

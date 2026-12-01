@@ -16,9 +16,17 @@ post-hoc linear, MLP and k-NN probes to the frozen representation and scores the
 | `figure_data/` | CSV of every value plotted in Figures 2 to 7 (one row per plotted point: seed mean, sample SD, individual seeds) |
 | `paper_figures/` | the figures as printed in the paper (PDF, Times New Roman) and the TikZ source of the overview diagram (Figure 1) |
 | `protocol_frozen.txt` | the reporting rule and the four predictions that were fixed before the validation runs |
+| `protocol_frozen_uschad.txt`, `protocol_frozen_swap.txt` | predictions and SHA-256 hashes of code and data, fixed before the USC-HAD runs and before the four-dataset activity-target runs |
+| `kaggle_swap/` | driver and job lists of the activity-target / subject-nuisance runs (Section 5), run on Kaggle GPUs; no data |
+| `lit_search/` | the documented literature search (Appendix B): search code, strings, flow counts and every screening decision |
 | `requirements.txt` | the package versions used |
 
-The four datasets are **not** included (see Data below).
+The datasets are **not** included (see Data below).
+
+**v1.1** (revision): matched discriminator, three further probe families and selectivity controls, held-back recordings,
+subject-disjoint folds, five seeds for every selected reduction, an external dataset (USC-HAD) with predictions frozen
+first, the sensitivity of the 10 % line, the activity-target / subject-nuisance assignment on all four datasets, and a
+documented literature search. `results.zip` now holds the stored results of these runs too.
 
 ## Quick start: regenerate the figures from the stored results
 
@@ -46,7 +54,8 @@ pip install -r requirements.txt
 
 ## Data (not redistributed)
 
-The four public datasets must be obtained from their original providers, under their own licences. See the paper's
+The four public datasets, and USC-HAD for the external validation, must be obtained from their original providers,
+under their own licences. See the paper's
 references for the citations. Check each licence before sharing any derived windows; MobiAct in particular requires
 registration with its providers.
 
@@ -56,12 +65,13 @@ registration with its providers.
 | RealWorld (HAR) 2016 | [University of Mannheim](https://www.uni-mannheim.de/dws/research/projects/activity-recognition/dataset/dataset-realworld) | position nuisance, training-set-size and lambda-band results |
 | MotionSense | [github.com/mmalekzadeh/motion-sense](https://github.com/mmalekzadeh/motion-sense) | activity-only conditions, the role-swap experiment |
 | MobiAct v2.0 | Biomedical Informatics Laboratory, Hellenic Mediterranean University ([bmi.hmu.gr](https://bmi.hmu.gr/)); available on request under a data-usage agreement | activity-only conditions, 61 subjects |
+| USC-HAD | [USC Signal and Image Processing Institute](https://sipi.usc.edu/had/) | external validation (Appendix), 14 subjects |
 
 Build the windowed arrays (50 Hz, 2.56 s windows, 50% overlap, segment ids for leak-free splits):
 
 ```bash
 python har_datasets.py --dataset realworld --root /path/to/realworld --inspect   # always inspect first
-python har_datasets.py --dataset realworld --root /path/to/realworld --build     # likewise motionsense, mobiact
+python har_datasets.py --dataset realworld --root /path/to/realworld --build     # likewise motionsense, mobiact, uschad
 python gait_dual_adversarial_v2.py --hhar_zip /path/to/hhar.zip --activities walk stairsup stairsdown bike  # HHAR
 ```
 
@@ -82,6 +92,11 @@ compare array contents instead, since `.npz` metadata can vary across library ve
 | MobiAct `acts-jog-stand-walk` | (32219, 128, 6) | `df951f4b4ed04f270137d1329723fa2d75fc8762a548a92ef90d1827340ea219` |
 | MotionSense `acts-jog-stairsdown-stairsup-walk` | (11601, 128, 6) | `bf252c311078256e714c3bb25fcdb6eb3061946f245e0a30acc034e4b6be7ab3` |
 | MotionSense `acts-all` | (21538, 128, 6) | `4d9bd6659012dc7b2aac1695a53bf8a108f406cb8066989e3dec768c63ae2740` |
+| HHAR `windows_..._all_ex-s3mini_2.npz` (all six activities) | (50775, 128, 6) | `bb465e9d9bc19ddbc35559b11a6be1983a8b1422c22ddc107128b5e6e4e95f7a` |
+| RealWorld `acts-all` | (345250, 128, 6) | `2fb8713045a359015b63b3d86fe73248463970336e60fa98cc799fa7aebc3154` |
+| MobiAct `acts-all` (Section 5 keeps seven sustained activities) | (56012, 128, 6) | `a213ac0aec84dd5d7dfd988d22471dc476d4681d2cc5ed6929054c9c0b2534be` |
+| USC-HAD `acts-all` | (20769, 128, 6) | `62963f46b4f28a7559b4621fb8744e30f9ef83b3eda753d18e3800092b57fc7f` |
+| USC-HAD `acts-jog-stairsdown-stairsup-walk` | (7141, 128, 6) | `09860bf51cdcca0d0f08256572025679f31f43e0c17379e999f50ec8dbadd204` |
 
 ## Layout
 
@@ -119,7 +134,7 @@ Section and table names follow the paper's labels. Run from this directory. To u
 | Other encoders (Transformer, BiLSTM) on HHAR and MobiAct B | `run_architectures.ps1` (`-Part T` and `-Part L`) | `arch_report.py` |
 | Probe--discriminator gap: probe capacity, fit-set size, encoder training size, epochs, evaluation split (`--probe_grid`) | `run_probe_gap.ps1` (`-Part A`, `-Part B`, `-Part C`) | `probe_gap_report.py`, `probe_gap_figure.py` |
 | Recoverability profile: discriminator, three probe families, probe grid, attacker epochs/restarts, segment-bootstrap interval for G, unseen cell (`--probe_grid`) | `run_profile.ps1` (`-Part A`, `-Part B`, `-Part C`) | `profile_report.py` (`--latex` for the table) |
-| Protocol validation: B1/B2/P baseline comparison, three new HHAR conditions with the rule frozen first (`protocol_frozen.txt`), and the lambda-selection use case | `run_protocol_validation.ps1` (`-Part A`, `-Part B`, `-Part C`) | `protocol_validation_report.py`, `protocol_rule.py` |
+| Further HHAR conditions with the rule frozen first (`protocol_frozen.txt`) and the lambda-selection use case (the B1/B2/P comparison the script also prints is not in the final paper) | `run_protocol_validation.ps1` (`-Part A`, `-Part B`, `-Part C`) | `protocol_validation_report.py`, `protocol_rule.py` |
 | Held-out subjects: three random sets of whole subjects removed from training and probe fitting (`--hold_subjects_n`, `--hold_subjects_seed`), scored on the `unseen_subject` cell | `run_subject_holdout.ps1` (`-Part A`, `-Part B`, `-Part C`) | `subject_holdout_report.py` (`--latex` for the table) |
 | Restart mechanism: per-epoch trace and recovery | `run_restart_dynamics.ps1` | `plot_restart_dynamics.py` |
 | Stronger / wider discriminator | `run_disc_stress.ps1` | read `disc_act_acc_raw` and `probe_activity_tc_seen_seen_raw` at lambda=1 |
@@ -128,6 +143,12 @@ Section and table names follow the paper's labels. Run from this directory. To u
 | Controlled degradation with lambda chosen on separate data (reruns; the first script skipped some levels, run the fill script after it) | `run_selection_degrade.ps1` (`-Part H` and `-Part M`), `run_selection_degrade_fill.ps1` | `selection_degrade_report.py`, `selection_degrade_figure.py` (the controlled-degradation plot, which is not in the final paper) |
 | Controlled degradation | `run_frozen_degrade.ps1` | `frozen_degrade_table.py`, `frozen_degrade_ms.py`, `frozen_fig6.py` (the plot is not in the final paper) |
 | Statistical battery | uses `run_frozen.ps1` output | `frozen_stats_battery.py`, `probetype_interaction_model.py`, `stats_significance.py` |
+| Further probe families (SVM, gradient-boosted trees, wide MLP), permuted-label and proxy controls, held-back recordings, seeds 3 and 4 for the selected reductions | `run_review2.ps1`, `run_review2b.ps1` | `merge_select_seeds.py`, `selection_report.py`, `proxy_baseline.py`, `seed_level_stats.py` |
+| Matched discriminator (the head's architecture retrained on the frozen encoder) and subject-disjoint folds | `run_review3.ps1` | `review3_stats.py` |
+| External validation on USC-HAD, predictions frozen first (`protocol_frozen_uschad.txt`) | `run_uschad_validation.ps1` | `uschad_report.py` |
+| Sensitivity of the 10 % line | stored results | `threshold_sensitivity.py` |
+| Activity as the task, subject identity as the nuisance, four datasets, predictions frozen first (`protocol_frozen_swap.txt`) | `kaggle_swap/` (`subject_nuisance_multi.py`; see its README) | `swap_report.py` |
+| Documented literature search | `lit_search/openalex_search.py` and the screening scripts | `lit_search/fulltext_assessment.py` (flow counts) |
 | Figures 2 to 7 as printed in the paper | after the runs above, or from `results.zip` | `make_times_figures.py` (uses `make_seed_figures.py`, `make_probe_figures.py`, `plot_dynamics.py`, `plot_restart_dynamics.py`, `probe_gap_figure.py`); `export_figure_data.py` (CSV of every plotted value) |
 
 **Reconstructed commands.** The training-dynamics run behind the dynamics figure and the TCN replication were launched
@@ -144,11 +165,11 @@ paper's description; treat their output as a re-run, not as a verified copy.
 
 ## Integrity
 
-SHA-256 of `results.zip`: `918c4a6aacebb747bbe9b97836705b89c01b1dc411b4a61b8e9e6ecfc3dde271`
+SHA-256 of `results.zip`: `9dd384a58079dcb246ba03fb8ecbeed78a2266e0e633914851e5587043e23d57`
 
 ## Licence and citation
 
-The code and the stored results are released under the MIT licence (`LICENSE`). The four datasets keep their own licences.
+The code and the stored results are released under the MIT licence (`LICENSE`). The datasets keep their own licences.
 
 If you use this code or the results, please cite the paper (see `CITATION.cff`):
 

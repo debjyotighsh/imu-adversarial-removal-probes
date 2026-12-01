@@ -175,6 +175,14 @@ def parse_args():
     p.add_argument('--probe_grid', action='store_true',
                    help="Also score a grid of probes of different capacity and fit-set size on the seen/seen cell "
                         "(probe-generalisation-gap study). Needs --test_cell_probe.")
+    p.add_argument('--split_group', choices=['segment', 'subject_activity'], default='segment',
+                   help="How the seen/seen reference cell is held back: random whole segments (default) or whole "
+                        "subject x activity groups, so no recording of a held-back group (any device, position or session) "
+                        "is in training (stricter than session-disjoint).")
+    p.add_argument('--extra_probes', action='store_true',
+                   help="Also score two further nonlinear probe families (RBF-kernel SVM, gradient-boosted trees) and a "
+                        "larger MLP on the seen/seen cell, each tuned on a validation split of the probe's fit set, plus "
+                        "every probe refitted on permuted labels (selectivity control). Needs --test_cell_probe.")
     p.add_argument('--split_probe', action='store_true',
                    help="Also score the held-out-cell probes separately on two disjoint halves of the "
                         "seen/seen cell (A for choosing lambda, B for reporting). Needs --test_cell_probe.")
@@ -278,6 +286,18 @@ def parse_args():
                         "labels are a subset of the training classes. Stored as "
                         "probe_<factor>[_mlp|_knn]_tc_<cell>. The in-pool probe (segment-"
                         "stratified split of the training pool) is still computed.")
+    p.add_argument('--matched_probe', action='store_true',
+                   help="Review 3: architecture-matched probes. After training, the discriminator head's own "
+                        "architecture is retrained on the FROZEN encoder with the discriminator's optimiser, learning rate, "
+                        "cosine schedule, epochs, batch size, inner steps and training pool, without gradient reversal: "
+                        "once from a fresh initialisation (matched_fresh) and once from the trained head's final weights "
+                        "(matched_warm). Scored with balanced accuracy on the same cells as --disc_heldout "
+                        "(disc_<factor>_matched_fresh|warm_tc_<cell>). Needs --disc_heldout.")
+    p.add_argument('--hold_subjects_nfolds', type=int, default=0,
+                   help="Review 3: subject-disjoint folds. Subjects are split into this many disjoint folds (fixed "
+                        "permutation); --hold_subjects_fold k holds out fold k exactly as --hold_subjects_n does, so every "
+                        "subject is held out once over the folds.")
+    p.add_argument('--hold_subjects_fold', type=int, default=0)
     p.add_argument('--disc_heldout', action='store_true',
                    help="Also score the trained discriminator HEAD ITSELF (not a fresh "
                         "post-hoc probe) on the held-out evaluation cells, the same windows "
@@ -574,23 +594,34 @@ def build_windowed_dataset(acc_path, gyro_path, args, cache_path):
 # Leak-free 2D split  —  whole segments, never individual overlapping windows
 # =============================================================================
 def build_2d_split(seg_id, y_activity, y_device, held_dev, held_act,
-                   holdback_frac=0.15, seed=42):
+                   holdback_frac=0.15, seed=42, group_id=None):
+    """group_id (optional): hold back whole groups instead of segments, e.g. subject x activity, so that no recording of a
+    held-back group (any device, position or session of that subject doing that activity) is in training. Groups are
+    drawn per activity (stratified), at least one per activity. Without group_id: random whole segments, as before."""
     dev_seen = y_device != held_dev
     act_seen = y_activity != held_act
 
     pool_idx = np.where(dev_seen & act_seen)[0]
-    segs = np.unique(seg_id[pool_idx])
     rng = np.random.RandomState(seed)
-    rng.shuffle(segs)
-    # Keep enough segments in the reference cell for bout-level accuracy to mean
-    # anything, but never starve training.
-    n_test = int(round(holdback_frac * len(segs)))
-    n_test = max(min(8, len(segs) // 4), n_test, 1)
-    if len(segs) - n_test < 4:
-        n_test = max(1, len(segs) // 4)
-    test_segs = set(segs[:n_test].tolist())
-
-    is_test = np.isin(seg_id[pool_idx], list(test_segs))
+    if group_id is not None:
+        test_groups = []
+        for a in np.unique(y_activity[pool_idx]):
+            g = np.unique(group_id[pool_idx][y_activity[pool_idx] == a])
+            rng.shuffle(g)
+            k = min(max(1, int(round(holdback_frac * len(g)))), max(1, len(g) - 1))
+            test_groups.extend(g[:k].tolist())
+        is_test = np.isin(group_id[pool_idx], test_groups)
+    else:
+        segs = np.unique(seg_id[pool_idx])
+        rng.shuffle(segs)
+        # Keep enough segments in the reference cell for bout-level accuracy to mean
+        # anything, but never starve training.
+        n_test = int(round(holdback_frac * len(segs)))
+        n_test = max(min(8, len(segs) // 4), n_test, 1)
+        if len(segs) - n_test < 4:
+            n_test = max(1, len(segs) // 4)
+        test_segs = set(segs[:n_test].tolist())
+        is_test = np.isin(seg_id[pool_idx], list(test_segs))
     seen_seen_test_idx = pool_idx[is_test]
     train_idx = pool_idx[~is_test]
 
@@ -1466,6 +1497,59 @@ def probe_capacity_grid(e_fit, l_fit, e_test, l_test, seed=0):
     return out
 
 
+def extra_probe_families(e_fit, l_fit, e_test, l_test, seed=0, svm_cap=4000):
+    """Probe adequacy (review): two further nonlinear families and a larger MLP, each with its hyperparameters chosen on a
+    stratified 20 % validation split of the probe's fit set and then refitted on the whole fit set, scored with balanced
+    accuracy on the test cell.
+        x_svm   RBF-kernel SVM, C in {1, 10}, gamma in {0.5, 2} / n_features (fit on at most svm_cap windows: SVC is quadratic)
+        x_hgb   gradient-boosted trees (HistGradientBoosting), 300 rounds with early stopping, max_leaf_nodes in {15, 63}
+        x_mlpw  MLP of (256,) or (512, 256) units, weight decay 1e-4, early stopping
+    Selectivity control: the three headline probes (LR, 64-unit MLP, k-NN) and the three tuned probes above, refitted on the
+    same embeddings with the labels permuted (xperm_*). A probe that reads the factor, not noise, scores near chance there."""
+    from sklearn.svm import SVC
+    from sklearn.ensemble import HistGradientBoostingClassifier
+    from sklearn.model_selection import train_test_split
+    out = {}
+    if len(np.unique(l_fit)) < 2 or len(np.unique(l_test)) < 2:
+        return out
+    mu, sd = e_fit.mean(0), e_fit.std(0) + 1e-8
+    Xf, Xt = (e_fit - mu) / sd, (e_test - mu) / sd
+    d = Xf.shape[1]
+    rng = np.random.RandomState(seed)
+    tr, va = train_test_split(np.arange(len(Xf)), test_size=0.2, stratify=l_fit, random_state=seed)
+
+    def bal(clf, Xa, ya, Xb, yb):
+        with warnings.catch_warnings():
+            warnings.simplefilter('ignore')
+            clf.fit(Xa, ya)
+            return float(balanced_accuracy_score(yb, clf.predict(Xb)))
+
+    def sub(idx, cap):
+        return idx if cap is None or len(idx) <= cap else rng.choice(idx, cap, replace=False)
+
+    families = {
+        'svm': ([lambda C=C, g=g: SVC(C=C, gamma=g / d, kernel='rbf') for C in (1.0, 10.0) for g in (0.5, 2.0)], svm_cap),
+        'hgb': ([lambda m=m: HistGradientBoostingClassifier(max_iter=300, learning_rate=0.1, max_leaf_nodes=m,
+                                                            early_stopping=True, validation_fraction=0.1,
+                                                            random_state=seed) for m in (15, 63)], None),
+        'mlpw': ([lambda h=h: MLPClassifier(hidden_layer_sizes=h, alpha=1e-4, max_iter=500, early_stopping=True,
+                                            n_iter_no_change=15, random_state=seed) for h in ((256,), (512, 256))], None),
+    }
+    for name, (cands, cap) in families.items():
+        trs = sub(tr, None if cap is None else int(cap * 0.8))
+        scores = [bal(mk(), Xf[trs], l_fit[trs], Xf[va], l_fit[va]) for mk in cands]
+        best = cands[int(np.argmax(scores))]
+        full = sub(np.arange(len(Xf)), cap)
+        out[f'x_{name}'] = bal(best(), Xf[full], l_fit[full], Xt, l_test)
+        out[f'xperm_{name}'] = bal(best(), Xf[full], rng.permutation(l_fit[full]), Xt, l_test)
+    perm = rng.permutation(l_fit)
+    out['xperm_lr'] = bal(LogisticRegression(max_iter=3000), Xf, perm, Xt, l_test)
+    out['xperm_mlp'] = bal(MLPClassifier(hidden_layer_sizes=(64,), alpha=1e-3, max_iter=500, early_stopping=True,
+                                         n_iter_no_change=15, random_state=seed), Xf, perm, Xt, l_test)
+    out['xperm_knn'] = probe_accuracy_knn(e_fit, perm, e_test, l_test, k=15, seed=seed)
+    return out
+
+
 def profile_preds(e_fit, l_fit, e_test, l_test, seed=0):
     """Predictions of the three headline probes (LR C=1, 64-unit MLP, k-NN k=15) on a test cell, for the segment bootstrap
     of the recoverability profile. Same settings as probe_accuracy / probe_accuracy_mlp / probe_accuracy_knn."""
@@ -1512,6 +1596,47 @@ def segment_bootstrap(seg, lab, probe_preds, disc_pred, n_boot=500, seed=0):
 # =============================================================================
 # Experiments
 # =============================================================================
+def train_matched_heads(model, head_name, emb_train, lab_train, args, seed, dev_torch):
+    """Review 3: the discriminator's own head architecture, trained on the frozen encoder's embeddings of the training
+    pool with the discriminator's optimisation (Adam or RMSprop at lr * disc_lr_mult, cosine schedule over args.epochs,
+    batch size, drop_last, disc_inner_steps) and no gradient reversal. Returns {'fresh': head, 'warm': head}."""
+    import copy
+    trained = getattr(model, head_name)
+    E = torch.tensor(emb_train, dtype=torch.float32, device=dev_torch)
+    Y = torch.tensor(lab_train, dtype=torch.long, device=dev_torch)
+    ce = nn.CrossEntropyLoss()
+    inner = int(getattr(args, 'disc_inner_steps', 1) or 1)
+    out = {}
+    for kind in ('fresh', 'warm'):
+        head = copy.deepcopy(trained)
+        if kind == 'fresh':
+            torch.manual_seed(seed + 7919)
+            for m in head.modules():
+                if hasattr(m, 'reset_parameters'):
+                    m.reset_parameters()
+        for prm in head.parameters():
+            prm.requires_grad_(True)
+        lr = args.lr * args.disc_lr_mult
+        opt = optim.RMSprop(head.parameters(), lr=lr) if getattr(args, 'optimizer', 'adam') == 'rmsprop' \
+            else optim.Adam(head.parameters(), lr=lr)
+        sched = optim.lr_scheduler.LambdaLR(opt, lambda e: 1.0) if getattr(args, 'constant_lr', False) \
+            else optim.lr_scheduler.CosineAnnealingLR(opt, T_max=args.epochs)
+        gen = torch.Generator().manual_seed(seed + 31)
+        head.train()
+        for _ in range(args.epochs):
+            perm = torch.randperm(len(E), generator=gen).to(dev_torch)
+            for a0 in range(0, len(perm) - args.batch_size + 1, args.batch_size):
+                idx = perm[a0:a0 + args.batch_size]
+                for _ in range(inner):
+                    opt.zero_grad()
+                    ce(head(E[idx]), Y[idx]).backward()
+                    opt.step()
+            sched.step()
+        head.eval()
+        out[kind] = head
+    return out
+
+
 def evaluate_everything(model, mean, std, X, y_subj, y_act, y_dev, seg_id,
                         train_idx, cells, args, dev_torch, collect_detail=False,
                         seed=0):
@@ -1590,6 +1715,9 @@ def evaluate_everything(model, mean, std, X, y_subj, y_act, y_dev, seg_id,
                 if getattr(args, 'knn_probe', False):
                     out[tag.replace(key, key + '_knn', 1)] = probe_accuracy_knn(
                         e_fit, l_fit, emb_c, lab_k, seed=seed)
+                if getattr(args, 'extra_probes', False) and cname == 'seen_seen':
+                    for xname, xval in extra_probe_families(e_fit, l_fit, emb_c, lab_k, seed=seed).items():
+                        out[f'{key}_tc_{cname}_{xname}'] = xval
                 if getattr(args, 'probe_grid', False):
                     if cname == 'seen_seen':
                         for gname, gval in probe_capacity_grid(e_fit, l_fit, emb_c, lab_k, seed=seed).items():
@@ -1618,6 +1746,11 @@ def evaluate_everything(model, mean, std, X, y_subj, y_act, y_dev, seg_id,
     # Discriminator accuracy is normally training accuracy (Sec. 3.6); this scores the
     # same trained head on the same held-out cells the probe above uses, so the two are
     # compared on equal footing instead of training accuracy vs. held-out accuracy.
+    matched = {}
+    if getattr(args, 'disc_heldout', False) and getattr(args, 'matched_probe', False):
+        for key, y_all, head_name in (('disc_act', y_act, 'activity_head'), ('disc_dev', y_dev, 'device_head')):
+            if hasattr(model, head_name):
+                matched[key] = train_matched_heads(model, head_name, emb_train, y_all[train_idx], args, seed, dev_torch)
     if getattr(args, 'disc_heldout', False):
         for key, y_all, head_name in (
                 ('disc_act', y_act, 'activity_head'),
@@ -1639,6 +1772,15 @@ def evaluate_everything(model, mean, std, X, y_subj, y_act, y_dev, seg_id,
                 with warnings.catch_warnings():
                     warnings.simplefilter('ignore')
                     out[tag] = float(balanced_accuracy_score(lab_k, preds))
+                if key in matched:
+                    _, emb_k = predict(model, (X[idx[keep]] - mean) / std, y_subj[idx[keep]], args.batch_size, dev_torch)
+                    Ek = torch.tensor(emb_k, dtype=torch.float32, device=dev_torch)
+                    for kind, hd in matched[key].items():
+                        with torch.no_grad():
+                            pm = torch.cat([hd(Ek[i:i + 8192]).argmax(1) for i in range(0, len(Ek), 8192)]).cpu().numpy()
+                        with warnings.catch_warnings():
+                            warnings.simplefilter('ignore')
+                            out[f'{key}_matched_{kind}_tc_{cname}'] = float(balanced_accuracy_score(lab_k, pm))
                 out[tag + '_correct'] = int((preds == lab_k).sum())
                 out[tag + '_n'] = int(len(lab_k))
                 pk = _prof.get(('probe_' + key.split('_')[1].replace('act', 'activity').replace('dev', 'device'), cname))
@@ -1844,14 +1986,24 @@ def _run_experiments(args, X, y_subject, y_activity, y_device, seg_id,
     y_act = safe_encode(act_enc, y_activity, args.held_out_activity)
     y_dev = safe_encode(dev_enc, y_device, args.held_out_device)
 
+    group_id = None
+    if getattr(args, 'split_group', 'segment') == 'subject_activity':
+        _, group_id = np.unique(np.char.add(np.char.add(y_subject.astype(str), '|'), y_activity.astype(str)),
+                                return_inverse=True)
+        print("\n  Reference cell = whole subject x activity groups held back (every device, position and session of a "
+              "held-back subject doing that activity), not single segments.")
     train_idx, cells = build_2d_split(seg_id, y_activity, y_device,
                                       args.held_out_device, args.held_out_activity,
-                                      args.holdback_frac)
+                                      args.holdback_frac, group_id=group_id)
     held_subjects = []
-    if getattr(args, 'hold_subjects_n', 0):
+    if getattr(args, 'hold_subjects_n', 0) or getattr(args, 'hold_subjects_nfolds', 0):
         subs = np.unique(y_subject)
-        rs = np.random.RandomState(1000 + args.hold_subjects_seed)
-        held_subjects = sorted(rs.choice(subs, size=args.hold_subjects_n, replace=False).tolist())
+        if getattr(args, 'hold_subjects_nfolds', 0):
+            perm_s = np.random.RandomState(2000).permutation(subs)
+            held_subjects = sorted(np.array_split(perm_s, args.hold_subjects_nfolds)[args.hold_subjects_fold].tolist())
+        else:
+            rs = np.random.RandomState(1000 + args.hold_subjects_seed)
+            held_subjects = sorted(rs.choice(subs, size=args.hold_subjects_n, replace=False).tolist())
         hs = np.isin(y_subject, held_subjects)
         train_idx = train_idx[~hs[train_idx]]
         cells = {k: v[~hs[v]] for k, v in cells.items()}
@@ -1896,7 +2048,8 @@ def _run_experiments(args, X, y_subject, y_activity, y_device, seg_id,
            f"{'_enc' + args.encoder if args.encoder != 'cnn' else ''}"
            f"{'_dh' + str(args.disc_hidden) if args.disc_hidden != 128 else ''}"
            f"{'_deg' + args.degrade + format(args.degrade_level, 'g') if args.degrade != 'none' else ''}"
-           f"{'_hs' + str(args.hold_subjects_n) + 'x' + str(args.hold_subjects_seed) if getattr(args, 'hold_subjects_n', 0) else ''}")
+           f"{'_hs' + str(args.hold_subjects_n) + 'x' + str(args.hold_subjects_seed) if getattr(args, 'hold_subjects_n', 0) else ''}"
+           f"{'_hf' + str(args.hold_subjects_fold) + 'of' + str(args.hold_subjects_nfolds) if getattr(args, 'hold_subjects_nfolds', 0) else ''}")
     ckpt = os.path.join(args.out_dir, f'results_{args.experiment}_{tag}.pkl')
     results = pickle.load(open(ckpt, 'rb')) if os.path.exists(ckpt) else {}
     if results:

@@ -1,0 +1,47 @@
+{
+ "bundle": "bundle_B_hhar_motionsense",
+ "jobs": [
+  {
+   "tag": "hhar_all",
+   "npz": "hhar_all.npz",
+   "extra": [
+    "--no_extra",
+    "--seeds",
+    "0",
+    "1",
+    "2",
+    "3",
+    "4",
+    "--lambda_sweep",
+    "0",
+    "0.02",
+    "0.05",
+    "0.1",
+    "0.5",
+    "1",
+    "2"
+   ]
+  },
+  {
+   "tag": "motionsense_all",
+   "npz": "motionsense_all.npz",
+   "extra": [
+    "--no_extra",
+    "--seeds",
+    "0",
+    "1",
+    "2",
+    "3",
+    "4",
+    "--lambda_sweep",
+    "0",
+    "0.02",
+    "0.05",
+    "0.1",
+    "0.5",
+    "1",
+    "2"
+   ]
+  }
+ ]
+}

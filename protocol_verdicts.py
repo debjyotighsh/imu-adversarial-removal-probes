@@ -5,6 +5,7 @@ reduction rho (lambda chosen per seed on half A, read on half B; mean over seeds
 and the verdicts under the decision rule: no headroom if p0 - c < 0.05; recoverable if rho < 10 %; partly reduced if 10 % <= rho < 90 %;
 not decoded by the tested probes if rho >= 90 %. The thresholds are conventions."""
 import glob
+import os
 import pickle
 
 import numpy as np
@@ -43,6 +44,7 @@ def sel_rho(A, B, c):
 
 print(f"{'condition':<26}{'factor':<10}{'p0':>7}{'rho_lin':>9}{'rho_str':>9}  {'linear-only verdict':<18} protocol verdict")
 for name, d, factor, stem, c in CONDS:
+    d = d + '_merged5' if os.path.isdir(d + '_merged5') else d  # five-seed merge (merge_select_seeds.py) where it exists
     r = pickle.load(open(glob.glob(d + '/*.pkl')[0], 'rb'))
     full, A, B = curves(r, stem), curves(r, stem, '_halfA'), curves(r, stem, '_halfB')
     p0 = float(np.nanmean(full['lin'][:, 0]))

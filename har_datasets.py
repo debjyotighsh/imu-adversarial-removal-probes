@@ -583,12 +583,57 @@ def load_mobiact(root, cfg, include_falls=False, verbose=True) -> List[Recording
 
 
 # =============================================================================
+# USC-HAD (external validation, review 3)
+# =============================================================================
+# Subject<k>/a<m>t<n>.mat, one MotionNode at the front right hip, 100 Hz, no clock column; sensor_readings holds
+# acc xyz in g and gyro xyz in deg/s. Every trial is a separate recording, so a held-back segment is a held-back trial.
+USCHAD_HZ = 100.0
+USCHAD_NUISANCE = 'motionnode_hip'
+USCHAD_ACT = {1: 'walk', 2: 'walk_left', 3: 'walk_right', 4: 'stairsup', 5: 'stairsdown', 6: 'jog', 7: 'jump',
+              8: 'sit', 9: 'stand', 10: 'lying', 11: 'elevator_up', 12: 'elevator_down'}
+_USCHAD_FILE_RE = re.compile(r'^a(?P<act>\d+)t(?P<trial>\d+)\.mat$', re.I)
+_USCHAD_SUBJ_RE = re.compile(r'^Subject(?P<subj>\d+)$', re.I)
+
+
+def _uschad_scan(root):
+    hits, misses = [], []
+    for path in glob.glob(os.path.join(root, '**', '*.mat'), recursive=True):
+        if '__MACOSX' in path:
+            continue
+        fm = _USCHAD_FILE_RE.match(os.path.basename(path))
+        sm = _USCHAD_SUBJ_RE.match(os.path.basename(os.path.dirname(path)))
+        if not (fm and sm) or int(fm.group('act')) not in USCHAD_ACT:
+            misses.append(path)
+            continue
+        hits.append(dict(path=path, subject=f"sub{int(sm.group('subj'))}",
+                         activity=USCHAD_ACT[int(fm.group('act'))], trial=fm.group('trial')))
+    return hits, misses
+
+
+def load_uschad(root, cfg, verbose=True) -> List[Recording]:
+    import scipy.io as sio
+    hits, _ = _uschad_scan(root)
+    if not hits:
+        raise FileNotFoundError(f"No USC-HAD a<m>t<n>.mat files found under {root} (Subject<k>/ folders).")
+    records = []
+    for h in sorted(hits, key=lambda d: (d['subject'], d['activity'], d['trial'])):
+        r = np.asarray(sio.loadmat(h['path'])['sensor_readings'], dtype=np.float32)
+        if r.ndim != 2 or r.shape[1] != 6 or len(r) < 32:
+            continue
+        sig = np.concatenate([r[:, :3] * GRAVITY, np.deg2rad(r[:, 3:])], axis=1).astype(np.float32)
+        t = np.arange(len(sig), dtype=np.float64) / USCHAD_HZ
+        records.append(Recording(t, sig, h['subject'], h['activity'], USCHAD_NUISANCE,
+                                 source=f"{h['subject']}/{os.path.basename(h['path'])}"))
+    return records
+
+
+# =============================================================================
 # Dispatch
 # =============================================================================
 LOADERS = {'hhar': load_hhar, 'realworld': load_realworld,
-           'motionsense': load_motionsense, 'mobiact': load_mobiact}
+           'motionsense': load_motionsense, 'mobiact': load_mobiact, 'uschad': load_uschad}
 NUISANCE_NAME = {'hhar': 'device', 'realworld': 'position',
-                 'motionsense': 'none', 'mobiact': 'none'}
+                 'motionsense': 'none', 'mobiact': 'none', 'uschad': 'none'}
 
 
 def build(dataset, root, cfg, exclude_devices=None, activities=None,
@@ -629,6 +674,8 @@ def inspect(dataset, root, cfg):
         hits, misses = _motionsense_scan(root)
     elif dataset == 'mobiact':
         hits, misses = _mobiact_scan(root)
+    elif dataset == 'uschad':
+        hits, misses = _uschad_scan(root)
     else:
         hits, misses = [], []
         acc = _find(root, 'Phones_accelerometer.csv')
