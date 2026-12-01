@@ -257,6 +257,18 @@ def parse_args():
                         "'<checkpoint>_dynamics.pkl'. Off by default; training itself is "
                         "unchanged when on. Use a fresh --out_dir: an existing "
                         "checkpoint's lambdas are skipped, so nothing would be recorded.")
+    p.add_argument('--mechanism_test', action='store_true',
+                   help="Stage A of the review-5 plan (needs --track_dynamics): keep the activity-discriminator "
+                        "head and the encoder every --snap_every steps in the first --snap_epochs epochs and at "
+                        "every epoch end (in memory), then on the in-pool held-back split score every head on "
+                        "every encoder (lag matrix), the head's health, the encoder drift along the head's own "
+                        "directions, a linear probe per snapshot, and recovery of the final and a fresh head on "
+                        "the frozen final encoder at minibatch resolution. Stored under 'mechanism' in "
+                        "'<checkpoint>_dynamics.pkl'. Measurement only: the training trajectory is unchanged.")
+    p.add_argument('--snap_every', type=int, default=10,
+                   help="With --mechanism_test: steps between snapshots in the first --snap_epochs epochs.")
+    p.add_argument('--snap_epochs', type=int, default=8,
+                   help="With --mechanism_test: epochs with within-epoch snapshots (later epochs: epoch ends).")
     p.add_argument('--disc_hidden', type=int, default=128,
                    help="Hidden width of the discriminator heads (default 128). Raise "
                         "together with --disc_lr_mult to test whether a stronger "
@@ -982,6 +994,150 @@ def _recovery_curves(model, Xtr_n, ysubj_tr, yact_tr, seg_tr, args, dev_torch, s
             'fresh': curve(fresh_head, lambda z: fresh_head((z - mu) / sd))}
 
 
+def _mechanism_test(model, snaps, Xtr_n, yact_tr, seg_tr, args, dev_torch, seed,
+                    n_test=2048, n_fit_probe=4096,
+                    rec_steps=(0, 1, 2, 3, 5, 10, 15, 20, 30, 40, 50, 100, 200)):
+    """
+    Review-5 Stage A: why the jointly trained activity discriminator under-reads.
+
+    Uses the snapshots kept during training (encoder and activity head at time t) and the
+    in-pool held-back split of the recovery test (segment level, stratified by activity).
+    Returns, all on a fixed subsample of the held-back windows:
+      lag[i, j]   balanced accuracy of head i on encoder j (the head that time i produced,
+                  applied to the representation at time j); the diagonal is what the
+                  discriminator reads at the time, row i against later j shows how fast the
+                  encoder escapes head i, column j against earlier i which past head still reads it
+      probe[i]    linear-probe balanced accuracy on encoder i (fit on a subsample of the fit split)
+      health[i]   of head i on encoder i: fraction of hidden units never active, logit range,
+                  normalised entropy of its predictions, majority-prediction share
+      drift[i]    from snapshot i to i+1: overall representation drift and drift along head i's
+                  first-layer directions, both relative to the spread of encoder i's embedding
+      recovery    the final head and a fresh head of the same architecture, trained further on the
+                  frozen final encoder with the discriminator's optimiser, scored after the steps in
+                  rec_steps and after one full epoch of the fit split
+    The global torch and numpy random states are restored on exit, so the evaluation that follows
+    is the same with the test on or off.
+    """
+    import copy
+    cpu_state, np_state = torch.get_rng_state(), np.random.get_state()
+    cuda_state = torch.cuda.get_rng_state_all() if torch.cuda.is_available() else None
+    try:
+        fm = segment_stratified_split(seg_tr, yact_tr)
+        rng = np.random.RandomState(seed + 7001)
+        tst = np.where(~fm)[0]
+        tst = np.sort(rng.choice(tst, size=min(n_test, len(tst)), replace=False))
+        fit = np.where(fm)[0]
+        fitp = np.sort(rng.choice(fit, size=min(n_fit_probe, len(fit)), replace=False))
+        y_t = torch.tensor(yact_tr[tst], dtype=torch.long, device=dev_torch)
+        n_cls = int(yact_tr.max()) + 1
+        work = copy.deepcopy(model).eval()
+
+        def bal(pred):
+            rec = []
+            for c in range(n_cls):
+                m = y_t == c
+                if int(m.sum()):
+                    rec.append(float((pred[m] == c).float().mean()))
+            return float(np.mean(rec))
+
+        def make_head(state):
+            h = copy.deepcopy(model.activity_head).to(dev_torch).eval()
+            h.load_state_dict(state)
+            return h
+
+        @torch.no_grad()
+        def embed_at(enc_state, idx):
+            work.load_state_dict(enc_state, strict=False)
+            out = []
+            for a0 in range(0, len(idx), 1024):
+                xb = torch.tensor(Xtr_n[idx[a0:a0 + 1024]], dtype=torch.float32,
+                                  device=dev_torch).permute(0, 2, 1)      # (B, C, T), as EvalDataset
+                out.append(work.embed(xb))
+            return torch.cat(out)
+
+        n = len(snaps)
+        E = [embed_at(s['enc'], tst).half().cpu() for s in snaps]
+        heads = [make_head(s['head']) for s in snaps]
+        lag = np.full((n, n), np.nan, dtype=np.float32)
+        health = []
+        with torch.no_grad():
+            for j in range(n):
+                ej = E[j].to(dev_torch).float()
+                for i in range(n):
+                    lag[i, j] = bal(heads[i](ej).argmax(1))
+                hid = heads[j][1](heads[j][0](ej))
+                logits = heads[j](ej)
+                pred = logits.argmax(1)
+                share = torch.bincount(pred, minlength=n_cls).float() / len(pred)
+                ent = float(-(share[share > 0] * share[share > 0].log()).sum() / np.log(n_cls))
+                health.append(dict(dead_units=float((hid.max(0).values <= 0).float().mean()),
+                                   logit_range=float((logits.max(1).values - logits.min(1).values).mean()),
+                                   pred_entropy=ent, majority_share=float(share.max())))
+            drift = []
+            for i in range(n - 1):
+                e0, e1 = E[i].to(dev_torch).float(), E[i + 1].to(dev_torch).float()
+                W = heads[i][0].weight
+                spread = (e0 - e0.mean(0)).norm(dim=1).mean()
+                spread_w = ((e0 - e0.mean(0)) @ W.T).norm(dim=1).mean()
+                drift.append(dict(overall=float((e1 - e0).norm(dim=1).mean() / (spread + 1e-8)),
+                                  along_head=float(((e1 - e0) @ W.T).norm(dim=1).mean() / (spread_w + 1e-8))))
+        probe = []
+        for i, s in enumerate(snaps):
+            ef = embed_at(s['enc'], fitp).float().cpu().numpy()
+            probe.append(probe_accuracy(ef, yact_tr[fitp], E[i].float().numpy(), yact_tr[tst]))
+
+        # recovery on the frozen final encoder, at minibatch resolution
+        E_fit = embed_at(snaps[-1]['enc'], fit).float()
+        Y_fit = torch.tensor(yact_tr[fit], dtype=torch.long, device=dev_torch)
+        e_last = E[-1].to(dev_torch).float()
+        ce = nn.CrossEntropyLoss()
+        steps_epoch = int(np.ceil(len(fit) / args.batch_size))
+
+        def recover(head):
+            head.train()
+            for prm in head.parameters():
+                prm.requires_grad_(True)
+            opt = optim.Adam(head.parameters(), lr=args.lr * args.disc_lr_mult)
+            gen = torch.Generator().manual_seed(seed)
+            marks = sorted(set(rec_steps) | {steps_epoch, int(np.ceil(steps_epoch / 2))})
+            out, step = {}, 0
+            with torch.no_grad():
+                out[0] = bal(head.eval()(e_last).argmax(1))
+            while step < marks[-1]:
+                perm = torch.randperm(len(fit), generator=gen).to(dev_torch)
+                for a0 in range(0, len(perm), args.batch_size):
+                    if step >= marks[-1]:
+                        break
+                    idx = perm[a0:a0 + args.batch_size]
+                    head.train()
+                    opt.zero_grad()
+                    ce(head(E_fit[idx]), Y_fit[idx]).backward()
+                    opt.step()
+                    step += 1
+                    if step in marks:
+                        with torch.no_grad():
+                            out[step] = bal(head.eval()(e_last).argmax(1))
+            return out, steps_epoch
+
+        torch.manual_seed(seed)
+        fresh = copy.deepcopy(model.activity_head).to(dev_torch)
+        for m in fresh.modules():
+            if hasattr(m, 'reset_parameters'):
+                m.reset_parameters()
+        rec_final, spe = recover(make_head(snaps[-1]['head']))
+        rec_fresh, _ = recover(fresh)
+        meta = [dict(epoch=s['epoch'], step=s['step'], tag=s['tag']) for s in snaps]
+        return dict(meta=meta, lag=lag, probe=np.array(probe, dtype=np.float32), health=health, drift=drift,
+                    recovery_final=rec_final, recovery_fresh=rec_fresh, steps_per_epoch_fit=spe,
+                    n_test=int(len(tst)), n_fit=int(len(fit)), n_classes=n_cls,
+                    n_classes_present=int(len(np.unique(yact_tr))))
+    finally:
+        torch.set_rng_state(cpu_state)
+        np.random.set_state(np_state)
+        if cuda_state is not None:
+            torch.cuda.set_rng_state_all(cuda_state)
+
+
 def train_model(X, y_subj, y_act, y_dev, train_idx, n_subj, n_act, n_dev,
                 use_act, use_dev, args, seed, lam_max, mode, dev_torch, seg_id=None):
     torch.manual_seed(seed)
@@ -1084,6 +1240,27 @@ def train_model(X, y_subj, y_act, y_dev, train_idx, n_subj, n_act, n_dev,
         dev_head_params = list(model.device_head.parameters()) if use_dev else []
 
     restart_every = int(getattr(args, 'disc_restart_every', 0) or 0)
+
+    # ---- optional mechanism test (--mechanism_test, review-5 Stage A) ----------
+    # Snapshots are CPU copies of parameters: no random numbers are drawn, so the
+    # trajectory is the same with the test on or off.
+    mech = bool(getattr(args, 'mechanism_test', False))
+    if mech:
+        assert track and use_act and mode == 'adversarial', \
+            "--mechanism_test needs --track_dynamics, the activity branch and --mode adversarial"
+        snaps = []
+        snap_every = int(args.snap_every)
+        snap_epochs = int(args.snap_epochs)
+        gstep = 0
+
+        def take_snap(ep_pos, tag):
+            enc = {k: v.detach().cpu().clone() for k, v in model.state_dict().items()
+                   if not k.startswith(('identity_classifier', 'activity_head', 'device_head'))}
+            head = {k: v.detach().cpu().clone() for k, v in model.activity_head.state_dict().items()}
+            snaps.append(dict(epoch=ep_pos, step=gstep, tag=tag, enc=enc, head=head))
+
+        take_snap(0.0, 'init')
+        steps_per_epoch = len(loader)
 
     for epoch in range(args.epochs):
         if restart_every and epoch > 0 and epoch % restart_every == 0:
@@ -1188,6 +1365,11 @@ def train_model(X, y_subj, y_act, y_dev, train_idx, n_subj, n_act, n_dev,
                     opt.step()
                 opt.zero_grad()
 
+            if mech:
+                gstep += 1
+                if epoch < snap_epochs and (bi + 1) % snap_every == 0 and (bi + 1) < steps_per_epoch:
+                    take_snap(epoch + (bi + 1) / steps_per_epoch, 'within')
+
             if last_epoch or track:
                 n_seen += xb.size(0)
                 if use_act:
@@ -1203,6 +1385,8 @@ def train_model(X, y_subj, y_act, y_dev, train_idx, n_subj, n_act, n_dev,
                 if use_dev:
                     np.add.at(conf_dev, (yd.cpu().numpy(), do.argmax(1).cpu().numpy()), 1)
         sched.step()
+        if mech:
+            take_snap(float(epoch + 1), 'epoch_end')
 
         if track:
             nb, ns = max(S['nb'], 1), max(S['ns'], 1)
@@ -1256,6 +1440,8 @@ def train_model(X, y_subj, y_act, y_dev, train_idx, n_subj, n_act, n_dev,
         if use_act:
             diag['recovery'] = _recovery_curves(model, Xtr_n, y_subj[train_idx], yact_tr,
                                                 seg_tr, args, dev_torch, seed)
+    if mech:
+        diag['mechanism'] = _mechanism_test(model, snaps, Xtr_n, yact_tr, seg_tr, args, dev_torch, seed)
     return model, mean, std, diag
 
 
@@ -2083,6 +2269,8 @@ def _run_experiments(args, X, y_subject, y_activity, y_device, seg_id,
                 if args.track_dynamics:
                     dyn_runs.append({'seed': seed, 'dynamics': diag.pop('dynamics', None),
                                      'recovery': diag.pop('recovery', None)})
+                    if 'mechanism' in diag:
+                        dyn_runs[-1]['mechanism'] = diag.pop('mechanism')
                 r = evaluate_everything(model, mean, std, X, y_subj, y_act, y_dev,
                                         seg_id, train_idx, cells, args, dev_torch,
                                         collect_detail=args.segment_diagnostics, seed=seed)
